@@ -24,9 +24,32 @@ def test_extract_position(text, expected):
     ('So', 'Sophomore'), ('Jr.', 'Junior'), ('SR', 'Senior'),
     ('Gr', 'Graduate'), ('R-Fr', 'Redshirt Freshman'), ('R-Sr.', 'Redshirt Senior'),
     ('1st', 'Freshman'), ('4th', 'Senior'), ('', ''),
+    # Height leaked into the year cell.
+    ('5\'6" So.', 'Sophomore'), ('5-6 Jr.', 'Junior'), ('6\'2" Gr.', 'Graduate'),
+    # Added abbreviations.
+    ('5th', 'Graduate'), ('Fy.', 'Freshman'), ('FY', 'Freshman'),
+    ('First Year', 'Freshman'), ('Graduate Student', 'Graduate'),
+    # Long-tail site formats.
+    ('4th year', 'Senior'), ('Fourth Year', 'Senior'), ('First-Year', 'Freshman'),
+    ('1st YR', 'Freshman'), ('3rd yr', 'Junior'), ('Sr. (4th)', 'Senior'),
+    ('Fr. (1st)', 'Freshman'), ('1', 'Freshman'), ('2', 'Sophomore'),
+    ('3', 'Junior'), ('4', 'Senior'), ('6th', 'Graduate'),
+    ('RS SR', 'Redshirt Senior'), ('RS Fr.', 'Redshirt Freshman'),
+    ('Rf.', 'Redshirt Freshman'), ('-', ''),
+    # Standard values pass through untouched.
+    ('Freshman', 'Freshman'), ('Redshirt Junior', 'Redshirt Junior'),
+    ('Something Odd', 'Something Odd'),
 ])
 def test_normalize_academic_year(text, expected):
     assert fe_year(text) == expected
+
+
+@pytest.mark.parametrize('text,expected', [
+    ('0/0', '0'), ('1/99', '1'), ('20/00', '20'),
+    ('-', ''), ('N/A', ''), ('', ''), ('23', '23'), ('00', '00'),
+])
+def test_normalize_jersey(text, expected):
+    assert FE.normalize_jersey(text) == expected
 
 
 @pytest.mark.parametrize('text,expected', [

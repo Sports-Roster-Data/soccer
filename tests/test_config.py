@@ -19,13 +19,22 @@ def test_load_men_division_filter():
 
 def test_load_women_normalizes_team_id():
     teams = load_teams(str(ROOT / 'data/input/teams_wsoc.csv'))
-    assert teams and all(t.get('ncaa_id') for t in teams)
+    assert teams
+    # Three collected D3 rows (Mass. Maritime, Simmons, SUNY Maritime) have no
+    # id in any local source yet; everything else carries an ncaa_id.
+    missing = [t['team'] for t in teams if not t.get('ncaa_id')]
+    assert set(missing) <= {'Mass. Maritime Buccaneers', 'Simmons Sharks',
+                            'SUNY Maritime Privateers'}
+    assert len(missing) < len(teams)
 
 
-def test_women_division_filter_is_empty(caplog):
-    # Women's file has no division data; filtering should yield nothing + warn.
+def test_load_women_division_filter():
+    # Women's file now carries division (filled from the wbb teams table,
+    # Nov 2026): filtering returns teams and every row is the same division.
     teams = load_teams(str(ROOT / 'data/input/teams_wsoc.csv'), division='I')
-    assert teams == []
+    assert teams
+    assert all(t['division'] == 'I' for t in teams)
+    assert all('ncaa_id' in t for t in teams)
 
 
 def test_url_format_explicit_wins():

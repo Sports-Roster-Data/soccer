@@ -38,7 +38,23 @@ class RosterManager:
         logger.info("=" * 80)
 
         for i, team in enumerate(to_scrape, 1):
-            team_id = int(team.get('ncaa_id') or team.get('team_id'))
+            raw_id = team.get('ncaa_id') or team.get('team_id')
+            try:
+                team_id = int(str(raw_id).strip())
+            except (TypeError, ValueError):
+                # Teams the manifest lists without an ncaa_id (a few
+                # D-III additions) cannot be keyed into output; skip
+                # them loudly rather than killing the whole batch.
+                logger.warning(f"  ⚠️  Skipping "
+                               f"{team.get('team', '(unnamed team)')}: "
+                               f"no ncaa_id in the teams CSV")
+                self.failed_teams.append({
+                    'team': team.get('team', ''), 'ncaa_id': '',
+                    'division': team.get('division', '') or '',
+                    'url': team.get('url', ''),
+                    'error': 'no ncaa_id in teams CSV',
+                })
+                continue
             team_name = team['team']
             division = team.get('division', '') or ''
 
@@ -52,6 +68,14 @@ class RosterManager:
                     })
                     logger.warning("  ⚠️  Zero players found")
                 else:
+                    # Some layouts lose the team's division on the way to
+                    # the Player; backfill from the manifest row, since a
+                    # blank division silently drops the row from any
+                    # division-filtered downstream analysis.
+                    if division:
+                        for p in players:
+                            if not p.division:
+                                p.division = division
                     all_players.extend(players)
                     self.successful_teams.append({
                         'team': team_name, 'ncaa_id': team_id,

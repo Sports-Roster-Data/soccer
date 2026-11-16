@@ -1,0 +1,4 @@
+team,ncaa_id,division,url,error
+Mass. Maritime Buccaneers,,III,https://mmabucs.com/sports/wsoc,no ncaa_id in teams CSV
+Simmons Sharks,,III,https://athletics.simmons.edu/sports/womens-soccer,no ncaa_id in teams CSV
+SUNY Maritime Privateers,,III,https://maritimeathletics.com/sports/womens-soccer,no ncaa_id in teams CSV

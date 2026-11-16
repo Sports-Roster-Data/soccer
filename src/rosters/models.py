@@ -39,6 +39,9 @@ class Player:
         for k, v in list(d.items()):
             if isinstance(v, str):
                 d[k] = FieldExtractors.clean_text(v)
+        # Shared-number jerseys ("0/0") and placeholder dashes normalize
+        # here so every layout's output is consistent.
+        d['jersey'] = FieldExtractors.normalize_jersey(d.get('jersey', ''))
 
         # Map 'year' field to 'class' for CSV output (matches existing schema)
         d['class'] = d.pop('year', '')

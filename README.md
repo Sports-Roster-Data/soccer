@@ -43,7 +43,7 @@ Output lands in `data/raw/csv/` and `data/raw/json/` as
 | `ncaa_id` | NCAA team id |
 | `team` | team name |
 | `season` | season year (e.g. `2026`) |
-| `division` | `I`, `II`, or `III` (men's; blank for women's until backfilled) |
+| `division` | `I`, `II`, or `III` |
 | `jersey` | jersey number |
 | `name` | player name |
 | `position` | normalized to `GK` / `D` / `M` / `F` where possible |
@@ -54,6 +54,39 @@ Output lands in `data/raw/csv/` and `data/raw/json/` as
 | `high_school` | high school, when separable |
 | `previous_school` | previous college, when listed |
 | `url` | player profile URL |
+
+## Women's soccer: rosters + games + game logs
+
+The `wsoc` CLI (modeled on the `vb` CLI in the women's-volleyball repo)
+wraps the roster scraper and adds Sidearm livestats game downloads and
+per-season, per-division game log CSVs:
+
+```bash
+# Rosters (wraps `python -m rosters --sport women`; season 2025 = academic year 2025-26)
+uv run python -m wsoc scrape -s 2025[-d I -teams 26172 -url https://.../roster.aspx]
+
+# Game livestats JSON -> data/games-wsoc/<season>/<ncaa_id>-<slug>/<game_id>.json
+uv run python -m wsoc games -s 2025 [-d I] [-teams 26172] [--skip-existing]
+
+# Game log CSV -> data/game-logs/wsoclogs{YY}_{i|ii|iii}.csv
+uv run python -m wsoc logs -s 2025 -d I
+```
+
+Game logs follow the NCAAWomensSoccerData matchstats schema (one row per
+team per game, opponent totals under `defensive_` prefixes) plus offsides,
+saves, half scores and opponent ids. Every downloaded game is date-checked
+against the season window, so wrong-season games served by slug-ignoring
+sites never leak into a season's log.
+
+Roster team coverage spans all three divisions. Division I rows were
+compiled first (`division` backfilled from the women's-basketball team
+table); D-II/D-III teams were gathered from ncaa.com school pages via
+`scripts/collect_wsoc_teams.py` (division, nickname, official athletics
+domain, with the women's-soccer URL verified per school). That script also
+has `--audit` (division drift check) and `--repair` modes, and is safe to
+rerun. A handful of rows still need manual attention — teams whose site
+doesn't use a `/sports/<slug>` path (flagged in `notes`) and three
+collected D-III schools with no `ncaa_id` in any local source.
 
 ## Cleaning and analysis
 

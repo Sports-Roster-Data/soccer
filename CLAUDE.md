@@ -26,8 +26,19 @@ src/rosters/            # the scraper package (run as `python -m rosters`)
   parsers.py            # pure layout parsers + PARSERS probe list + best_parse(); OAS helpers
   scraper.py            # per-team orchestration: fetch -> escalate -> best_parse -> enhance
   run.py                # batch loop + atomic/merge JSON+CSV writes + error reports
+src/wsoc/               # women's soccer CLI (run as `python -m wsoc`; modeled on vb in womens-volleyball)
+  cli.py                # subcommands: scrape | games | logs | stats | list-teams
+  games.py              # Sidearm livestats game-JSON downloader (dates checked against the season; skips non-soccer and live games)
+  logs.py               # team game log CSVs + the shared archive walk (iter_game_records) + team_row_from_record
+  players.py            # per-player game log CSV from PlayerGroups (minutes, box stats, GK line)
+  events.py             # play-by-play event CSV from Plays (clock, players, running score)
+  validate.py           # internal-consistency mismatch CSV (totals vs player sums vs PBP)
+  stats.py              # derived season stats from the game-log CSVs: per-90 rates, goal timing, first-goal splits
+  enrich.py             # roster join onto player stats: class-year minutes + hometown/state/country minutes
 data/input/             # teams.csv (men), teams_wsoc.csv (women), fifa_teams.csv  (version controlled)
-data/raw/{json,csv}/    # scraper output  (gitignored)
+data/raw/{json,csv}/    # roster scraper output  (gitignored)
+data/games-wsoc/        # wsoc game JSON: <season>/<ncaa_id>-<slug>/<game_id>.json  (gitignored)
+data/game-logs/         # wsoclogs{YY}_{i|ii|iii}.csv + wsocplayerlogs / wsocevents / wsocvalidation variants  (gitignored)
 data/output/            # merged/cleaned outputs  (gitignored)
 analysis/cleaning.qmd   # R/Quarto merge + normalization
 tests/                  # offline pytest suite + HTML fixtures + capture_fixture.py
@@ -45,6 +56,14 @@ uv run python -m rosters --sport women --season 2025
 
 # Re-scrape specific teams; merges into the season file (does not clobber other teams)
 uv run python -m rosters --sport men --season 2025 --team 746 334
+
+# Women's soccer: rosters | livestats game JSON | per-div game logs
+uv run python -m wsoc scrape -s 2025 -d I
+uv run python -m wsoc games -s 2025 -d I --skip-existing
+uv run python -m wsoc logs -s 2025 -d I
+uv run python -m wsoc logs -s 2025 -d I --all --validate   # team + player + event + consistency CSVs
+uv run python -m wsoc stats -s 2025 -d I    # per-90 rates, goal timing, first-goal splits -> data/output/
+                                            # also joins rosters_wsoc_<season>[_<div>].csv for class/hometown minutes
 
 uv run pytest                        # fully offline
 
@@ -75,6 +94,20 @@ Downstream cleaning: `cd analysis && quarto render cleaning.qmd`.
 - **Writes are atomic and mergeable.** `run.py` writes to a `.tmp` then
   `os.replace`; a targeted `--team` run merges those teams' rows into the
   existing season file instead of overwriting it.
+
+## Game-data pipeline (wsoc)
+
+- `logs.iter_game_records` is the single walk over
+  `data/games-wsoc/<season>/` every table builder consumes: it date-checks
+  each file against the season window, parses sides, resolves the archive
+  team's home/visitor side by name, and accumulates skip counters. New
+  tables = a new `<x>_rows_from_record(rec)` function over that record;
+  no re-walking of the archive.
+- The team log (`logs.FIELDS`) is append-only: new columns go after
+  `game_no` (as `period3`, `ot_periods`, `goals_allowed`, `is_complete`
+  did). `pk`/`pk_att` come from PENSHOT play-by-play events, not Totals.
+- Player rows name-match stat rows ('F. LAST' + jersey) to the feed's
+  full-name roster block only when unambiguous — never guessed.
 
 ## Roster schema (output CSV)
 

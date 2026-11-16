@@ -5,10 +5,14 @@
 .Ruserdata
 
 # Generated data files
+data/game-logs/
+data/output/
+data/games-wsoc/
 
 # Large intermediate files
 *.json
 !data/input/*.json
+!tests/fixtures/*.json
 
 # Python cache
 __pycache__/

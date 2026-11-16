@@ -132,10 +132,66 @@ class FieldExtractors:
             '2nd': 'Sophomore', 'Second': 'Sophomore',
             '3rd': 'Junior', 'Third': 'Junior',
             '4th': 'Senior', 'Fourth': 'Senior',
+            '5th': 'Graduate', 'Fifth': 'Graduate',
+            'Fy': 'Freshman', 'Fy.': 'Freshman', 'FY': 'Freshman',
+            'First Year': 'Freshman', 'Fifth Year': 'Graduate',
+            'Graduate Student': 'Graduate', 'Grad Student': 'Graduate',
         }
+        # Long-tail site formats, matched after the exact map misses:
+        # ordinals ('4th', 'first') and abbreviated redshirts ('rs sr').
+        ordinal_years = {
+            'first': 'Freshman', 'second': 'Sophomore', 'third': 'Junior',
+            'fourth': 'Senior', 'fifth': 'Graduate', 'sixth': 'Graduate',
+            '1st': 'Freshman', '2nd': 'Sophomore', '3rd': 'Junior',
+            '4th': 'Senior', '5th': 'Graduate', '6th': 'Graduate',
+            '1': 'Freshman', '2': 'Sophomore', '3': 'Junior',
+            '4': 'Senior', '5': 'Graduate', '6': 'Graduate',
+        }
+        abbr_years = {'fr': 'Freshman', 'so': 'Sophomore', 'jr': 'Junior',
+                      'sr': 'Senior', 'gr': 'Graduate',
+                      'rf': 'Redshirt Freshman'}
 
         cleaned = year_text.strip()
-        return year_map.get(cleaned, year_text)
+        # Some layouts leak a height into the year cell ("5'6" So.",
+        # "5-6 Jr."); strip a leading imperial height before matching.
+        cleaned = re.sub(r"^\d+\s*['′-]\s*\d+\s*[\"″']{0,2}\s*", '', cleaned).strip()
+        if cleaned in year_map:
+            return year_map[cleaned]
+        # Lowercase; dots/dashes become spaces; trailing "(4th)" notes drop.
+        low = re.sub(r"\s*\(\s*\w+\s*\)\s*$", '',
+                     re.sub(r"[.\-]+", ' ', cleaned.lower())).strip()
+        low = re.sub(r'\s+', ' ', low)
+        if low in ('', '-', 'n/a'):
+            return ''
+        if low in ordinal_years:
+            return ordinal_years[low]
+        m = re.match(r'^(\S+)\s+(?:year|yr)$', low)
+        if m and m.group(1) in ordinal_years:
+            return ordinal_years[m.group(1)]
+        if low in abbr_years:
+            return abbr_years[low]
+        if low.startswith('rs '):
+            base = abbr_years.get(low[3:])
+            if base and 'Redshirt' not in base:
+                return 'Redshirt ' + base
+        return year_text
+
+    @staticmethod
+    def normalize_jersey(value: str) -> str:
+        """Normalize jersey values, whatever produced them.
+
+        Shared-number cells ("0/0", "1/99") keep the first number;
+        placeholder dashes go blank. Plain numbers pass through.
+        """
+        if not value:
+            return ''
+        v = str(value).strip()
+        if v in ('-', 'N/A', 'NA'):
+            return ''
+        m = re.match(r'^(\d{1,2})\s*/', v)
+        if m:
+            return m.group(1)
+        return v
 
     @staticmethod
     def parse_hometown_school(text: str) -> Dict[str, str]:
