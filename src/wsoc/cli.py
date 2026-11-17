@@ -215,7 +215,10 @@ def cmd_games(args) -> int:
              f"  teams with games    {sum(1 for o in results if o.found)}",
              f"  games saved         {saved:,}"]
     if stale:
-        lines.append(f"  outside season      {stale:,} (wrong-season games, not saved)")
+        reclaimed = sum(o.reclaimed for o in results)
+        note = (f"{reclaimed:,} filed into their own season dir"
+                if reclaimed else "wrong-season games, not saved")
+        lines.append(f"  outside season      {stale:,} ({note})")
     if args.skip_existing:
         lines.append(f"  games skipped       {sum(o.skipped for o in results):,}")
     incomplete = sum(o.incomplete for o in results)
@@ -229,7 +232,10 @@ def cmd_games(args) -> int:
         lines.append(f"  team errors         {len(errors)}")
     lines.append(f"  data dir            {_fmt_path(scraper.data_dir)}")
     _print_summary(lines[0], lines[1:], elapsed=time.monotonic() - start)
-    return 0 if saved >= 1 else 1
+    # A --skip-existing run over a complete archive saves nothing, so
+    # skipped games count as success there; without them, zero saves means
+    # zero games were found and the run failed.
+    return 0 if saved >= 1 or sum(o.skipped for o in results) else 1
 
 
 def cmd_logs(args) -> int:

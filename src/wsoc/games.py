@@ -15,7 +15,10 @@ from the volleyball edition:
 The Sidearm livestats API is sport-agnostic and serves soccer under
 Type 'SoccerGame' for both legacy boxscore.aspx ids and modern segment ids.
 Every fetched JSON is date-checked against the requested season (the "site
-echo" problem applies to soccer sites the same way it does to volleyball's).
+echo" problem applies to soccer sites the same way it does to volleyball's),
+and discovery is verified before bulk-fetching: an id list that samples as
+another season escalates to the schedule pages, which several platforms
+render per-season (data-game-id attributes included).
 """
 
 import json
@@ -101,12 +104,45 @@ def game_ids_from_links(links) -> List[str]:
     return _dedupe(ids)
 
 
+def game_ids_from_dataattrs(html) -> List[str]:
+    """Game ids from Sidearm schedule markup (data-game-id attributes).
+
+    Sidearm server-renders season boxscore links for long-archived seasons
+    but binds recent past seasons' games client-side, listing them as
+    data-game-id attributes on the schedule list items. Those ids are the
+    livestats id namespace, so they feed straight into the same fetch.
+    """
+    return _dedupe(re.findall(r'data-game-id="(\d+)"', html))
+
+
 def schedule_urls(base_url, season) -> List[str]:
-    """Schedule pages to try for a season, most likely first."""
+    """Schedule pages to try for a season, most likely first.
+
+    Both label forms: the 'YYYY-YY' season label, then the start-year form
+    archive-season schedule URLs use on Sidearm sites (whose '2025-26'
+    slug several platforms ignore).
+    """
     urls = [f"{base_url}/schedule/season/{season}/", f"{base_url}/schedule/{season}"]
     for hint in SCHEDULE_PATH_HINTS[1:]:
         urls.append(f"{base_url}/schedule/{season}?path={hint}")
+    start = season_start_year(season)
+    urls.append(f"{base_url}/schedule/{start}")
+    for hint in SCHEDULE_PATH_HINTS[1:]:
+        urls.append(f"{base_url}/schedule/{start}?path={hint}")
+    urls.append(f"{base_url}/schedule/season/{start}/")
     return urls
+
+
+def season_label_for_date(d: date) -> str:
+    """The 'YYYY-YY' season whose start year contains d.
+
+    Unambiguous under the Aug 1 - Jun 30 window except for July, which is
+    in no season's window: season_label_for_date(date(2026, 7, 1)) says
+    '2025-26' even though a July 2026 game is a 2026-27 season game. Callers
+    going from a date to a directory re-check season_date_bounds first.
+    """
+    start = d.year if d.month >= 8 else d.year - 1
+    return f"{start}-{(start + 1) % 100:02d}"
 
 
 def season_date_bounds(season: str) -> Tuple[date, date]:
@@ -150,11 +186,41 @@ def game_in_season(game_json, season: str):
     return lo <= d <= hi
 
 
+def season_list_verdict(ids, season: str, fetch) -> str:
+    """Is this discovered id list plausibly the requested season?
+
+    Fetches at most three game JSONs via fetch (game_id -> JSON dict) and
+    returns 'ok' when any dated one is in-season, 'echo' when at least two
+    are dated out-of-season and none is in-season (all-or-nothing, so a
+    short sample from a mixed list never reads as an echo), and 'unknown'
+    when the sample is undatable or unfetchable.
+    """
+    dated_in = dated_out = 0
+    for game_id in _dedupe(ids)[:3]:
+        game_json = fetch(game_id)
+        if not isinstance(game_json, dict):
+            continue
+        game = game_json.get('Game') or {}
+        if game.get('Type') and game.get('Type') != 'SoccerGame':
+            continue
+        verdict = game_in_season(game_json, season)
+        if verdict is True:
+            dated_in += 1
+        elif verdict is False:
+            dated_out += 1
+    if dated_in:
+        return 'ok'
+    if dated_out >= 2:
+        return 'echo'
+    return 'unknown'
+
+
 def fetch_game_ids_static(base_url, season):
     """Game ids from the season stats page's boxscore links (requests-only).
 
     NOTE: on slug-ignoring sites this serves the current season whatever
-    slug is requested; harmless, because every fetch is date-checked later.
+    slug is requested; callers verify the list (season_list_verdict) and
+    fall back to the schedule pages before bulk-fetching.
     """
     r = requests.get(f"{base_url}/stats/{season}", headers=HEADERS, timeout=30)
     if r.status_code != 200:
@@ -165,7 +231,13 @@ def fetch_game_ids_static(base_url, season):
 
 
 def fetch_game_ids_schedule(base_url, season):
-    """Game ids from any season schedule page's boxscore links (requests-only)."""
+    """Game ids from any season schedule page (requests-only).
+
+    Each candidate page yields boxscore hrefs plus Sidearm's data-game-id
+    attributes (both are the livestats id namespace); the first page with
+    ids wins. On slug-ignoring sites every label form serves the current
+    season — callers verify before bulk-fetching.
+    """
     for url in schedule_urls(base_url, season):
         try:
             r = requests.get(url, headers=HEADERS, timeout=30)
@@ -176,9 +248,9 @@ def fetch_game_ids_schedule(base_url, season):
         links = [a['href'] for a in
                  BeautifulSoup(r.text, "html.parser").find_all('a', href=True)
                  if 'boxscore' in a['href']]
-        ids = game_ids_from_links(links)
+        ids = game_ids_from_dataattrs(r.text) + game_ids_from_links(links)
         if ids:
-            return ids
+            return _dedupe(ids)
     return []
 
 
@@ -230,6 +302,7 @@ class GameOutcome:
     saved: int = 0
     skipped: int = 0
     stale: int = 0      # fetched but dated outside the requested season
+    reclaimed: int = 0  # of those stale fetches, filed into their own season's dir
     incomplete: int = 0  # fetched but IsComplete false (live game)
     failed: int = 0
     method: str = ''
@@ -302,40 +375,96 @@ class GameScraper:
         return self._browser
 
     def discover(self, team, season):
-        """(game_ids, method) for one team: static stats page, then Playwright."""
+        """(game_ids, method) for one team: static pages, then Playwright.
+
+        Echo verification on both static sources. When every static list
+        samples as another season (a slug-ignoring site serving only the
+        current season), the rendered stats page gets one escalation
+        attempt — a browser-bound season selector honors the slug on some
+        installs (1 of 7 echo sites in a live probe). If that also echoes,
+        the static echo list is kept as a fallback (its fetches get
+        reclaimed into the games' own season); only teams with nothing
+        static walk the rendered schedule pages.
+        """
         base_url = team['url']
+        domain = urlparse(base_url).netloc
+        fetch = lambda game_id: fetch_game_json(domain, game_id)
+        static = sched = []
         try:
-            ids = fetch_game_ids_static(base_url, season)
-            if ids:
-                return _dedupe(ids), 'static'
+            static = _dedupe(fetch_game_ids_static(base_url, season))
+            if static and season_list_verdict(static, season, fetch) != 'echo':
+                return static, 'static'
+            sched = _dedupe(fetch_game_ids_schedule(base_url, season))
+            if sched and season_list_verdict(sched, season, fetch) != 'echo':
+                return sched, 'schedule'
         except requests.RequestException as e:
-            logger.debug(f"static stats page failed for {team['team']}: {e}")
-        ids = fetch_game_ids_playwright(self._get_browser(),
-                                        f"{base_url}/stats/{season}")
-        return _dedupe(ids), 'playwright'
+            logger.debug(f"static pages failed for {team['team']}: {e}")
+        browser = self._get_browser()
+        ids = _dedupe(fetch_game_ids_playwright(browser, f"{base_url}/stats/{season}"))
+        if ids and season_list_verdict(ids, season, fetch) != 'echo':
+            return ids, 'playwright'
+        if static or sched:
+            return sched or static, ('schedule' if sched else 'static')
+        if not ids:
+            return [], 'playwright'
+        for url in schedule_urls(base_url, season):
+            sched = _dedupe(fetch_game_ids_playwright(browser, url))
+            if sched and season_list_verdict(sched, season, fetch) != 'echo':
+                return sched, 'schedule-playwright'
+        return ids, 'playwright'
 
     def _requests_discovery(self, team, season):
-        """Phase 1 discovery: requests only. Raises _NeedsBrowser elsewhere."""
+        """Phase 1 discovery: requests only. Raises _NeedsBrowser elsewhere.
+
+        The stats page's id list is verified against the season window;
+        when a page ignores the season slug and lists the current season
+        (the 'site echo'), the schedule pages are tried instead — several
+        platforms render those per-season. When everything still echoes,
+        this raises _NeedsBrowser so the browser path can try the rendered
+        stats page (some installs honor the slug in client-side JS) before
+        falling back to the echo list.
+        """
+        domain = urlparse(team['url']).netloc
+        fetch = lambda gid: fetch_game_json(domain, gid)
+
         try:
             ids = fetch_game_ids_static(team['url'], season)
         except requests.RequestException as e:
             logger.debug(f"request discovery for {team['team']}: {e} -> trying browser")
             raise _NeedsBrowser(team['team']) from e
+        ids = _dedupe(ids)
+        if ids and season_list_verdict(ids, season, fetch) != 'echo':
+            return ids, 'static'
         if ids:
-            return _dedupe(ids), 'static'
-        ids = fetch_game_ids_schedule(team['url'], season)
-        if ids:
-            return _dedupe(ids), 'static'
+            logger.info(f"{team['team']}: stats page echoes another season "
+                        f"for {season}; trying schedule pages")
+        try:
+            sched = _dedupe(fetch_game_ids_schedule(team['url'], season))
+        except requests.RequestException as e:
+            logger.debug(f"schedule discovery for {team['team']}: {e}")
+            sched = []
+        if sched and season_list_verdict(sched, season, fetch) != 'echo':
+            return sched, 'schedule'
+        # Both static sources are absent, or everything echoes: escalate to
+        # the browser path (a rendered stats page may honor the season; the
+        # echo list stays as that path's fallback).
         raise _NeedsBrowser(team['team'])
 
     def _fetch_one(self, team, season, game_id, out_dir) -> Tuple[str, Optional[Path]]:
-        """('saved'|'skipped'|'stale'|'incomplete'|'failed', path) for one game fetch.
+        """('saved'|'skipped'|'reclaimed'|'stale'|'incomplete'|'failed', path)
+        for one game fetch.
 
         Payloads whose Type is not 'SoccerGame' fail fast (they would only
         be re-filtered at log-build time), and a feed that marks the game
-        IsComplete=False — a live game — is not archived at all, so a
-        later run can fetch the finished version. Transient fetch
-        failures get one retry.
+        IsComplete=False — a live game — is not archived at all, so a later
+        run can fetch the finished version. Discovered lists never mix
+        seasons, so a dated SoccerGame outside the requested window belongs
+        to exactly one other season (the site-echo case, where a
+        slug-ignoring site serves the current season whole): that fetch is
+        filed into its own season's directory ('reclaimed') rather than
+        discarded. A date in no season window (July) stays 'stale', as do
+        reclaim targets that already exist under --skip-existing. Transient
+        fetch failures get one retry.
         """
         domain = urlparse(team['url']).netloc
         path = out_dir / f"{game_id}.json"
@@ -358,15 +487,32 @@ class GameScraper:
             logger.debug(f"game {game_id}: payload type {game_type}, not "
                          f"soccer; not saved")
             return 'failed', None
-        verdict = game_in_season(game_json, season)
-        if verdict is False:
-            logger.debug(f"game {game_id} ({game_date_from_json(game_json)}) outside "
-                         f"{season}; not saved")
-            return 'stale', None
         if game.get('IsComplete') is False:
             logger.debug(f"game {game_id}: IsComplete is false (live game); "
                          f"not saved")
             return 'incomplete', None
+        verdict = game_in_season(game_json, season)
+        if verdict is False:
+            d = game_date_from_json(game_json)
+            target = season_label_for_date(d) if d is not None else None
+            lo, hi = season_date_bounds(target) if target else (None, None)
+            if target is None or not (lo <= d <= hi):
+                logger.debug(f"game {game_id} ({game_date_from_json(game_json)}) "
+                             f"outside {season} and no season window; not saved")
+                return 'stale', None
+            # Site echo: the game is the current season's, which this run is
+            # not; file it into that season's archive rather than refetching
+            # it there later.
+            out_dir = self.data_dir / target / slugify(team)
+            path = out_dir / f"{game_id}.json"
+            if self.skip_existing and path.exists():
+                return 'reclaimed', None
+            logger.debug(f"game {game_id} ({game_date_from_json(game_json)}) is "
+                         f"{target}, not {season}; filed under {target}")
+            out_dir.mkdir(parents=True, exist_ok=True)
+            with open(path, 'w', encoding='utf-8') as f:
+                json.dump(game_json, f, ensure_ascii=False, indent=4)
+            return 'reclaimed', path
         out_dir.mkdir(parents=True, exist_ok=True)
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(game_json, f, ensure_ascii=False, indent=4)
@@ -410,6 +556,9 @@ class GameScraper:
                     outcome.files.append(path)
                 elif status == 'stale':
                     outcome.stale += 1
+                elif status == 'reclaimed':
+                    outcome.stale += 1
+                    outcome.reclaimed += 1
                 elif status == 'skipped':
                     outcome.skipped += 1
                 elif status == 'incomplete':

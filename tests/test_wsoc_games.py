@@ -41,6 +41,19 @@ def test_season_date_bounds():
     assert hi == date(2026, 6, 30)
 
 
+def test_season_label_for_date():
+    assert games.season_label_for_date(date(2025, 8, 12)) == '2025-26'
+    assert games.season_label_for_date(date(2025, 11, 3)) == '2025-26'
+    assert games.season_label_for_date(date(2026, 6, 30)) == '2025-26'
+    # a January-to-June date belongs to the started-year season (the
+    # spring-2021 exception works out the same way)
+    assert games.season_label_for_date(date(2026, 2, 3)) == '2025-26'
+    assert games.season_label_for_date(date(2021, 2, 3)) == '2020-21'
+    # July is in no season's window and the label arithmetic picks the
+    # previous year's label; the reclaim path re-checks season_date_bounds.
+    assert games.season_label_for_date(date(2026, 7, 1)) == '2025-26'
+
+
 def test_slugify():
     team = {'ncaa_id': 26172, 'team': "A&M-Corpus Christi Islanders"}
     # '&' and dropped punctuation match the wbb/vb slug convention.
@@ -60,6 +73,60 @@ def test_schedule_urls_try_hints():
     urls = games.schedule_urls('https://example.com/sports/womens-soccer', '2025-26')
     assert urls[0] == 'https://example.com/sports/womens-soccer/schedule/season/2025-26/'
     assert any('path=wsoc' in u for u in urls)
+    # the start-year label form follows the full-label variants
+    urls_by_start = [u for u in urls if u.endswith('/schedule/2025')
+                     or '/schedule/2025?' in u]
+    assert urls_by_start
+
+
+def test_game_ids_from_dataattrs():
+    html = ('<li class="sidearm-schedule-game" data-game-id="7014" data-sport-id="13">x</li>'
+            '<li data-game-id="7014">dup</li>'
+            '<li data-game-id="7033" data-game-opponent-id="">y</li>')
+    assert games.game_ids_from_dataattrs(html) == ['7014', '7033']
+    assert games.game_ids_from_dataattrs('<p>no ids here</p>') == []
+
+
+def _season_list_verdict(ids, season, responses):
+    """responses: list of game JSONs (or None) handed out fetch-call order."""
+    from collections import deque
+    queue = deque(responses)
+    calls = []
+    fetch = lambda gid: (calls.append(gid), queue.popleft() if queue else None)[1]
+    return games.season_list_verdict(ids, season, fetch)
+
+
+def _dated(date, game_type='SoccerGame'):
+    return {'Game': {'DateUTC': date, 'Type': game_type}}
+
+
+def test_season_list_verdict_ok_in_season():
+    verdict = _season_list_verdict(['1'], '2026-27', [_dated('2026-08-12T07:00:00Z')])
+    assert verdict == 'ok'
+
+
+def test_season_list_verdict_echo():
+    # all sampled games dated in the following season; a full sample (2+) reads
+    # as an echo
+    responses = [_dated('2027-09-01'), _dated('2027-09-15')]
+    assert _season_list_verdict(['1', '2'], '2026-27', responses) == 'echo'
+
+
+def test_season_list_verdict_single_outlier_not_echo():
+    # one dated out-of-window (plus undated noise) is not enough to call echo
+    responses = [_dated('2027-09-01'), None]
+    assert _season_list_verdict(['1', '2'], '2026-27', responses) == 'unknown'
+
+
+def test_season_list_verdict_mixed_reads_ok():
+    responses = [_dated('2027-09-01'), _dated('2026-08-12T07:00:00Z')]
+    assert _season_list_verdict(['1', '2'], '2026-27', responses) == 'ok'
+
+
+def test_season_list_verdict_non_soccer_and_unfetchable_unknown():
+    responses = [None, {'Game': {'Type': 'BasketballGame', 'DateUTC': '2027-09-01'}}]
+    assert _season_list_verdict(['1', '2'], '2026-27', responses) == 'unknown'
+    assert _season_list_verdict([], '2026-27', []) == 'unknown'
 
 
 def test_game_date_from_json():
@@ -161,9 +228,10 @@ TEAM = {'ncaa_id': 26172, 'team': 'A&M-Corpus Christi',
 def _fetch(monkeypatch, tmp_path, per_game, scraper=None, season='2026-27'):
     """Run _fetch_one per game; per_game is a list of response lists, one
     response per fetch attempt within that game (a JSON dict or None).
-    Returns (statuses, files_on_disk, total_fetch_calls)."""
+    Returns (statuses, requested-season files_on_disk, total_fetch_calls).
+    The scraper's data_dir is tmp_path/'archive' unless one is passed."""
     from collections import deque
-    scraper = scraper or GameScraper()
+    scraper = scraper or GameScraper(data_dir=tmp_path / 'archive')
     queues = {str(100 + i): deque(responses) for i, responses in enumerate(per_game)}
     calls = {'n': 0}
 
@@ -225,3 +293,120 @@ def test_fetch_one_skip_existing_avoids_refetch(monkeypatch, tmp_path):
     assert statuses == [('skipped', None)]
     assert files == ['100.json']           # existing file untouched
     assert calls == 0                      # never hit the network
+
+
+# ------------------------------------------------------- reclaim (echo) tests
+
+def _echo_discovery(monkeypatch, static_ids, sched_ids, rendered=None):
+    """Every requested-season list echoes (fixture is dated 2026-08-12, so
+    asking for 2025-26 makes the sample read as another season)."""
+    monkeypatch.setattr(games, 'fetch_game_ids_static',
+                        lambda url, season: list(static_ids))
+    monkeypatch.setattr(games, 'fetch_game_ids_schedule',
+                        lambda url, season: list(sched_ids))
+    monkeypatch.setattr(games, 'fetch_game_json', lambda d, gid: load_fixture())
+    if rendered is not None:
+        monkeypatch.setattr(games, 'fetch_game_ids_playwright',
+                            lambda browser, url: list(rendered))
+
+
+def test_requests_discovery_honored_static(monkeypatch):
+    _echo_discovery(monkeypatch, ['100'], ['101'])
+    assert GameScraper()._requests_discovery(TEAM, '2026-27') == (['100'], 'static')
+
+
+def test_requests_discovery_honored_schedule(monkeypatch):
+    _echo_discovery(monkeypatch, [], ['101'])
+    assert GameScraper()._requests_discovery(TEAM, '2026-27') == (['101'], 'schedule')
+
+
+def test_requests_discovery_total_echo_escalates_to_browser(monkeypatch):
+    # Both static sources echo (2+ dated out-of-window ids): do not
+    # bulk-fetch the echo list here — raise so the browser path can try the
+    # rendered stats page.
+    _echo_discovery(monkeypatch, ['100', '101'], ['101', '102'])
+    with pytest.raises(games._NeedsBrowser):
+        GameScraper()._requests_discovery(TEAM, '2025-26')
+
+
+def test_discover_rendered_stats_recovers_echo_team(monkeypatch):
+    # A rendered page that honors the season slug wins over the echo lists.
+    data = load_fixture()
+    inseason = {'Game': {'DateUTC': '2025-09-13T23:00:00Z', 'Type': 'SoccerGame'}}
+    monkeypatch.setattr(games, 'fetch_game_ids_static',
+                        lambda url, season: ['100', '101'])
+    monkeypatch.setattr(games, 'fetch_game_ids_schedule',
+                        lambda url, season: ['101', '102'])
+    monkeypatch.setattr(games, 'fetch_game_json',
+                        lambda d, gid: inseason if gid in ('200', '201') else data)
+    monkeypatch.setattr(games, 'fetch_game_ids_playwright',
+                        lambda browser, url: ['200', '201'])
+    scraper = GameScraper()
+    scraper._browser = object()
+    assert scraper.discover(TEAM, '2025-26') == (['200', '201'], 'playwright')
+
+
+def test_discover_rendered_echo_returns_static_fallback(monkeypatch):
+    # A rendered stats page that also echoes leaves the team with its static
+    # echo list (the per-game date check reclaims it); the browser is
+    # started for the one escalation attempt but the schedule pages are not
+    # walked.
+    monkeypatch.setattr(games, 'fetch_game_ids_static',
+                        lambda url, season: ['100', '101'])
+    monkeypatch.setattr(games, 'fetch_game_ids_schedule',
+                        lambda url, season: ['101', '102'])
+    monkeypatch.setattr(games, 'fetch_game_json', lambda d, gid: load_fixture())
+
+    rendered = ['x']
+
+    def fake_render(browser, url):
+        assert rendered == ['x']            # one escalation attempt: stats only
+        return ['102', '103']
+    monkeypatch.setattr(games, 'fetch_game_ids_playwright', fake_render)
+    scraper = GameScraper()
+    scraper._browser = object()
+    assert scraper.discover(TEAM, '2025-26') == (['101', '102'], 'schedule')
+
+
+def test_fetch_one_reclaims_out_of_season_game(monkeypatch, tmp_path):
+    # Requesting 2025-26, the fixture game (2026-08-12) belongs to 2026-27:
+    # the site-echo case. It files into that season's archive, not out_dir.
+    scraper = GameScraper(data_dir=tmp_path / 'archive')
+    statuses, files, calls = _fetch(monkeypatch, tmp_path, [[load_fixture()]],
+                                    scraper=scraper, season='2025-26')
+    target = (tmp_path / 'archive' / '2026-27' / '26172-a&m-corpus-christi'
+              / '100.json')
+    assert statuses == [('reclaimed', target)]
+    assert target.exists()
+    assert json.loads(target.read_text()) == load_fixture()
+    assert files == []
+
+
+def test_fetch_one_reclaim_skips_existing_target(monkeypatch, tmp_path):
+    scraper = GameScraper(data_dir=tmp_path / 'archive', skip_existing=True)
+    target = (tmp_path / 'archive' / '2026-27' / '26172-a&m-corpus-christi'
+              / '100.json')
+    target.parent.mkdir(parents=True)
+    target.write_text('{"already": "here"}')
+    statuses, _, calls = _fetch(monkeypatch, tmp_path, [[load_fixture()]],
+                                scraper=scraper, season='2025-26')
+    assert statuses == [('reclaimed', None)]
+    assert json.loads(target.read_text()) == {'already': 'here'}
+
+
+def test_fetch_one_stale_when_date_in_no_season(monkeypatch, tmp_path):
+    # July is outside every season's Aug 1 - Jun 30 window.
+    data = load_fixture()
+    data['Game']['DateUTC'] = '2026-07-10T07:00:00Z'
+    statuses, files, _ = _fetch(monkeypatch, tmp_path, [[data]], season='2026-27')
+    assert statuses == [('stale', None)]
+    assert files == []
+
+
+def test_fetch_one_incomplete_out_of_season_not_reclaimed(monkeypatch, tmp_path):
+    # A live game from the echoed season is not filed yet, so a later run
+    # picks up the finished version.
+    data = load_fixture()
+    data['Game']['IsComplete'] = False
+    statuses, _, _ = _fetch(monkeypatch, tmp_path, [[data]], season='2025-26')
+    assert statuses == [('incomplete', None)]
