@@ -5,7 +5,6 @@
 .Ruserdata
 
 # Generated data files
-data/game-logs/
 data/output/
 data/games-wsoc/
 
