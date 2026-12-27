@@ -23,7 +23,7 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-from rosters.extractors import FieldExtractors
+from roster_fields import FieldExtractors
 
 from wsoc.games import REPO_ROOT
 

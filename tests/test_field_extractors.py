@@ -1,6 +1,6 @@
 import pytest
 
-from rosters.extractors import FieldExtractors as FE
+from roster_fields import FieldExtractors as FE
 
 fe_position = FE.extract_position
 fe_year = FE.normalize_academic_year

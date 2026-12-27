@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soccer Roster Editor</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabulator/6.3.1/css/tabulator_simple.min.css" integrity="sha384-V4N7xA98XpwXEziukVT23ibnUCmr8LbIxUQpT4PSUD3yp1TgQyMvrAAelVOuO0C0" crossorigin="anonymous">
+<style>
+  :root {
+    --bg: #fafaf9; --panel: #ffffff; --text: #1c1917; --muted: #78716c; --border: #e7e5e4;
+    --accent: #1d4ed8; --corrected: #ecfdf5; --pending: #fef9c3; --danger: #b91c1c; --warn: #fffbeb;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: flex; flex-direction: column; font: 14px/1.4 system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+  header { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--border); background: var(--panel); flex-wrap: wrap; }
+  header h1 { font-size: 16px; margin: 0 8px 0 0; }
+  header .count { color: var(--muted); }
+  header .spacer { flex: 1; }
+  button { font: inherit; padding: 6px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); cursor: pointer; }
+  button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  button.danger { color: var(--danger); }
+  button:disabled { opacity: .45; cursor: default; }
+  main { display: flex; flex: 1; min-height: 0; }
+  #grid-wrap { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  #report { display: none; padding: 8px 16px; background: var(--warn); border-bottom: 1px solid var(--border); }
+  #report summary { cursor: pointer; }
+  #report table { border-collapse: collapse; margin-top: 6px; font-size: 13px; }
+  #report td, #report th { padding: 2px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+  #grid { flex: 1; }
+  aside { width: 300px; border-left: 1px solid var(--border); background: var(--panel); overflow-y: auto; padding: 12px; }
+  aside h2 { font-size: 14px; margin: 0 0 8px; }
+  .batch { border: 1px solid var(--border); border-radius: 6px; padding: 8px; margin-bottom: 8px; }
+  .batch .meta { color: var(--muted); font-size: 12px; }
+  .batch .note { margin: 4px 0; }
+  .batch button { padding: 2px 8px; font-size: 12px; }
+  .tabulator-cell.corrected { background: var(--corrected) !important; }
+  .tabulator-row.ambiguous { color: var(--muted); font-style: italic; }
+  header select { font: inherit; padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); }
+  .tabulator-cell.pending { background: var(--pending) !important; }
+  dialog { border: 1px solid var(--border); border-radius: 8px; padding: 16px; width: min(440px, 92vw); }
+  dialog h3 { margin: 0 0 12px; font-size: 15px; }
+  dialog label { display: block; margin: 8px 0 4px; font-weight: 600; }
+  dialog input, dialog select, dialog textarea { width: 100%; font: inherit; padding: 6px; border: 1px solid var(--border); border-radius: 6px; }
+  dialog .hint { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  dialog .actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+  @media (max-width: 900px) {
+    body { height: auto; }
+    main { flex-direction: column; }
+    #grid-wrap { height: 70vh; }
+    aside { width: auto; border-left: 0; border-top: 1px solid var(--border); }
+  }
+  a.profile { color: var(--accent); text-decoration: none; }
+  #toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--text); color: #fff; padding: 8px 14px; border-radius: 6px; display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Soccer Roster Editor</h1>
+  <select id="season" aria-label="Season"></select>
+  <span class="count" id="count"></span>
+  <span class="count">Filters: = blank, ! filled, =text exact</span>
+  <span class="spacer"></span>
+  <button id="save-pending" class="primary" disabled>Save edits</button>
+  <button id="discard-pending" disabled>Discard</button>
+  <button id="bulk">Bulk set filtered…</button>
+  <button id="delete" class="danger" disabled>Delete selected</button>
+  <button id="clear-filters">Clear filters</button>
+</header>
+<main>
+  <div id="grid-wrap">
+    <div id="report"></div>
+    <div id="grid"></div>
+  </div>
+  <aside>
+    <h2>Correction batches</h2>
+    <div id="batches"></div>
+  </aside>
+</main>
+
+<dialog id="note-dialog">
+  <form method="dialog">
+    <h3 id="note-title"></h3>
+    <div id="note-extra"></div>
+    <div id="note-field">
+      <label for="note-input">Note (why)</label>
+      <textarea id="note-input" rows="2" required></textarea>
+    </div>
+    <div class="hint" id="note-hint"></div>
+    <div class="actions">
+      <button type="button" id="note-cancel">Cancel</button>
+      <button value="ok" class="primary" id="note-ok">Save</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tabulator/6.3.1/js/tabulator.min.js" integrity="sha384-SKSq3cuuVWdfrjtLz9wNlqE0bMc903yMS5zGnFtwvfddplgxa1hywtiLyw1CbSHO" crossorigin="anonymous"></script>
+<script>
+let table, meta, season;
+const label = (key) => key.startsWith("wsoc-") ? `Women's ${key.slice(5)}` : `Men's ${key.slice(5)}`;
+const pending = new Map();   // pendingKey(row, column) -> {key, column, new_value, original}
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const plural = (n, word) => `${n.toLocaleString()} ${word}${n === 1 ? "" : "s"}`;
+const clean = (s) => String(s ?? "").trim().replace(/\s+/g, " ");
+const pendingKey = (row, column) => JSON.stringify([row._key, column]);
+
+function toast(message, ms = 3500) {
+  const t = $("toast"); t.textContent = message; t.style.display = "block";
+  clearTimeout(toast.timer); toast.timer = setTimeout(() => (t.style.display = "none"), ms);
+}
+const fail = (err) => toast(err.message, 9000);
+
+// Every call is scoped to the season being edited
+async function api(method, path, body) {
+  const url = new URL(path, location.href);
+  if (season) url.searchParams.set("season", season);
+  const res = await fetch(url, { method, headers: { "Content-Type": "application/json" }, body: body && JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw Object.assign(new Error(data.error || res.statusText), { status: res.status });
+  return data;
+}
+
+// Resolves to the note (or true when no note is needed), or null if cancelled.
+function ask(title, { hint = "", html = "", note = true, ok = "Save" } = {}) {
+  const d = $("note-dialog");
+  $("note-title").textContent = title;
+  $("note-hint").textContent = hint;
+  $("note-extra").innerHTML = html;
+  $("note-field").hidden = !note;
+  $("note-input").required = note;
+  $("note-input").value = "";
+  $("note-ok").textContent = ok;
+  d.returnValue = "";   // otherwise Esc would repeat the previous answer
+  d.showModal();
+  (d.querySelector("#note-extra select, #note-extra input") || (note ? $("note-input") : $("note-ok"))).focus();
+  return new Promise((resolve) => d.addEventListener("close", () => {
+    if (d.returnValue !== "ok") return resolve(null);
+    resolve(note ? clean($("note-input").value) || null : true);
+  }, { once: true }));
+}
+$("note-cancel").onclick = () => $("note-dialog").close("");
+
+const discardOk = async () => !pending.size ||
+  !!(await ask(`Discard ${plural(pending.size, "unsaved edit")}?`, { note: false, ok: "Discard" }));
+
+function buildColumns() {
+  const cols = [
+    { formatter: "rowSelection", titleFormatter: "rowSelection", titleFormatterParams: { rowRange: "active" }, hozAlign: "center",
+      headerSort: false, width: 36, frozen: true, cellClick: (e, cell) => cell.getRow().toggleSelect() },
+    { title: "", field: "_link", headerSort: false, width: 34, frozen: true, tooltip: "Open the player's page",
+      formatter: (cell) => {
+        const url = cell.getRow().getData().url;
+        return /^https?:/.test(url) ? `<a class="profile" href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Player page">↗</a>` : "";
+      } },
+  ];
+  for (const c of meta.columns) {
+    const def = { title: c, field: c, headerFilter: "input", headerFilterPlaceholder: "filter",
+                  width: { team: 200, name: 170, jersey: 80, position: 90, class: 100, height: 80, division: 90, ncaa_id: 90, url: 300 }[c] || 180, frozen: c === "team" || c === "name",
+                  sorter: c === "jersey" ? (a, b) => (parseInt(a) || 0) - (parseInt(b) || 0) : "string" };
+    if (meta.editable.includes(c)) {
+      def.editor = "input";
+      def.editable = (cell) => !cell.getRow().getData()._ambiguous;
+      def.editorParams = { selectContents: true };
+    }
+    // "=" matches blank cells and "!" filled ones; "=text" matches the whole value
+    def.headerFilterFunc = (term, value) => {
+      const v = String(value ?? "").trim().toLowerCase(), t = String(term).trim().toLowerCase();
+      if (t.startsWith("=")) return v === t.slice(1).trim();
+      if (t === "!") return v !== "";
+      return v.includes(t);
+    };
+    cols.push(def);
+  }
+  return cols;
+}
+
+function rowFormatter(row) {
+  const el = row.getElement(), data = row.getData();
+  el.classList.toggle("ambiguous", data._ambiguous);
+  if (data._ambiguous) el.title = "Same school, name and jersey as another row, so it can't be corrected here";
+  for (const cell of row.getCells()) {
+    const f = cell.getField();
+    if (!f) continue;
+    cell.getElement().classList.toggle("corrected", data._corrected.includes(f));
+    cell.getElement().classList.toggle("pending", pending.has(pendingKey(data, f)));
+  }
+}
+
+function updateButtons() {
+  $("save-pending").disabled = $("discard-pending").disabled = pending.size === 0;
+  $("save-pending").textContent = pending.size ? `Save ${plural(pending.size, "edit")}` : "Save edits";
+  $("delete").disabled = table.getSelectedRows().length === 0;
+  $("count").textContent = `${table.getDataCount("active").toLocaleString()} of ${plural(table.getDataCount(), "player")}`;
+}
+
+function showReport({ unmatched = [], stale = [] } = {}) {
+  const el = $("report");
+  const section = (list, summary, current) => !list.length ? "" : `<details><summary><b>${list.length}</b> ${summary}</summary><table>
+    <tr><th>team</th><th>player</th><th>change</th><th>was</th>${current ? "<th>now scraped</th>" : ""}<th>corrected to</th><th>note</th></tr>
+    ${list.map((e) => `<tr><td>${esc(e.team)}</td><td>${esc(e.name)}</td><td>${esc(e.column || "delete")}</td><td>${esc(e.old_value)}</td>${current ? `<td>${esc(e.current)}</td>` : ""}<td>${esc(e.new_value)}</td><td>${esc(e.note)}</td></tr>`).join("")}</table></details>`;
+  el.innerHTML = section(unmatched, "correction(s) not applied: the player is no longer in the scraped roster under that name and jersey", false) +
+    section(stale, "correction(s) applied, but the scraped value has changed since the edit", true);
+  el.style.display = el.innerHTML ? "block" : "none";
+}
+
+async function loadBatches() {
+  const batches = await api("GET", "/api/batches");
+  const change = (c) => `<div class="meta">${esc(c.name)} (${esc(c.team)}): ${c.action === "delete_row" ? "deleted"
+    : `${esc(c.column)} ${esc(c.old_value) || "blank"} → ${esc(c.new_value) || "blank"}`}</div>`;
+  $("batches").innerHTML = batches.length ? batches.map((b) => `
+    <div class="batch">
+      <div class="meta">${esc(b.edited_at.replace("T", " "))} · ${plural(b.count, "change")}</div>
+      <div class="note">${esc(b.note)}</div>
+      ${b.changes.map(change).join("")}
+      ${b.count > b.changes.length ? `<div class="meta">and ${b.count - b.changes.length} more</div>` : ""}
+      <button data-batch="${esc(b.batch_id)}">Undo</button>
+    </div>`).join("") : `<div class="meta">No corrections for this season yet.</div>`;
+}
+
+async function reload() {
+  meta = await api("GET", "/api/rows");
+  pending.clear();
+  await table.replaceData(meta.rows);
+  showReport(meta.report);
+  updateButtons();
+  await loadBatches();
+}
+
+async function save(changes, note, force = false) {
+  try {
+    const res = await api("POST", "/api/corrections", { note, changes, force });
+    await reload();
+    toast(`Saved ${plural(res.saved, "change")}`);
+  } catch (err) {
+    if (err.status !== 409) return fail(err);
+    if (await ask(err.message, { note: false, ok: "Save anyway" })) return save(changes, note, true);
+  }
+}
+
+function buildTable() {
+  if (table) table.destroy();
+  table = new Tabulator("#grid", {
+    data: meta.rows, index: "_row", columns: buildColumns(), layout: "fitData", height: "100%",
+    selectableRows: false, rowFormatter, placeholder: "No players match",
+  });
+  table.on("cellEdited", (cell) => {
+    const row = cell.getRow().getData(), column = cell.getField(), k = pendingKey(row, column);
+    const original = pending.has(k) ? pending.get(k).original : cell.getOldValue() ?? "";
+    if (clean(cell.getValue()) === clean(original)) pending.delete(k);
+    else pending.set(k, { key: row._key, column, new_value: cell.getValue() ?? "", original });
+    rowFormatter(cell.getRow());
+    updateButtons();
+  });
+  table.on("dataFiltered", () => setTimeout(updateButtons));
+  table.on("rowSelectionChanged", updateButtons);
+  table.on("tableBuilt", updateButtons);
+}
+
+async function loadSeason(next) {
+  season = next;
+  $("season").value = season;
+  const url = new URL(location.href);
+  url.searchParams.set("season", season);
+  history.replaceState(null, "", url);
+  document.title = `Soccer Roster Editor ${label(season)}`;
+  meta = await api("GET", "/api/rows");
+  pending.clear();
+  buildTable();
+  showReport(meta.report);
+  await loadBatches();
+}
+
+async function init() {
+  const { seasons, default: fallback } = await api("GET", "/api/seasons");
+  $("season").innerHTML = seasons
+    .map((s) => `<option value="${esc(s)}">${esc(label(s))}</option>`)
+    .join("");
+  const requested = new URLSearchParams(location.search).get("season");
+  await loadSeason(seasons.includes(requested) ? requested : fallback);
+}
+
+$("season").onchange = async (e) => {
+  const next = e.target.value;
+  if (!(await discardOk())) { e.target.value = season; return; }
+  loadSeason(next).catch(fail);
+};
+
+$("save-pending").onclick = async () => {
+  const note = await ask(`Save ${plural(pending.size, "edit")}`, { hint: "All of these edits are saved together with this note." });
+  if (note) save([...pending.values()].map(({ key, column, new_value }) => ({ key, column, new_value, action: "set" })), note);
+};
+
+$("discard-pending").onclick = async () => { if (await discardOk()) reload().catch(fail); };
+
+$("bulk").onclick = async () => {
+  if (!(await discardOk())) return;
+  if (pending.size) await reload();
+  const rows = table.getData("active").filter((row) => !row._ambiguous);
+  if (!rows.length) return toast("No players match the filters");
+  const note = await ask(`Set a value for ${plural(rows.length, "filtered player")}`, {
+    hint: "Leave the value empty to blank it. Players who already have the value are skipped.",
+    html: `<label for="bulk-col">Column</label><select id="bulk-col">${meta.editable.filter((c) => !["name", "jersey", "url"].includes(c)).map((c) => `<option>${esc(c)}</option>`).join("")}</select>
+           <label for="bulk-val">New value</label><input id="bulk-val" autocomplete="off">`,
+  });
+  if (!note) return;
+  const column = $("bulk-col").value, value = clean($("bulk-val").value);
+  const changes = rows.filter((row) => row[column] !== value).map((row) => ({ key: row._key, column, new_value: value, action: "set" }));
+  if (!changes.length) return toast("No players would change");
+  save(changes, note);
+};
+
+$("delete").onclick = async () => {
+  const rows = table.getSelectedData();
+  if (rows.some((row) => row._ambiguous)) return toast("Some selected rows can't be told apart, so they can't be deleted here");
+  if (!(await discardOk())) return;
+  const names = rows.slice(0, 5).map((r) => `${esc(r.name)} (${esc(r.team)})`).join("<br>");
+  const note = await ask(`Delete ${plural(rows.length, "player")}`, {
+    hint: "You can restore them with Undo.", html: `<div>${names}${rows.length > 5 ? "<br>…" : ""}</div>`, ok: "Delete" });
+  if (note) save(rows.map((row) => ({ key: row._key, action: "delete_row" })), note);
+};
+
+$("clear-filters").onclick = () => table.clearHeaderFilter();
+
+$("batches").onclick = async (e) => {
+  const id = e.target.dataset.batch;
+  if (!id || !(await discardOk())) return;
+  if (!(await ask("Undo this batch?", { hint: "Its corrections are removed and the rosters are rebuilt.", note: false, ok: "Undo" }))) return;
+  try {
+    const res = await api("DELETE", `/api/batches/${encodeURIComponent(id)}`);
+    await reload();
+    toast(`Removed ${plural(res.removed, "correction")}`);
+  } catch (err) { fail(err); }
+};
+
+window.addEventListener("beforeunload", (e) => { if (pending.size) e.preventDefault(); });
+
+init().catch((err) => { document.body.innerHTML = `<p style="padding:16px">Could not load the rosters: ${esc(err.message)}</p>`; });
+</script>
+</body>
+</html>

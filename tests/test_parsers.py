@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 from bs4 import BeautifulSoup
 
-from rosters import parsers
+import roster_parsers as parsers
 
 FIXTURES = Path(__file__).resolve().parent / 'fixtures'
 
