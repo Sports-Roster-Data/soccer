@@ -1,27 +1,4 @@
 ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,high_school,previous_school,url
-30123,Academy of Art,2025,II,1,Florian Grollmann,GK,"6'4""",Redshirt Freshman,Communications & Media Technologies,"Recklinghausen, Germany",,MidAmerica Nazarene,https://artuathletics.com/sports/mens-soccer/roster/florian-grollmann/4929
-30123,Academy of Art,2025,II,2,Xander Cleaves,M,"5'10""",Sophomore,Communications & Media Technologies,"Brantford, Ontario, Canada",,Collége Bourget,https://artuathletics.com/sports/mens-soccer/roster/xander-cleaves/4773
-30123,Academy of Art,2025,II,3,Elijah Cofer,D,"6'2""",Senior,Communications & Media Technologies,"La Puente, Calif.",,Azusa Pacific,https://artuathletics.com/sports/mens-soccer/roster/elijah-cofer/4890
-30123,Academy of Art,2025,II,4,Teo Benedick,D,"5'11""",Junior,Fashion Styling,"Geneva, Switzerland",,ECCG Aimée-Stitelmann,https://artuathletics.com/sports/mens-soccer/roster/teo-benedick/4772
-30123,Academy of Art,2025,II,5,Chris Stokes,D,"6'5""",Senior,Communications & Media Technologies,London,,Flagler College,https://artuathletics.com/sports/mens-soccer/roster/chris-stokes/4784
-30123,Academy of Art,2025,II,6,Joey Glaab,M,"6'0""",Sophomore,Industrial Design,"Chandler, Ariz.",,Hamilton High School,https://artuathletics.com/sports/mens-soccer/roster/joey-glaab/4777
-30123,Academy of Art,2025,II,7,Andrea Mercanti,M,"5'7""",Freshman,Communications & Media Technologies,"Rome, Italy",,Istituto Minerva,https://artuathletics.com/sports/mens-soccer/roster/andrea-mercanti/4894
-30123,Academy of Art,2025,II,8,Keita Goto,M,"5'7""",Freshman,Advertising,"Shizuoka, Japan",,Shimizudani High School,https://artuathletics.com/sports/mens-soccer/roster/keita-goto/4932
-30123,Academy of Art,2025,II,9,Elvis Mensah,F,"5'9""",Redshirt Junior,Communications & Media Technologies,"San Luis Obispo, Calif.",,San Luis Obispo High School,https://artuathletics.com/sports/mens-soccer/roster/elvis-mensah/4780
-30123,Academy of Art,2025,II,10,Adrian Lechuga,F,"5'7""",Junior,Motion Pictures & Television,"Romeoville, Ill.",,Eastern Illinois,https://artuathletics.com/sports/mens-soccer/roster/adrian-lechuga/4892
-30123,Academy of Art,2025,II,11,Audie Garza,F,"5'8""",Redshirt Freshman,Photography,"Manteca, Calif.",,Sierra High School,https://artuathletics.com/sports/mens-soccer/roster/audie-garza/4776
-30123,Academy of Art,2025,II,12,Brody Duff,D,"5'11""",Sophomore,Communications & Media Technologies,Phoenix,,Horizon High School,https://artuathletics.com/sports/mens-soccer/roster/brody-duff/4774
-30123,Academy of Art,2025,II,13,Thomas Plowman,GK,"5'7""",Redshirt Junior,Graphic Design,"Cambridge, England",,Bryant & Stratton College,https://artuathletics.com/sports/mens-soccer/roster/thomas-plowman/4782
-30123,Academy of Art,2025,II,14,Kristian Lonvig,F,"6'4""",Junior,Communications & Media Technologies,"Middelfart, Denmark",,Monmouth University,https://artuathletics.com/sports/mens-soccer/roster/kristian-lonvig/4947
-30123,Academy of Art,2025,II,15,Abraham Jasso,M,"5'11""",Junior,Graphic Design,"Indio, Calif.",,College of the Desert,https://artuathletics.com/sports/mens-soccer/roster/abraham-jasso/4891
-30123,Academy of Art,2025,II,16,Guilherme Benites da Silva,F,"6'1""",Graduate,Architecture,"Caxias do Sul, Brazil",,Salem University,https://artuathletics.com/sports/mens-soccer/roster/guilherme-benites-da-silva/4933
-30123,Academy of Art,2025,II,17,Kaleb Carrasco,D,"5'10""",Freshman,Landscape Architecture,"Bakersfield, Calif.",,Stockdale High School,https://artuathletics.com/sports/mens-soccer/roster/kaleb-carrasco/4889
-30123,Academy of Art,2025,II,18,Tommy Huang,D,"5'9""",Freshman,Advertising,"Taipei, Taiwan",,Barca Residency Academy,https://artuathletics.com/sports/mens-soccer/roster/tommy-huang/4930
-30123,Academy of Art,2025,II,19,Fabrizio Garrido,F,"5'8""",Sophomore,Communications & Media Technologies,"Lima, Peru",,Cañada College,https://artuathletics.com/sports/mens-soccer/roster/fabrizio-garrido/4931
-30123,Academy of Art,2025,II,21,Heath Nager,M,"6'1""",Sophomore,Fashion,"Eagle, Colo.",,Eagle Valley High School,https://artuathletics.com/sports/mens-soccer/roster/heath-nager/4781
-30123,Academy of Art,2025,II,22,Guilherme Gomes,M,"6'2""",Junior,Motion Pictures & Television,"Braga, Portugal",,Escola Secundaria Alberto Sampaio,https://artuathletics.com/sports/mens-soccer/roster/guilherme-gomes/4778
-30123,Academy of Art,2025,II,23,Christian Lechuga,D,"5'6""",Redshirt Sophomore,Animation & Visual Effects,"Romeoville, Ill.",,Eastern Illinois,https://artuathletics.com/sports/mens-soccer/roster/christian-lechuga/4893
-30123,Academy of Art,2025,II,30/20,Kris Jensson,GK,"6'0""",Graduate,Interaction & UI/UX Design,"Reykjavik, Iceland",,Laugalaekjarskoli,https://artuathletics.com/sports/mens-soccer/roster/kris-jensson/4956
 588069,Adams St.,2025,II,0,Lars Ostermann,GK,"5'8""",Junior,,"Untersiggenthal, Switzerland",,University of Rio Grande,https://asugrizzlies.com/sports/mens-soccer/roster/lars-ostermann/9824
 588069,Adams St.,2025,II,1,Henry Huffstetler,GK,"6'0""",Sophomore,,"Plano, TX",Plano Senior HS,,https://asugrizzlies.com/sports/mens-soccer/roster/henry-huffstetler/9819
 588069,Adams St.,2025,II,2,Caleb Avila,D,"5'9""",Junior,,"Albuquerque, N.M.",Volcano Vista HS,,https://asugrizzlies.com/sports/mens-soccer/roster/caleb-avila/9813
@@ -2315,25 +2292,6 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 81,Bryant,2025,I,35,Eric Causey,D,"6'1""",Freshman,,"South Easton, Mass.",K12 Private Academy,,https://bryantbulldogs.com/sports/mens-soccer/roster/eric-causey/16519
 81,Bryant,2025,I,40,Colby Webber,GK,"6'2""",Senior,,"Marshfield, Mass.",Marshfield,,https://bryantbulldogs.com/sports/mens-soccer/roster/colby-webber/16424
 81,Bryant,2025,I,99,Enzo Carvalho,GK,"6'5""",6th,,"Overland Park, Kansas",Bethel Christian Schools (N.C. State),,https://bryantbulldogs.com/sports/mens-soccer/roster/enzo-carvalho/16429
-30188,Bryn Athyn,2025,III,1,Brett Cloud,GK,"6'0""",Junior,,"Delran, N.J.",Delran / Rowan Cumberland CC,,https://brynathynathletics.com/sports/mens-soccer/roster/brett-cloud/2388
-30188,Bryn Athyn,2025,III,2,Liam Burns,D,"6'2""",Freshman,,"Philadelphia, Pa.",Philadelphia Academy Charter,,https://brynathynathletics.com/sports/mens-soccer/roster/liam-burns/2405
-30188,Bryn Athyn,2025,III,3,Finnegan Raymond,M,"5'8""",Junior,,"Cinnaminson, N.J.",Cinnaminson / Rowan College at Burlington,,https://brynathynathletics.com/sports/mens-soccer/roster/finnegan-raymond/2383
-30188,Bryn Athyn,2025,III,4,Adam Leal,D,"5'6""",Freshman,,"Jessup, Md.",Meade,,https://brynathynathletics.com/sports/mens-soccer/roster/adam-leal/2389
-30188,Bryn Athyn,2025,III,5,Prince Dziekpor,D,"5'10""",Sophomore,,"Accra, Ghana",Abundant Grace,,https://brynathynathletics.com/sports/mens-soccer/roster/prince-dziekpor/2378
-30188,Bryn Athyn,2025,III,6,Miguel Martins,D,"5'7""",Senior,,"Philadelphia, Pa.",Father Judge,,https://brynathynathletics.com/sports/mens-soccer/roster/miguel-martins/2381
-30188,Bryn Athyn,2025,III,7,Nathan Scavo,F,"5'10""",Junior,,"Horsham, Pa.",Hatboro-Horsham,,https://brynathynathletics.com/sports/mens-soccer/roster/nathan-scavo/2375
-30188,Bryn Athyn,2025,III,8,Ruben Hernandez,F,"5'8""",Sophomore,,"Bridgeville, De.",Woodbridge,,https://brynathynathletics.com/sports/mens-soccer/roster/ruben-hernandez/2407
-30188,Bryn Athyn,2025,III,9,Alexander Garcia,D,"5'4""",Freshman,,"Bensalem, Pa.",Bensalem,,https://brynathynathletics.com/sports/mens-soccer/roster/alexander-garcia/2387
-30188,Bryn Athyn,2025,III,10,Luis Ayala,M,"5'6""",Sophomore,,"Bensalem, Pa.",School Lane Charter,,https://brynathynathletics.com/sports/mens-soccer/roster/luis-ayala/2376
-30188,Bryn Athyn,2025,III,11,Andrew Leibig,D,"6'0""",Freshman,,"Bensalem, Pa.",Bensalem,,https://brynathynathletics.com/sports/mens-soccer/roster/andrew-leibig/2392
-30188,Bryn Athyn,2025,III,12,Grant Swierczynski,D,"6'4""",Freshman,,"Huntingdon Valley, Pa.",Academy of New Church,,https://brynathynathletics.com/sports/mens-soccer/roster/grant-swierczynski/2391
-30188,Bryn Athyn,2025,III,14,Markus Bryntesson,F,"6'3""",Freshman,,"Bryn Athyn, Pa.",Academy of New Church,,https://brynathynathletics.com/sports/mens-soccer/roster/markus-bryntesson/2393
-30188,Bryn Athyn,2025,III,15,Rafe McQueen,D,,Freshman,,"Kempton, Pa.",Kempton New Church School,,https://brynathynathletics.com/sports/mens-soccer/roster/rafe-mcqueen/2406
-30188,Bryn Athyn,2025,III,17,Sean Scalen,F,"5'8""",Sophomore,,"Bensalem, Pa.",Archbishop Ryan,,https://brynathynathletics.com/sports/mens-soccer/roster/sean-scalen/2374
-30188,Bryn Athyn,2025,III,18,Miles Newman,D,"5'10""",Freshman,,"Fountainville, Pa.",Central Bucks West,,https://brynathynathletics.com/sports/mens-soccer/roster/miles-newman/2386
-30188,Bryn Athyn,2025,III,21,Justin Lykunov,F,"6'3""",Senior,,"Feasterville, Pa.",Neshaminy,,https://brynathynathletics.com/sports/mens-soccer/roster/justin-lykunov/2380
-30188,Bryn Athyn,2025,III,23,James Teszner,D,"5'10""",Freshman,,"Philadelphia, Pa.",Roman Catholic,,https://brynathynathletics.com/sports/mens-soccer/roster/james-teszner/2390
-30188,Bryn Athyn,2025,III,39,Troy Billingslea,GK,"5'9""",Senior,,"Mount Wolf, Pa.",Northeastern Senior High School,,https://brynathynathletics.com/sports/mens-soccer/roster/troy-billingslea/2367
 83,Bucknell,2025,I,0,Rex Alphen,GK,6' 5'',Junior,,"Richmond, Va.",St. Christopher's,,https://bucknellbison.com/sports/mens-soccer/roster/rex-alphen/12686
 83,Bucknell,2025,I,00,Freddie Lapworth,GK,6' 1'',Senior,,"Banbury, England",Banbury Academy,,https://bucknellbison.com/sports/mens-soccer/roster/freddie-lapworth/12694
 83,Bucknell,2025,I,1,Andrew Blodgett,GK,6' 3'',Sophomore,,"Ridgewood, N.J.",Bergen Catholic,,https://bucknellbison.com/sports/mens-soccer/roster/andrew-blodgett/12687
@@ -5312,6 +5270,42 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 588285,Dallas,2025,III,26,Sebastian Coleman,,"6'0""",Senior,,"Mansfield, TX",Mansfield HS,,https://www.udallasathletics.com/sports/mens-soccer/roster/sebastian-coleman/4245
 588285,Dallas,2025,III,27,Philip Pacific,,,Junior,,"McKinney, TX",Cornerstone Christian Academy,,https://www.udallasathletics.com/sports/mens-soccer/roster/philip-pacific/4241
 588285,Dallas,2025,III,30,David Bukowski,,,Freshman,,"Pittsburgh, PA",Hampton HS,,https://www.udallasathletics.com/sports/mens-soccer/roster/david-bukowski/4254
+588079,Dallas Baptist,2025,II,0,Sean Mattivi,GK,"6'3""",Junior,,"San Antonio, TX",,Cal State Monterey Bay / Lone Star ECNL,https://dbupatriots.com/sports/mens-soccer/roster/sean-mattivi/7452
+588079,Dallas Baptist,2025,II,1,Patrick Banich,GK,"5'8""",Junior,,"Irving, TX",Irving HS,Defeaters Kicks ECNL,https://dbupatriots.com/sports/mens-soccer/roster/patrick-banich/7424
+588079,Dallas Baptist,2025,II,2,Cason Berg,D,"6'0""",Junior,,"Prosper, TX",,St. Edward's / Solar ECNL,https://dbupatriots.com/sports/mens-soccer/roster/cason-berg/7428
+588079,Dallas Baptist,2025,II,3,Bryan Beck,M,"5'11""",Sophomore,,"Trophy Club, TX",Byron Nelson HS,Solar ECNL,https://dbupatriots.com/sports/mens-soccer/roster/bryan-beck/7426
+588079,Dallas Baptist,2025,II,4,Jack Golden,D,"6'4""",Senior,,"Flower Mound, TX",Marcus HS,Solar ECNL,https://dbupatriots.com/sports/mens-soccer/roster/jack-golden/7430
+588079,Dallas Baptist,2025,II,5,Evan Lupo,D,"6'3""",Senior,,"Frisco, TX",,UNC Asheville / Dallas Texans ECNL,https://dbupatriots.com/sports/mens-soccer/roster/evan-lupo/7434
+588079,Dallas Baptist,2025,II,6,Chase Turcotte,M,"6'1""",Senior,,"Mansfield, TX",Lake Ridge HS,Dallas Texans Academy ECNL,https://dbupatriots.com/sports/mens-soccer/roster/chase-turcotte/7441
+588079,Dallas Baptist,2025,II,7,Zachary Trimming,F,"5'10""",Junior,,"Mesquite, NV",,Sul Ross State / Albion Las Vegas EA 04/05,https://dbupatriots.com/sports/mens-soccer/roster/zachary-trimming/7458
+588079,Dallas Baptist,2025,II,8,Leo Larson,M,"6'2""",Senior,,"Edina, MN",St. Paul Academy,Minnesota Thunder Academy,https://dbupatriots.com/sports/mens-soccer/roster/leo-larson/7433
+588079,Dallas Baptist,2025,II,9,Erik Oliveira,F,"5'10""",Junior,,"Vitoria, Brazil",,Lyon College / Kalamazoo FC,https://dbupatriots.com/sports/mens-soccer/roster/erik-oliveira/7454
+588079,Dallas Baptist,2025,II,10,Gavyn Rosales,F,"5'11""",Senior,,"Prosper, TX",Prosper HS,Dallas Texans Academy ECNL,https://dbupatriots.com/sports/mens-soccer/roster/gavyn-rosales/7439
+588079,Dallas Baptist,2025,II,11,Nathan Hayes,M,"5'11""",Redshirt Junior,,"Frisco, TX",Lone Star HS,FC Dallas Academy,https://dbupatriots.com/sports/mens-soccer/roster/nathan-hayes/7431
+588079,Dallas Baptist,2025,II,12,Luis Zazueta,M,"5'8""",Redshirt Senior,,"Tucson, AZ",,Seattle Pacific / RSL Arizona,https://dbupatriots.com/sports/mens-soccer/roster/luis-zazueta/7459
+588079,Dallas Baptist,2025,II,13,Sam Mueller,D,"6'5""",Redshirt Senior,,"Wichita, KS",,Newman University / FC Wichita,https://dbupatriots.com/sports/mens-soccer/roster/sam-mueller/7438
+588079,Dallas Baptist,2025,II,14,Thomas Hayes,F,"6'1""",Sophomore,,"Frisco, TX",Wakeland HS,FC Dallas,https://dbupatriots.com/sports/mens-soccer/roster/thomas-hayes/7432
+588079,Dallas Baptist,2025,II,15,Riley McFarland,D,"6'2""",Senior,,"Cleburne, TX",Joshua HS,Dallas Texans ECNL.,https://dbupatriots.com/sports/mens-soccer/roster/riley-mcfarland/7436
+588079,Dallas Baptist,2025,II,16,Caleb Centeno,M,"5'10""",Freshman,,"Irving, TX",Irving HS,Texans Academy,https://dbupatriots.com/sports/mens-soccer/roster/caleb-centeno/7448
+588079,Dallas Baptist,2025,II,17,Colby deLeeuw,M,"5'7""",Sophomore,,"Flower Mound, TX",Flower Mound HS,BVB 05 ECNL,https://dbupatriots.com/sports/mens-soccer/roster/colby-deleeuw/7429
+588079,Dallas Baptist,2025,II,18,Carson Schoenbeck,F,"5'8""",Sophomore,,"Frisco, TX",Reedy HS,Dallas Texans Academy,https://dbupatriots.com/sports/mens-soccer/roster/carson-schoenbeck/7440
+588079,Dallas Baptist,2025,II,19,Caden Berg,F,"6'0""",Sophomore,,"Prosper, TX",Prosper HS,Solar ECNL,https://dbupatriots.com/sports/mens-soccer/roster/caden-berg/7427
+588079,Dallas Baptist,2025,II,20,Landon deLeeuw,F,"5'8""",Sophomore,,"Flower Mound, TX",,Campbell / BVB 05B ECNL,https://dbupatriots.com/sports/mens-soccer/roster/landon-deleeuw/7450
+588079,Dallas Baptist,2025,II,21,Hyunseung Kim,M,"6'1""",Senior,,"Gwangju, South Korea",,Lesley / Boston City FC,https://dbupatriots.com/sports/mens-soccer/roster/hyunseung-kim/7451
+588079,Dallas Baptist,2025,II,22,Nicolas Barros,F,"5'10""",Senior,,"Rio de Janeiro, Brazil",Rio International School,Serrano FC,https://dbupatriots.com/sports/mens-soccer/roster/nicolas-barros/7425
+588079,Dallas Baptist,2025,II,23,Russell Woods,M,"5'8""",Redshirt Freshman,,"Kansas City, MO",Blue Springs South HS,KCSG ECNL,https://dbupatriots.com/sports/mens-soccer/roster/russell-woods/7442
+588079,Dallas Baptist,2025,II,24,Josh Martinez,M,"5'6""",Redshirt Freshman,,"Dallas, TX",Parish Episcopal School,D'Feeters Kicks Soccer Club,https://dbupatriots.com/sports/mens-soccer/roster/josh-martinez/7435
+588079,Dallas Baptist,2025,II,25,Lucas Tauzin,M,"5'11""",Freshman,,"Prosper, TX",Prosper HS,Dallas Texans Academy,https://dbupatriots.com/sports/mens-soccer/roster/lucas-tauzin/7457
+588079,Dallas Baptist,2025,II,26,Abram de Armas,D,"6'1""",Redshirt Sophomore,,"Carrollton, TX",,Central Arkansas / Dallas Texans ECNL,https://dbupatriots.com/sports/mens-soccer/roster/abram-de-armas/7449
+588079,Dallas Baptist,2025,II,27,Jonathan Arzu,D,"5'11""",Freshman,,"San Antonio, TX",Reagan HS,AC River,https://dbupatriots.com/sports/mens-soccer/roster/jonathan-arzu/7445
+588079,Dallas Baptist,2025,II,28,Geovanni Almaguer,D,"6'0""",Redshirt Junior,,"Mesquite, TX",,McPherson College / Chelsea Sea East 04,https://dbupatriots.com/sports/mens-soccer/roster/geovanni-almaguer/7444
+588079,Dallas Baptist,2025,II,29,Garrett McGee,GK,"6'3""",Sophomore,,"Fort Worth, TX",Timber Creek HS,FC Dallas,https://dbupatriots.com/sports/mens-soccer/roster/garrett-mcgee/7437
+588079,Dallas Baptist,2025,II,30,Jared Perez,M,"6'2""",Freshman,,"Frisco, TX",Frisco Centennial HS,FC Dallas,https://dbupatriots.com/sports/mens-soccer/roster/jared-perez/7455
+588079,Dallas Baptist,2025,II,31,Noah Solomon,M,"5'9""",Freshman,,"Burnsville, MN",Apple Valley HS,St. Croix ECNL,https://dbupatriots.com/sports/mens-soccer/roster/noah-solomon/7456
+588079,Dallas Baptist,2025,II,32,Edgar Badillo,D,"5'8""",Freshman,,"Duncanville, TX",Duncanville HS,Rayos FC,https://dbupatriots.com/sports/mens-soccer/roster/edgar-badillo/7446
+588079,Dallas Baptist,2025,II,33,Temilade Ajayi,D,"6'2""",Sophomore,,"Lagos, Nigeria",,Baltimore Polytechnic Institute / DMV Elite FC,https://dbupatriots.com/sports/mens-soccer/roster/temilade-ajayi/7443
+588079,Dallas Baptist,2025,II,34,Kristopher Mendoza,M,"5'9""",Freshman,,"Dallas, TX",South Grand Prairie HS,Dallas Hornets MLS Next,https://dbupatriots.com/sports/mens-soccer/roster/kristopher-mendoza/7453
+588079,Dallas Baptist,2025,II,39,Jackson Bankers,GK,"6'4""",Freshman,,"Lake Tapps, WA",Sumner HS,Seattle United ECNL,https://dbupatriots.com/sports/mens-soccer/roster/jackson-bankers/7447
 172,Dartmouth,2025,I,0,TJ Jeffreys,GK,6' 2'',Fy.,,"Naples, Fla.",SAI Academy,,https://dartmouthsports.com/sports/mens-soccer/roster/tj-jeffreys/40147
 172,Dartmouth,2025,I,00,Konstantinos Dellas,GK,6' 5'',Sophomore,,"Thrakomakedones, Athens, Greece",German School of Athens,,https://dartmouthsports.com/sports/mens-soccer/roster/konstantinos-dellas/40128
 172,Dartmouth,2025,I,2,Alexis Huneau,D,6' 3'',Junior,,"Paris, France",American High School,,https://dartmouthsports.com/sports/mens-soccer/roster/alexis-huneau/40131
@@ -6434,38 +6428,6 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 201,Eastern Illinois,2025,I,31,Landon Cassidy,D,"6'1""",Freshman,Business,"St. Louis, Mo.",Westminster Christian Academy,,https://eiupanthers.com/sports/mens-soccer/roster/landon-cassidy/10288
 201,Eastern Illinois,2025,I,32,Landon Martin,M,"5'11""",Freshman,Business Administration,"Shiloh, Ill.",O'Fallon Township,,https://eiupanthers.com/sports/mens-soccer/roster/landon-martin/10320
 201,Eastern Illinois,2025,I,33,Luiz Anchieta,D,"6'0""",Senior,Interdisciplinary Studies,"Sao Paulo, Brazil",Colégio Rainha da Paz,Limestone Univ.,https://eiupanthers.com/sports/mens-soccer/roster/luiz-anchieta/10321
-206,Eastern N.M.,2025,II,1,Catalin Nastuta,,,Senior,,"Silleda, Spain",,Panhandle State,https://goeasternathletics.com/sports/mens-soccer/roster/catalin-nastuta/18132
-206,Eastern N.M.,2025,II,2,Landon Gray,,,Redshirt Freshman,,"Albuquerque, N.M.",,,https://goeasternathletics.com/sports/mens-soccer/roster/landon-gray/18139
-206,Eastern N.M.,2025,II,3,Brandon Bam,,,Freshman,,"Johannesburg, South Africa",,,https://goeasternathletics.com/sports/mens-soccer/roster/brandon-bam/18150
-206,Eastern N.M.,2025,II,4,Tis Sula,,,Junior,,"Parma, Italy",,,https://goeasternathletics.com/sports/mens-soccer/roster/tis-sula/18135
-206,Eastern N.M.,2025,II,5,Kris McDonald,,,Junior,,"St. Catherine, Jamaica",,Rider,https://goeasternathletics.com/sports/mens-soccer/roster/kris-mcdonald/18235
-206,Eastern N.M.,2025,II,6,Loris Tsiatsipy,,,Senior,,"Berlin, Germany",,Panhandle State,https://goeasternathletics.com/sports/mens-soccer/roster/loris-tsiatsipy/18136
-206,Eastern N.M.,2025,II,7,Giani Mascarel,,,Redshirt Senior,,"Nice, France",,Northeastern State,https://goeasternathletics.com/sports/mens-soccer/roster/giani-mascarel/18143
-206,Eastern N.M.,2025,II,8,Justin Cantrell,,,Redshirt Freshman,,"Corrales, N.M.",,,https://goeasternathletics.com/sports/mens-soccer/roster/justin-cantrell/18125
-206,Eastern N.M.,2025,II,9,Alexandre Meres,,,Junior,,"Le Bourget, France",,,https://goeasternathletics.com/sports/mens-soccer/roster/alexandre-meres/18144
-206,Eastern N.M.,2025,II,10,Yahir Jimenez,,,Redshirt Freshman,,"Albuquerque, N.M.",,,https://goeasternathletics.com/sports/mens-soccer/roster/yahir-jimenez/18129
-206,Eastern N.M.,2025,II,11,Ben Sauerländer,,,Junior,,"Dortmund, Germany",,,https://goeasternathletics.com/sports/mens-soccer/roster/ben-sauerl-nder/18146
-206,Eastern N.M.,2025,II,12,Juan Ocampo,,,Freshman,,"Pereira, Colombia",,,https://goeasternathletics.com/sports/mens-soccer/roster/juan-ocampo/18236
-206,Eastern N.M.,2025,II,13,Enrique Vasquez,,,Sophomore,,"Telde, Spain",,Iowa Lakes C.C.,https://goeasternathletics.com/sports/mens-soccer/roster/enrique-vasquez/18239
-206,Eastern N.M.,2025,II,14,Rodrigo Velasco,,,Freshman,,"Palma, Spain",,,https://goeasternathletics.com/sports/mens-soccer/roster/rodrigo-velasco/18240
-206,Eastern N.M.,2025,II,15,Colin Hyzy,,,Senior,,"Paris, France",,,https://goeasternathletics.com/sports/mens-soccer/roster/colin-hyzy/18141
-206,Eastern N.M.,2025,II,16,Caio Alves,,,Senior,,"Rio de Janeiro, Brazil",,Bryan College,https://goeasternathletics.com/sports/mens-soccer/roster/caio-alves/18137
-206,Eastern N.M.,2025,II,17,Augustine Banhire,,,Freshman,,"Southampton, England",,,https://goeasternathletics.com/sports/mens-soccer/roster/augustine-banhire/18241
-206,Eastern N.M.,2025,II,19,Robin Vandewalle,,,Sophomore,,"Gravelines, France",,Grand View College,https://goeasternathletics.com/sports/mens-soccer/roster/robin-vandewalle/18243
-206,Eastern N.M.,2025,II,20,Douglas Cutshall,,,Freshman,,"Rio Rancho, N.M.",,,https://goeasternathletics.com/sports/mens-soccer/roster/douglas-cutshall/18244
-206,Eastern N.M.,2025,II,21,Pablo Nodar,,,Junior,,"Chantada, Spain",,Harcum College,https://goeasternathletics.com/sports/mens-soccer/roster/pablo-nodar/18245
-206,Eastern N.M.,2025,II,22,Mathias Fasoli,,,Freshman,,"Kerpen, Germany",,,https://goeasternathletics.com/sports/mens-soccer/roster/mathias-fasoli/18246
-206,Eastern N.M.,2025,II,23,Arthur Macri,,,Junior,,"São Paulo, Brazil",,Snow College,https://goeasternathletics.com/sports/mens-soccer/roster/arthur-macri/18247
-206,Eastern N.M.,2025,II,24,Pierrot Mourton,,,Freshman,,"Beaumont, France",,,https://goeasternathletics.com/sports/mens-soccer/roster/pierrot-mourton/18249
-206,Eastern N.M.,2025,II,25,Connor Morell,,,Junior,,"Erskine, Scotland",,Monroe C.C.,https://goeasternathletics.com/sports/mens-soccer/roster/connor-morell/18250
-206,Eastern N.M.,2025,II,26,Milo Paci,,,Freshman,,"Troyes, France",,,https://goeasternathletics.com/sports/mens-soccer/roster/milo-paci/18251
-206,Eastern N.M.,2025,II,27,Teddy McIntyre,,,Freshman,,"London, England",,,https://goeasternathletics.com/sports/mens-soccer/roster/teddy-mcintyre/18252
-206,Eastern N.M.,2025,II,28,Nathan Le Roux,,,Freshman,,"Lannion, France",,,https://goeasternathletics.com/sports/mens-soccer/roster/nathan-le-roux/18253
-206,Eastern N.M.,2025,II,29,Nick Huenig,,,Senior,,"Lichtenberg, Germany",,Francis Marion,https://goeasternathletics.com/sports/mens-soccer/roster/nick-huenig/18127
-206,Eastern N.M.,2025,II,30,Ben Smith,,,Freshman,,"Los Lunas, N.M.",,,https://goeasternathletics.com/sports/mens-soccer/roster/ben-smith/18254
-206,Eastern N.M.,2025,II,32,Kevin Nunez,,,Junior,,"Albuquerque, N.M.",,Utah State-Eastern,https://goeasternathletics.com/sports/mens-soccer/roster/kevin-nunez/18255
-206,Eastern N.M.,2025,II,33,Hayato Morimoto,,,Junior,,"Osaka, Japan",,Indian Hills C.C.,https://goeasternathletics.com/sports/mens-soccer/roster/hayato-morimoto/18256
-206,Eastern N.M.,2025,II,35,Ludwig Scherer,,,Senior,,"Garmisch-Partenkrichen, Germany",,Panhandle State,https://goeasternathletics.com/sports/mens-soccer/roster/ludwig-scherer/18147
 208,Eckerd,2025,II,1,Duran Van Woerkom,GK,"6'0""",Freshman,,"St. Petersburg, Fla.",St. Petersburg Collegiate,,https://eckerdtritons.com/sports/mens-soccer/roster/duran-van-woerkom/5413
 208,Eckerd,2025,II,2,Connar MacKay,D,"5'10""",Junior,,"Colinsburgh, Scotland",United World College of SE Asia,Bentley,https://eckerdtritons.com/sports/mens-soccer/roster/connar-mackay/5414
 208,Eckerd,2025,II,3,Robert Thorarinsson,D,"6'0""",Junior,,"Gardabaer, Iceland",Commercial College of Iceland,Robert Morris,https://eckerdtritons.com/sports/mens-soccer/roster/robert-thorarinsson/5411
@@ -14118,39 +14080,6 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 438,Monmouth (IL),2025,III,24,Chase Sims,F,"5'7""",Freshman,,"Tiskilwa, Illinois",Princeton,,https://monmouthscots.com/sports/mens-soccer/roster/chase-sims/17290
 438,Monmouth (IL),2025,III,25,James Gustafson,F,"6'0""",Sophomore,,"Chicago, Illinois",St. Patrick,,https://monmouthscots.com/sports/mens-soccer/roster/james-gustafson/17271
 438,Monmouth (IL),2025,III,26,Ian Rowland,D,"5'11""",Freshman,,"Jackson, Georgia",Jackson,,https://monmouthscots.com/sports/mens-soccer/roster/ian-rowland/17289
-205,Mont. St. Billings,2025,II,1,Fred Reiter,GK,"5'10""",,Business,"Durango, Colorado",,Durango High School,https://msubsports.com/sports/mens-soccer/roster/fred-reiter/5979
-205,Mont. St. Billings,2025,II,2,Kolja Thomas,D,"6'2""",,Management,"Butjadingen, Germany",,Zinsendorfschule Tossens,https://msubsports.com/sports/mens-soccer/roster/kolja-thomas/5980
-205,Mont. St. Billings,2025,II,3,Isaac Perez,D,"5'10""",,Health & Human Performance,"Greeley, Colorado",,Laramie County Community College,https://msubsports.com/sports/mens-soccer/roster/isaac-perez/5978
-205,Mont. St. Billings,2025,II,4,Jack Jarrett,D,"5'10""",,Chemistry,"Heber City, Utah",,Wasatch High School,https://msubsports.com/sports/mens-soccer/roster/jack-jarrett/5972
-205,Mont. St. Billings,2025,II,5,Guillermo Gonzalez,D,"6'2""",,Health & Human Performance,"Santander, Spain",,Castro Verde,https://msubsports.com/sports/mens-soccer/roster/guillermo-gonzalez/5967
-205,Mont. St. Billings,2025,II,6,Rene Tello,M,"5'10""",,,"Houston, Texas",,Richland College,https://msubsports.com/sports/mens-soccer/roster/rene-tello/5995
-205,Mont. St. Billings,2025,II,7,So Nagano,F,"6'1""",,Business Management,"Kobe, Japan",,Coastal Bend College,https://msubsports.com/sports/mens-soccer/roster/so-nagano/5993
-205,Mont. St. Billings,2025,II,8,Bjarne Fedkenhauer,M,"5'5""",,Health & Human Performance,"Ahrensburg, Germany",,Julius-Leber-Schule,https://msubsports.com/sports/mens-soccer/roster/bjarne-fedkenhauer/5966
-205,Mont. St. Billings,2025,II,9,Sam Kemmer,F,"6'1""",,Finance,"Littleton, Colorado",,Chatfield Senior High School,https://msubsports.com/sports/mens-soccer/roster/sam-kemmer/5975
-205,Mont. St. Billings,2025,II,10,Ryan Hanley,M,"5'10""",,Criminology,"Heber City, Utah",,Wasatch High School,https://msubsports.com/sports/mens-soccer/roster/ryan-hanley/5971
-205,Mont. St. Billings,2025,II,11,Kamden Beck,F,"5'10""",,Business,"Eagle Mountain, Utah",,Snow College,https://msubsports.com/sports/mens-soccer/roster/kamden-beck/5961
-205,Mont. St. Billings,2025,II,12,Davis Boogman,D,"6'1""",,Business Management,"Billings, Montana",,Rijn IJssel,https://msubsports.com/sports/mens-soccer/roster/davis-boogman/5963
-205,Mont. St. Billings,2025,II,14,Zach Browning,F,"5'9""",,Business,"Ogden, Utah",,Tacoma Community College,https://msubsports.com/sports/mens-soccer/roster/zach-browning/5994
-205,Mont. St. Billings,2025,II,15,Jackson Hanley,F,"5'10""",,General Studies,"Heber City, Utah",,Wasatch High School,https://msubsports.com/sports/mens-soccer/roster/jackson-hanley/5970
-205,Mont. St. Billings,2025,II,16,Aidan Benton,D,"6'0""",,Business,"Billings, Montana",,Billings West High School,https://msubsports.com/sports/mens-soccer/roster/aidan-benton/5983
-205,Mont. St. Billings,2025,II,17,Charlie Jordan,M,,,Finance,"Snoqualmie, Washington",,Mount Si High School,https://msubsports.com/sports/mens-soccer/roster/charlie-jordan/5974
-205,Mont. St. Billings,2025,II,18,Davis Cameron,M,"5'10""",,Business,"Durango, Colorado",,Durango High School,https://msubsports.com/sports/mens-soccer/roster/davis-cameron/5987
-205,Mont. St. Billings,2025,II,19,Kei Matsuyama,M,"5'6""",,,"Higashikawa, Japan",,Cypress Springs High School,https://msubsports.com/sports/mens-soccer/roster/kei-matsuyama/5991
-205,Mont. St. Billings,2025,II,20,Aaron Baffour,F,"6'1""",,Accounting,"Anchorage, Alaska",,D'Youville University,https://msubsports.com/sports/mens-soccer/roster/aaron-baffour/5982
-205,Mont. St. Billings,2025,II,21,Florian Senf,M,"5'7""",,,"Rhoenblick, Germany",,Clemens Winkler Gymnasium,https://msubsports.com/sports/mens-soccer/roster/florian-senf/5988
-205,Mont. St. Billings,2025,II,22,Matteo Bosch,M,"5'9""",,,"Thunder Bay, Canada",,St. Ignatius High School,https://msubsports.com/sports/mens-soccer/roster/matteo-bosch/5992
-205,Mont. St. Billings,2025,II,23,Carter Griffith,M,"5'10""",,Environmental Studies,"Boise, Idaho",,Borah High School,https://msubsports.com/sports/mens-soccer/roster/carter-griffith/5968
-205,Mont. St. Billings,2025,II,24,Kaleb Truong,D,"5'11""",,Health & Human Performance,"Issaquah, Washington",,Skyline High School,https://msubsports.com/sports/mens-soccer/roster/kaleb-truong/5989
-205,Mont. St. Billings,2025,II,25,Logan Knight,F,"5'8""",,Business,"Longmont, Colorado",,Mead High School,https://msubsports.com/sports/mens-soccer/roster/logan-knight/5990
-205,Mont. St. Billings,2025,II,26,Trevor Wildberger,GK,"5'10""",,Business,"Rocklin, California",,Rocklin High School,https://msubsports.com/sports/mens-soccer/roster/trevor-wildberger/5981
-205,Mont. St. Billings,2025,II,27,Cooper Davis,M,"5'11""",,Health & Human Performance,"Laurel, Montana",,Laurel High School,https://msubsports.com/sports/mens-soccer/roster/cooper-davis/5986
-205,Mont. St. Billings,2025,II,28,George Jones,D,"6'4""",,Health & Human Performance,"Braunton, England",,Exeter College,https://msubsports.com/sports/mens-soccer/roster/george-jones/5973
-205,Mont. St. Billings,2025,II,29,Alex Tiedt,M,"6'0""",,Psychology,"Prairie Village, Kansas",,Shawnee Mission East High School,https://msubsports.com/sports/mens-soccer/roster/alex-tiedt/5984
-205,Mont. St. Billings,2025,II,30,Roddy Lewis,M,"6'2""",,Management,"Colorado Springs, Colorado",,Vista Ridge High School,https://msubsports.com/sports/mens-soccer/roster/roddy-lewis/5976
-205,Mont. St. Billings,2025,II,32,Taylor Moore,M,"6'2""",,Environmental Studies,"Billings, Montana",,Skyview High School,https://msubsports.com/sports/mens-soccer/roster/taylor-moore/5977
-205,Mont. St. Billings,2025,II,34,Arlo Follet,D,"6'2""",,Chemistry,"Salida, Colorado",,Salida High School,https://msubsports.com/sports/mens-soccer/roster/arlo-follet/5985
-205,Mont. St. Billings,2025,II,42,Mack Stilwell,GK,"6'0""",,Outdoor Adventure Leadership,"Sammamish, Washington",,Eastlake High School,https://msubsports.com/sports/mens-soccer/roster/mack-stilwell/5997
-205,Mont. St. Billings,2025,II,43,Andrew Schoenen,GK,"6'3""",,,"Great Falls, Montana",,Great Falls High School,https://msubsports.com/sports/mens-soccer/roster/andrew-schoenen/5996
 442,Montclair St.,2025,III,0,Diesel Fiore,GK,"6'1""",Graduate,,"Las Vegas, NV",Bishop Gorman,,https://montclairathletics.com/sports/mens-soccer/roster/diesel-fiore/23021
 442,Montclair St.,2025,III,00,Chris Liberal,GK,"6'1""",Sophomore,,"Middletown, NJ",Old Bridge,,https://montclairathletics.com/sports/mens-soccer/roster/chris-liberal/23024
 442,Montclair St.,2025,III,1,Pierre Soumeillant,GK,"6'4""",Freshman,,"Princeton, NJ",Montgomery,,https://montclairathletics.com/sports/mens-soccer/roster/pierre-soumeillant/23068
@@ -15559,28 +15488,6 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 506,Northern Michigan,2025,II,32,Robert Wright,GK,"6'3""",Redshirt Sophomore,Geology,"Clarkston, Michigan",Clarkston,,https://nmuwildcats.com/sports/mens-soccer/roster/robert-wright/7451
 506,Northern Michigan,2025,II,33,Mads Huegel,GK,"6'0""",Redshirt Junior,Economics,"Pinneberg, Germany",Theodor-Heuss-Schule,,https://nmuwildcats.com/sports/mens-soccer/roster/mads-huegel/7442
 506,Northern Michigan,2025,II,34,Harry Gray,GK,"5'11""",Senior,Athletic Coaching,"Manchester, UK",Great Sankey,Parkland,https://nmuwildcats.com/sports/mens-soccer/roster/harry-gray/7439
-1267,Northland,2025,III,3,Fermin Mendoza,D,"5'7""",Junior,,"Kelseyville, Calif.",,,https://northlandcollegesports.com/sports/mens-soccer/roster/fermin-mendoza/4103
-1267,Northland,2025,III,6,Frank Mozqueda,F,"5'7""",Freshman,,"Winter Haven, Fla.",Discovery HS,,https://northlandcollegesports.com/sports/mens-soccer/roster/frank-mozqueda/4110
-1267,Northland,2025,III,7,Vinny Cooney,M,"5'7""",Freshman,,"Delran, N.J.",Delran HS,,https://northlandcollegesports.com/sports/mens-soccer/roster/vinny-cooney/4216
-1267,Northland,2025,III,10,Noah Del Vecchio,D,"6'2""",Freshman,,"St. Catherine's, ONT",WNY Flash Academy,,https://northlandcollegesports.com/sports/mens-soccer/roster/noah-del-vecchio/4101
-1267,Northland,2025,III,11,Avery Zenger,F,"6'1""",Freshman,,"Parishville, N.Y.",Parishville HS,,https://northlandcollegesports.com/sports/mens-soccer/roster/avery-zenger/4105
-1267,Northland,2025,III,15,Hunter Nelson,F,"5'8""",Freshman,,"Jamestown, N.D.",,,https://northlandcollegesports.com/sports/mens-soccer/roster/hunter-nelson/4178
-1267,Northland,2025,III,18,Chris Gomez,F,"5'8""",Freshman,,"Topeka, Kansas",Sporting Kaw Valley,,https://northlandcollegesports.com/sports/mens-soccer/roster/chris-gomez/4102
-1267,Northland,2025,III,20,Jude Ayling,M,"5'10""",Freshman,,"London, England",,,https://northlandcollegesports.com/sports/mens-soccer/roster/jude-ayling/4214
-1267,Northland,2025,III,24,Deshaun Williams,D,"5'8""",Freshman,,"Alabaster, Ala",Alabama FC,,https://northlandcollegesports.com/sports/mens-soccer/roster/deshaun-williams/4104
-1267,Northland,2025,III,25,Sam Lewis,M,,Freshman,,"Centennial, Minn.",,,https://northlandcollegesports.com/sports/mens-soccer/roster/sam-lewis/4212
-1267,Northland,2025,III,27,Lebron Owusu,D,"6'1""",Freshman,,"St. Catherine's, ONT",WNY Flash Academy,,https://northlandcollegesports.com/sports/mens-soccer/roster/lebron-owusu/4095
-1267,Northland,2025,III,28,Julien Ruoppolo,D,"6'1""",Senior,,"Melbourne, Australia",Brunswick SC,,https://northlandcollegesports.com/sports/mens-soccer/roster/julien-ruoppolo/4064
-1267,Northland,2025,III,29,Landon Kusuno,F,"6'0""",Freshman,,"Telluride, Colo.",,,https://northlandcollegesports.com/sports/mens-soccer/roster/landon-kusuno/4209
-1267,Northland,2025,III,30,Jaden Jones,F,"6'7""",Senior,,"Lemoore, CA",Porterville CC,,https://northlandcollegesports.com/sports/mens-soccer/roster/jaden-jones/4215
-1267,Northland,2025,III,31,Austin Tellefsen,M,,Senior,,"Skokie, IL",Niles North,,https://northlandcollegesports.com/sports/mens-soccer/roster/austin-tellefsen/4208
-1267,Northland,2025,III,32,Keenan Bayer,M,"5'8""",Freshman,,"Boring, Ore.",Sandy HS,,https://northlandcollegesports.com/sports/mens-soccer/roster/keenan-bayer/4107
-1267,Northland,2025,III,33,Sam Holy,D,"6'4""",Junior,,"Chicago, Ill.",Soo Eagles (NOJHL),,https://northlandcollegesports.com/sports/mens-soccer/roster/sam-holy/4180
-1267,Northland,2025,III,35,Austin Wind,GK,"5'10""",Freshman,,"Hamilton, N.J.",Hamilton West HS,,https://northlandcollegesports.com/sports/mens-soccer/roster/austin-wind/4093
-1267,Northland,2025,III,51,Daniel Bahati,D,"6'0""",Freshman,,Uganda,Bryst Football Academy,,https://northlandcollegesports.com/sports/mens-soccer/roster/daniel-bahati/4097
-1267,Northland,2025,III,52,Ethan Rubin,D,"6'2""",Freshman,,"Long Grove, Ill.",,,https://northlandcollegesports.com/sports/mens-soccer/roster/ethan-rubin/4177
-1267,Northland,2025,III,53,Phillip Northrop,M,"6'1""",Junior,,"Burlington, Wis.",Burlington HS,,https://northlandcollegesports.com/sports/mens-soccer/roster/phillip-northrop/4206
-1267,Northland,2025,III,84,Rodrigo Chavez,GK,"6'2""",Freshman,,"Miami, Fla.",COHEA,,https://northlandcollegesports.com/sports/mens-soccer/roster/rodrigo-chavez/4098
 1274,Northwest Nazarene,2025,II,0,Theron Stevenson,GK,"6'2""",Freshman,,"Spokane, Wash.",Mt. Spokane HS,,https://nnusports.com/sports/mens-soccer/roster/theron-stevenson/6656
 1274,Northwest Nazarene,2025,II,00,Dylan Roslauski,GK,"6'4""",Redshirt Sophomore,,"Newbury Park, Calif.",Newbury Park HS,Concordia Univ. Irvine,https://nnusports.com/sports/mens-soccer/roster/dylan-roslauski/6648
 1274,Northwest Nazarene,2025,II,1,Gerardo Fonte,GK,"6'1""",Sophomore,,"San Luis Potosí, Mexico",Monterey Academy,,https://nnusports.com/sports/mens-soccer/roster/gerardo-fonte/6641
@@ -18516,7 +18423,6 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 585,Rose-Hulman,2025,III,48,Daniel Allen,D,"5'9""",Sophomore,Civil Engineering,"Waxhaw, N.C.",Cuthbertson,,https://athletics.rose-hulman.edu/sports/mens-soccer/roster/daniel-allen/16208
 585,Rose-Hulman,2025,III,49,Nathan Han,D,"5'8""",Sophomore,Mechanical Engineering,"Taipei, Taiwan",Taipei European School,,https://athletics.rose-hulman.edu/sports/mens-soccer/roster/nathan-han/16221
 585,Rose-Hulman,2025,III,54,Jack Tanner,F,"6'0""",Sophomore,Computer Science,"Monticello, Ill.",Monticello,,https://athletics.rose-hulman.edu/sports/mens-soccer/roster/jack-tanner/16243
-15882,Rosemont,2025,III,,Keith Conway,,,,,,,,https://rosemont-ravens.com/sports/mens-soccer/roster/coaches/keith-conway/684
 259,Rowan,2025,III,0,C.J. Norton,GK,"6'5""",Freshman,,"Lewes, DE",Sussex Academy,,https://www.rowanathletics.com/sports/mens-soccer/roster/c-j-norton/12545
 259,Rowan,2025,III,00,Travis Holiday,GK,"6'4""",Senior,,"Davidsonville, MD",St. Vincent Pallotti,,https://www.rowanathletics.com/sports/mens-soccer/roster/travis-holiday/12546
 259,Rowan,2025,III,2,Anthony Cano,D,"6'4""",Freshman,,"Tinton Falls, NJ",Monmouth Regional,,https://www.rowanathletics.com/sports/mens-soccer/roster/anthony-cano/12547
@@ -19347,36 +19253,6 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 587924,San Diego,2025,I,34,Nick Axelson,D,"6'2""",Freshman,Undeclared,"Encinitas, CA",Pacific Ridge,,https://usdtoreros.com/sports/mens-soccer/roster/nick-axelson/12964
 587924,San Diego,2025,I,35,Mathias Bauer,D,"6'1""",Sophomore,International Business,"Oberstdorf, Germany",Gertrud von-Le-Fort-Gymnasium Oberstdorf,,https://usdtoreros.com/sports/mens-soccer/roster/mathias-bauer/12768
 587924,San Diego,2025,I,36,Lucca Adams,GK,"6'1""",Redshirt Freshman,Mechanical Engineering,"São Paulo, Brazil",California Connections Academy,UCLA,https://usdtoreros.com/sports/mens-soccer/roster/lucca-adams/12961
-628,San Fran. St.,2025,II,1,Mario De La Torre,GK,"6'1""",Senior,,"Long Beach, Calif.",Wilson HS,Long Beach City College,https://sfstategators.com/sports/mens-soccer/roster/mario-de-la-torre/5621
-628,San Fran. St.,2025,II,2,Isaac Sandoval,F,"6'3""",Senior,,"Herald, Calif.",Liberty Ranch HS,Cosumnes River JC,https://sfstategators.com/sports/mens-soccer/roster/isaac-sandoval/5636
-628,San Fran. St.,2025,II,3,Johan Duenas,D,"5'8""",Senior,,"Downey, Calif.",Warren HS,Cerritos College,https://sfstategators.com/sports/mens-soccer/roster/johan-duenas/5622
-628,San Fran. St.,2025,II,4,Adrian Vasquez,D,"6'0""",Senior,,San Francisco,Abraham Lincoln HS,City College of San Francisco,https://sfstategators.com/sports/mens-soccer/roster/adrian-vasquez/5639
-628,San Fran. St.,2025,II,5,Jason Guzman,M,"6'1""",Sophomore,,"Santa Maria, Calif.",Pioneer Valley HS,,https://sfstategators.com/sports/mens-soccer/roster/jason-guzman/5627
-628,San Fran. St.,2025,II,6,Pablo Salazar,M,"6'0""",Junior,,"La Puente, Calif.",William Workman HS,Fullerton College,https://sfstategators.com/sports/mens-soccer/roster/pablo-salazar/5635
-628,San Fran. St.,2025,II,7,Georgi Stoyanov,M,"5'9""",Senior,,"Vidin, Bulgaria",Ekzarch Yosiff Foreign Languages HS,,https://sfstategators.com/sports/mens-soccer/roster/georgi-stoyanov/5638
-628,San Fran. St.,2025,II,8,Aidan Olufson,M,"5'10""",Junior,,"Rancho Cucamonga, Calif.",Los Osos HS,Norco College,https://sfstategators.com/sports/mens-soccer/roster/aidan-olufson/5671
-628,San Fran. St.,2025,II,9,Diego Barcelos,F,"5'10""",Sophomore,,"Uberlândia, Brazil",Winston Salem Christian School,,https://sfstategators.com/sports/mens-soccer/roster/diego-barcelos/5618
-628,San Fran. St.,2025,II,10,Nathan Garcia,M,"6'2""",Senior,,"Downey, Calif.",Warren HS,Cerritos College,https://sfstategators.com/sports/mens-soccer/roster/nathan-garcia/5625
-628,San Fran. St.,2025,II,11,Michael Rodriguez,M,"5'9""",Junior,,Los Angeles,Stella HS,Cerritos College,https://sfstategators.com/sports/mens-soccer/roster/michael-rodriguez/5666
-628,San Fran. St.,2025,II,12,Angel Herrera,F,"6'1""",Senior,,"Oxnard, Calif.",Pacifica HS,Oxnard College,https://sfstategators.com/sports/mens-soccer/roster/angel-herrera/5628
-628,San Fran. St.,2025,II,14,Ethan Jimenez Flamenco,F,"5'8""",Freshman,,San Francisco,John O'Connell Technical HS,,https://sfstategators.com/sports/mens-soccer/roster/ethan-jimenez-flamenco/5685
-628,San Fran. St.,2025,II,15,Marco Valdez,D,"6'3""",Junior,,"Elk Grove, Calif.",Elk Grove Charter School,Consumnes River College,https://sfstategators.com/sports/mens-soccer/roster/marco-valdez/5667
-628,San Fran. St.,2025,II,16,Maximilian Drexler,M,"5'8""",Junior,,Munich,Therese von Bayern Schule,Palomar College,https://sfstategators.com/sports/mens-soccer/roster/maximilian-drexler/5668
-628,San Fran. St.,2025,II,17,Christian Gallo,M,"5'6""",Freshman,,"Modesto, Calif.",Johansen HS,,https://sfstategators.com/sports/mens-soccer/roster/christian-gallo/5669
-628,San Fran. St.,2025,II,18,Giovanni Nieves,M,"6'0""",Sophomore,,"Pasadena, Calif.",St. Francis HS,,https://sfstategators.com/sports/mens-soccer/roster/giovanni-nieves/5632
-628,San Fran. St.,2025,II,21,Kendrick Rivas,D,"6'4""",Graduate,,Los Angeles,Fairfax Senior HS,Cerritos College,https://sfstategators.com/sports/mens-soccer/roster/kendrick-rivas/5633
-628,San Fran. St.,2025,II,22,Issay Bravo,M,"6'0""",Senior,,"Stockton, Calif.",Franklin HS,Pacific Union,https://sfstategators.com/sports/mens-soccer/roster/issay-bravo/5620
-628,San Fran. St.,2025,II,23,Miguel Galicia,M,"5'6""",Junior,,"South Lake Tahoe, Calif.",South Tahoe HS,Lake Tahoe Community College,https://sfstategators.com/sports/mens-soccer/roster/miguel-galicia/5670
-628,San Fran. St.,2025,II,24,Angel Sevillano,D,"6'0""",Junior,,"La Habra, Calif.",La Habra HS,Fullerton College,https://sfstategators.com/sports/mens-soccer/roster/angel-sevillano/5681
-628,San Fran. St.,2025,II,26,Kenneth Burke,D,"5'9""",Freshman,,"Brentwood, Calif.",Freedom HS,,https://sfstategators.com/sports/mens-soccer/roster/kenneth-burke/5714
-628,San Fran. St.,2025,II,27,Mahmoud Shimila,F,"5'8""",Junior,,"Oakland, Calif.",Oakland HS,Chabot College,https://sfstategators.com/sports/mens-soccer/roster/mahmoud-shimila/5682
-628,San Fran. St.,2025,II,28,Ruben Huerta,M,"5'7""",Senior,,"Antioch, Calif.",Heritage HS,,https://sfstategators.com/sports/mens-soccer/roster/ruben-huerta/5629
-628,San Fran. St.,2025,II,29,Erik Ingström,D,"6'2""",Freshman,,Helsinki,Brändö Gymnasium,,https://sfstategators.com/sports/mens-soccer/roster/erik-ingstr-m/5672
-628,San Fran. St.,2025,II,30,Diego Salazar,D,"5'11""",Sophomore,,"La Puente, Calif.",William Workman HS,,https://sfstategators.com/sports/mens-soccer/roster/diego-salazar/5634
-628,San Fran. St.,2025,II,31/32,Kosuke Kaneko,GK,"5'8""",Junior,,"Yokohama, Japan",Toin Gakuen HS,Cañada College,https://sfstategators.com/sports/mens-soccer/roster/kosuke-kaneko/5665
-628,San Fran. St.,2025,II,99,Hayden Frost,GK,"6'1""",Junior,,"Rancho Cucamonga, Calif.",Los Osos HS,Fullerton College,https://sfstategators.com/sports/mens-soccer/roster/hayden-frost/5624
-628,San Fran. St.,2025,II,RS,Jairo Fernandez,D,"5'6""",Senior,,"Guatemala City, Guatemala",AESA Prep Academy,Campbellsville,https://sfstategators.com/sports/mens-soccer/roster/jairo-fernandez/5623
-628,San Fran. St.,2025,II,RS,Johnny Kuwano,M,"5'7""",Senior,,"Santa Monica, Calif.",ASU Prep Academy,Cal State East Bay,https://sfstategators.com/sports/mens-soccer/roster/johnny-kuwano/5630
 629,San Francisco,2025,I,1,Lucas Jones,GK,"5'11""",Junior,,"San Francisco, Calif.",,,https://usfdons.com/sports/mens-soccer/roster/lucas-jones/6104
 629,San Francisco,2025,I,2,Kian Jones,M,"5'8""",Senior,,"San Francisco, Calif.",Sacred Heart Cathedral Prepatory,,https://usfdons.com/sports/mens-soccer/roster/kian-jones/6089
 629,San Francisco,2025,I,3,Ryan Firestone,D,"5'11""",Sophomore,,"Los Angeles, Calif.",ASU Prepatory Academy,,https://usfdons.com/sports/mens-soccer/roster/ryan-firestone/6087
@@ -20077,36 +19953,6 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 588061,Slippery Rock,2025,II,28,Michael Vandermissen,D,"6'2""",Freshman,,"Noordwijk, Netherlands",Teylingen Leeuwenhorst College,,https://rockathletics.com/sports/mens-soccer/roster/michael-vandermissen/37164
 588061,Slippery Rock,2025,II,29,Samuel Kightlinger,D,"6'0""",Junior,,"Venango, Pa.",Fort LeBoeuf,,https://rockathletics.com/sports/mens-soccer/roster/samuel-kightlinger/37146
 588061,Slippery Rock,2025,II,30,Dylan Bliss,GK,"5'11""",Sophomore,,"Lancaster, Pa.",Lampeter-Strasburg,,https://rockathletics.com/sports/mens-soccer/roster/dylan-bliss/37139
-645,Sonoma St.,2025,II,1,Jack Parker,GK,"6'0""",Junior,,"San Mateo, Calif.",,Skyline College,https://sonomaseawolves.com/sports/mens-soccer/roster/jack-parker/5801
-645,Sonoma St.,2025,II,2,Elliot Stanley,D,"5'11""",Junior,,"Sacramento, Calif.",Pleasant Grove HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/elliot-stanley/5796
-645,Sonoma St.,2025,II,3,Alejandro Zarate,M,"5'8""",Sophomore,,"Elk Grove, Calif.",Franklin HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/alejandro-zarate/5798
-645,Sonoma St.,2025,II,4,Barry Cahalane,D,"6'6""",Sophomore,,"San Francisco, Calif.",Sacred Heart Cathedral,,https://sonomaseawolves.com/sports/mens-soccer/roster/barry-cahalane/5780
-645,Sonoma St.,2025,II,5,Isaac Bandabaila,M,"5'9""",Sophomore,,"Oakland, Calif.",Oakland HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/isaac-bandabaila/5779
-645,Sonoma St.,2025,II,6,Christian Alvarado,M,"5'6""",Freshman,,"Petaluma, Calif.",Casa Grande HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/christian-alvarado/5818
-645,Sonoma St.,2025,II,7,Michael Gray,F,"6'1""",Junior,,"Woodland, Calif.",Pioneer HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/michael-gray/5790
-645,Sonoma St.,2025,II,8,Graysen Garber,M,"5'11""",Junior,,"El Dorado Hills, Calif.",Charter University Prep,Folsom Lake College,https://sonomaseawolves.com/sports/mens-soccer/roster/graysen-garber/5786
-645,Sonoma St.,2025,II,9,Cypress Navarro-Acio,D,"5'11""",Junior,,"Kapolei, Hawai'i",Kapolei HS,College of Southern Nevada,https://sonomaseawolves.com/sports/mens-soccer/roster/cypress-navarro-acio/5791
-645,Sonoma St.,2025,II,10,Jose Rios Lara,M,"5'6""",Junior,,"Seaside, Calif.",Monterey HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/jose-rios-lara/5794
-645,Sonoma St.,2025,II,11,Alejandro Verdugo,M,"6'0""",Freshman,,"Vacaville, Calif.",Vacaville HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/alejandro-verdugo/5819
-645,Sonoma St.,2025,II,12,Chris De Leon,M,"6'0""",Sophomore,,"Novato, Calif.",Novato HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/chris-de-leon/5783
-645,Sonoma St.,2025,II,13,Johnny Granick,D,"6'6""",Redshirt Sophomore,,"Torrance, Calif.",Palos Verdes HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/johnny-granick/5789
-645,Sonoma St.,2025,II,14,Oliver Gonzalez,M,"5'9""",Sophomore,,"Petaluma, Calif.",Casa Grande HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/oliver-gonzalez/5787
-645,Sonoma St.,2025,II,15,Oscar Palmerin,M,"5'11""",Sophomore,,"Healdsburg, Calif.",Windsor HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/oscar-palmerin/5793
-645,Sonoma St.,2025,II,17,Brian Chang,F,"5'5""",Sophomore,,"Simi Valley, Calif.",,El Camino Real Charter High School,https://sonomaseawolves.com/sports/mens-soccer/roster/brian-chang/5800
-645,Sonoma St.,2025,II,18,Oswaldo Rojas,M,"5'10""",Junior,,"Santa Rosa, Calif.",Montgomery HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/oswaldo-rojas/5795
-645,Sonoma St.,2025,II,19,Tiernan Nicewander,F,"6'6""",Sophomore,,"Yuma, Ariz.",Kofa HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/tiernan-nicewander/5792
-645,Sonoma St.,2025,II,20,Cam Fisk,D,"5'9""",Redshirt Sophomore,,"Los Angeles, Calif.",Da Vinci Communications,,https://sonomaseawolves.com/sports/mens-soccer/roster/cam-fisk/5785
-645,Sonoma St.,2025,II,21,Jvon Cunningham,M,"5'6""",Senior,,"Mililani, Hawaii",Mililani HS,Tacoma Community College,https://sonomaseawolves.com/sports/mens-soccer/roster/jvon-cunningham/5782
-645,Sonoma St.,2025,II,22,Rolando Gonzalez,F,"5'8""",Sophomore,,"Hayward, Calif.",Arroyo HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/rolando-gonzalez/5788
-645,Sonoma St.,2025,II,24,Lucas English,D,"6'0""",Senior,,"Sacramento, Calif.",Jesuit HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/lucas-english/5784
-645,Sonoma St.,2025,II,26,Jack Chapman,GK,"6'2""",Redshirt Sophomore,,"Phoenix, Ariz.",Pinnacle HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/jack-chapman/5781
-645,Sonoma St.,2025,II,27,Caleb Yoon,M,"5'8""",Sophomore,,"Davis, Calif.",Davis HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/caleb-yoon/5797
-645,Sonoma St.,2025,II,RS,Nathan Medrano,M,"5'11""",Freshman,,,,,https://sonomaseawolves.com/sports/mens-soccer/roster/nathan-medrano/5815
-645,Sonoma St.,2025,II,RS,Julian Nevarez,D,"5'11""",Freshman,,"Madera, Calif.",Madera South HS,,https://sonomaseawolves.com/sports/mens-soccer/roster/julian-nevarez/5817
-645,Sonoma St.,2025,II,RS,Noah Parks,M,"6'0""",Freshman,,"Lake Forest, Calif",JSerra Catholic HS,JSerra CatholicHS,https://sonomaseawolves.com/sports/mens-soccer/roster/noah-parks/5802
-645,Sonoma St.,2025,II,RS,Andrew Perry,GK,"6'1""",Freshman,,"Folsom, Calif.",Jesuit HS,Jesuit HS,https://sonomaseawolves.com/sports/mens-soccer/roster/andrew-perry/5803
-645,Sonoma St.,2025,II,RS,Gabriel Sanchez,D,"6'2""",Freshman,,"Vacaville,Calif.",Will C Wood HS,Will C Wood High School,https://sonomaseawolves.com/sports/mens-soccer/roster/gabriel-sanchez/5799
-645,Sonoma St.,2025,II,RS,Carson Sterling,M,"6'2""",Freshman,,"Windsor, Calif.",,,https://sonomaseawolves.com/sports/mens-soccer/roster/carson-sterling/5814
 648,South Carolina,2025,I,1,Filip Versterre,GK,6-3,Sophomore,,"Copenhagen, Denmark",Copenhagen,,https://gamecocksonline.com/sports/msoc/roster/player/filip-versterre/
 648,South Carolina,2025,I,2,Andrew Goldsworthy,D,6-2,Sixth Year,,"Bloomington, Ind.",Bloomington North,Indiana,https://gamecocksonline.com/sports/msoc/roster/player/andrew-goldsworthy/
 648,South Carolina,2025,I,3,Riccardo Oddi,D,5-11,Freshman,,"Parma, Italy",,,https://gamecocksonline.com/sports/msoc/roster/player/riccardo-oddi/
