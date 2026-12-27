@@ -119,6 +119,13 @@ def test_shared_layouts(layout):
     assert player.url.startswith('https://t.test/')
 
 
+def test_presto_player_without_a_number_is_kept():
+    row = LAYOUTS['presto_data_fields'].removeprefix('<table>').removesuffix('</table>')
+    unnumbered = row.replace(' 7</td>', '</td>').replace('Jane Doe', 'New Player')
+    assert [(p.name, p.jersey) for p in parse(f'<table>{row}{unnumbered}</table>')] == \
+        [('Jane Doe', '7'), ('New Player', '')]
+
+
 def classic(name='Jane Doe', href='/sports/womens-soccer/roster/jane-doe/1', hometown='Darien, CT / Darien HS'):
     return f"""<ul><li class="sidearm-roster-player">
       <span class="sidearm-roster-player-jersey-number">7</span><h3><a href="{href}">{name}</a></h3>

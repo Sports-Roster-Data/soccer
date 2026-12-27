@@ -31,7 +31,7 @@ from roster_publication import (
     publish_snapshot,
     utc_now,
 )
-from soccer_scraper import PROFILE_WAIT_SELECTOR, build_fetcher
+from soccer_scraper import PROFILE_WAIT_SELECTOR, build_fetcher, is_player_page
 
 
 logger = logging.getLogger(__name__)
@@ -276,9 +276,13 @@ class ProfileBackfiller:
             for (cache_index, player_index, key), fetched in zip(batch, fetched):
                 player = caches[cache_index][1]["players"][player_index]
                 record = results[key]
-                status, html = fetched[0], fetched[1]
+                status, html, final_url = fetched
+                record.pop("detail", None)
                 before = {field: player.get(field, "") for field in TARGET_FIELDS}
-                if status == 200 and html:
+                if status == 200 and html and not is_player_page(player["url"].strip(), final_url):
+                    record["status"] = "no_values"
+                    record["detail"] = f"redirected to {final_url}"
+                elif status == 200 and html:
                     try:
                         parse_audit: Dict[str, Any] = {}
                         parse_player_profile(

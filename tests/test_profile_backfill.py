@@ -14,12 +14,12 @@ BIO = (FIXTURES / 'bio' / 'sidearm_dl.html').read_text()
 
 
 class FakeFetcher:
-    def __init__(self, html=BIO, status=200):
-        self.html, self.status, self.urls = html, status, []
+    def __init__(self, html=BIO, status=200, final_url=None):
+        self.html, self.status, self.final_url, self.urls = html, status, final_url, []
 
     def fetch_many(self, items, wait_selector=None, **_):
         self.urls += [url for url, _referer in items]
-        return [(self.status, self.html, url) for url, _referer in items]
+        return [(self.status, self.html, self.final_url or url) for url, _referer in items]
 
     def close(self):
         pass
@@ -88,6 +88,24 @@ def test_profiles_mode_decides_which_pages_are_fetched(mode, complete, fetched):
         assert subject.high_school == 'Our Lady of Good Counsel'
 
 
+@pytest.mark.parametrize('final, same', [
+    ('https://new.test/sports/womens-soccer/roster/jane-doe/8718', True),
+    ('https://a.test/sports/womens-soccer/roster/jane-smith/8718', True),
+    ('https://a.test/sports/womens-soccer/roster/season/2026/player/jane-doe/', True),
+    ('https://a.test/sports/womens-soccer/roster', False),
+    ('https://a.test/sports/womens-soccer/roster/2026', False),
+    ('https://a.test/', False)])
+def test_is_player_page(final, same):
+    assert ss.is_player_page('https://a.test/sports/womens-soccer/roster/jane-doe/8718', final) is same
+
+
+def test_redirected_profile_does_not_fill_the_player():
+    subject = player()
+    fetcher = FakeFetcher(final_url='https://umterps.com/sports/womens-soccer/roster')
+    ss.StandardScraper(fetcher=fetcher).enrich_profiles([subject])
+    assert subject.high_school == ''
+
+
 # --- backfill -----------------------------------------------------------------------
 
 @pytest.fixture
@@ -125,6 +143,12 @@ def test_backfill_remembers_pages_with_no_values(dataset):
     assert fetcher.urls == []
     summary, _ = dataset(fetcher=fetcher, retry_field='high_school')
     assert summary['updated'] == 1
+
+
+def test_backfill_ignores_redirected_profiles(dataset):
+    fetcher = FakeFetcher(final_url='https://site1001.test/roster')
+    summary, (row,) = dataset([player_row(url=URL + '1')], fetcher)
+    assert (summary['no_values'], row['high_school']) == (1, '')
 
 
 def test_normalize_only_moves_misfiled_high_schools_without_fetching(dataset):

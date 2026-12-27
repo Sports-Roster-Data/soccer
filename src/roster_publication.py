@@ -567,6 +567,12 @@ def assess_snapshot(
         "coverage_exceptions": [exceptions[ncaa_id] for ncaa_id in sorted(exceptions)],
         "validation_problems": problems,
     }
+    failed_refreshes = [
+        {"team": cache["team"], "ncaa_id": cache["ncaa_id"], **cache["failed_refresh"]}
+        for cache in snapshot.caches if cache.get("failed_refresh")
+    ]
+    if failed_refreshes:  # published from an earlier scrape
+        coverage["failed_refreshes"] = failed_refreshes
     if snapshot.corrections:
         coverage["corrections"] = {
             "changes": len(snapshot.corrections), **snapshot.correction_report,

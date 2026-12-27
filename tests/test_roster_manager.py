@@ -89,6 +89,36 @@ def test_cache_for_a_changed_manifest_row_is_retried(make_manager, change):
     assert manager._load_cache(team_row(**change)) is None
 
 
+@pytest.mark.parametrize('status', ['http_error', 'season_mismatch', 'empty'])
+@pytest.mark.parametrize('change', [{}, {'team': 'Renamed', 'url': 'https://new.test', 'division': 'II'}])
+def test_unsuccessful_rescrape_keeps_the_earlier_roster_and_retries(tmp_path, make_manager, status, change):
+    make_manager({1001: ok_result(team_row())}).scrape_teams([team_row()])
+    team = team_row(**change)
+    down = make_manager({1001: ss.TeamResult(status=status, detail='site down')})
+    assert len(down.scrape_teams([team], refresh=True)) == 2
+    assert not down.successful_teams
+    coverage = down.publish_season([team])
+    assert coverage['player_count'] == 2
+    assert coverage['failed_refreshes'][0]['status'] == status
+
+    assert down._load_cache(team) is None
+    back = make_manager({1001: ok_result(team, n=3)})
+    assert len(back.scrape_teams([team])) == 3
+    assert 'failed_refreshes' not in back.publish_season([team])
+
+
+@pytest.mark.parametrize('mode, fetched', [('missing', 0), ('never', 0), ('always', 1)])
+def test_cached_teams_refetch_profiles_only_with_always(make_manager, mode, fetched):
+    team = team_row()
+    manager = make_manager({1001: ok_result(team)})
+    manager.scrape_teams([team])
+    calls = []
+    manager.scraper.profiles_mode = mode
+    manager.scraper.enrich_profiles = calls.append
+    assert len(manager.scrape_teams([team])) == 2
+    assert len(calls) == fetched
+
+
 def run_args(tmp_path, manifest, *extra):
     return ss.build_parser('wsoc').parse_args(
         ['--season', '2025', '--output-dir', str(tmp_path), '--teams-csv', str(manifest), *extra])

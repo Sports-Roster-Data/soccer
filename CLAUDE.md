@@ -96,7 +96,8 @@ README.md has the staged refresh and URL-repair workflows. Downstream cleaning:
   only.
 - **Caches are canonical.** `RosterManager` writes one per team. `ok` and `empty`
   are served on later runs, anything else is retried, and a cache whose
-  manifest row changed is re-scraped. Season files come from the full
+  manifest row changed is re-scraped. If a re-scrape finds no players, the earlier
+  ones are kept and `failed_refresh` marks the cache for retry. Season files come from the full
   manifest's caches, so a `--team` or `--limit` run can't drop other teams.
 - **Publication scope.** A run publishes the whole season when every manifest
   team has a cache; otherwise a `--division` run publishes `_I`/`_II`/`_III` files.

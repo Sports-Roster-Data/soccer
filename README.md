@@ -119,9 +119,13 @@ D-II and D-III rows from ncaa.com; it also has `--audit` and `--repair` modes.
 - The first layout parser that finds players wins. WMT sites that expose a JSON
   API are read from it.
 - Player profile pages fill in missing hometown, high school, previous school
-  and position (`--profiles missing|always|never`).
+  and position for newly scraped teams (`--profiles missing|always|never`). A
+  link that redirects away from the player is ignored. Use the backfiller for gaps
+  in cached teams; `always` also revisits them.
 - Finished teams are served from their cache, so an interrupted run resumes.
-  Failures are retried. `--refresh` re-scrapes everything selected.
+  Failures are retried. `--refresh` re-scrapes everything selected. When a
+  re-scrape finds no players, the team's earlier roster is kept, listed under
+  `failed_refreshes` in the coverage report, and retried by the next run.
 
 `src/parallel_scrape.py` splits a manifest across several processes, for full
 refreshes into a staging directory.

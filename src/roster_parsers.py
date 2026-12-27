@@ -2157,7 +2157,7 @@ def parse_presto_data_fields(html, team_id: int, team_name: str, season: str,
         if not re.fullmatch(r'\d{1,2}/\d{1,2}', jersey):
             jersey = FieldExtractors.extract_jersey_number(jersey)
         profile = name_cell.find('a', href=re.compile(r'/bios/'))
-        if not jersey or not profile:
+        if not profile:
             continue
         name = FieldExtractors.clean_text(profile.get_text(' ', strip=True))
         if not name:

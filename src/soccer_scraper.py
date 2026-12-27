@@ -93,6 +93,26 @@ def team_url_format(team: Dict) -> str:
     return 'default'
 
 
+def is_player_page(profile_url: str, final_url: str) -> bool:
+    """Whether a fetched page is still the profile that was asked for.
+
+    Sites answer removed profiles by redirecting to a roster or home page, whose
+    fields belong to other players. The player's slug or id must survive any
+    redirect.
+    """
+    def parts(url):
+        parsed = urlparse(url.casefold())
+        return [part for part in parsed.path.split('/') if part], parsed.query
+
+    requested, final = parts(profile_url), parts(final_url)
+    if requested == final:
+        return True
+    generic = {'roster', 'bios', 'player', 'season', 'sports'}
+    keys = {part for part in requested[0][-2:]
+            if part not in generic and not re.fullmatch(r'20\d{2}(-\d{2,4})?', part)}
+    return bool(keys & set(final[0]))
+
+
 # ============================================================================
 # SEASON VERIFICATION
 # ============================================================================
@@ -547,7 +567,6 @@ class BrowserFetcher:
 
         items: list of url strings or (url, referer) tuples.
         Returns a list of ``(status, html|None, final_url)`` aligned to input order.
-        Older external callers may ignore the third element.
         """
         norm = [(i if isinstance(i, tuple) else (i, None)) for i in items]
         if not norm:
@@ -871,8 +890,10 @@ class StandardScraper:
         results = self.fetcher.fetch_many(items, wait_selector=PROFILE_WAIT_SELECTOR)
 
         for player, fetched in zip(targets, results):
-            status, html = fetched[0], fetched[1]
-            if status == 200 and html:
+            status, html, final_url = fetched
+            if status == 200 and html and not is_player_page(player.url, final_url):
+                logger.warning(f"Profile for {player.name} redirected to {final_url}; ignored")
+            elif status == 200 and html:
                 try:
                     parse_player_profile(BeautifulSoup(html, 'html.parser'), player)
                 except Exception as e:
@@ -920,16 +941,21 @@ class RosterManager:
     def _cache_file(self, team: Dict) -> Path:
         return cache_path(self.output_dir, team, self.season, self.sport)
 
-    def _load_cache(self, team: Dict) -> Optional[Dict]:
-        """Return only a settled cache whose identity and schema still match."""
+    def _read_cache(self, team: Dict) -> Optional[Dict]:
         cache_file = self._cache_file(team)
         if not cache_file.exists():
             return None
         try:
             with open(cache_file, encoding='utf-8') as handle:
-                cached = json.load(handle)
+                return json.load(handle)
         except Exception as error:
             logger.warning(f"  Cache read failed for {team['team']}, re-scraping: {error}")
+            return None
+
+    def _load_cache(self, team: Dict) -> Optional[Dict]:
+        """Return only a settled cache whose identity and schema still match."""
+        cached = self._read_cache(team)
+        if cached is None:
             return None
         players = cached.get('players')
         identity_matches = (
@@ -946,7 +972,7 @@ class RosterManager:
         # The old scraper recorded failed fetches as zero players, so an imported
         # empty result is not settled.
         settled = ('ok',) if cached.get('imported_from') else ('ok', 'empty')
-        if identity_matches and cached.get('status') in settled:
+        if identity_matches and cached.get('status') in settled and not cached.get('failed_refresh'):
             return cached
         logger.info(f"  Retrying stale, invalid, or failed cache for {team['team']}")
         return None
@@ -976,6 +1002,30 @@ class RosterManager:
         except Exception as error:
             logger.warning(f"  Failed to write cache for {team['team']}: {error}")
 
+    def _keep_previous_players(self, team: Dict, result: "TeamResult") -> List[Dict]:
+        """Keep a team's earlier roster when re-scraping it found no players.
+
+        The cache takes the current manifest identity, so the season can still
+        be published, and ``failed_refresh`` makes the next run try again.
+        Returns the kept players, or an empty list when there are none.
+        """
+        cached = self._read_cache(team)
+        if (not cached or cached.get('status') != 'ok' or not cached.get('players')
+                or cached.get('schema_version') != CACHE_SCHEMA_VERSION):
+            return []
+        identity = {key: team.get(key, '') for key in ('team', 'division')}
+        cached.update(identity, url=team['url'], roster_url=team.get('roster_url', ''))
+        for player in cached['players']:
+            player.update(identity)
+        cached['failed_refresh'] = {
+            'status': result.status, 'detail': result.detail,
+            'attempted_at': result.fetched_at or utc_now(),
+        }
+        atomic_json_dump(self._cache_file(team), cached)
+        logger.warning(f"  {team['team']}: re-scrape gave {result.status}; "
+                       f"keeping {len(cached['players'])} earlier player(s)")
+        return cached['players']
+
     def _player_from_dict(self, player_dict: Dict) -> Player:
         return Player(
             team_id=player_dict.get('ncaa_id'),
@@ -995,13 +1045,14 @@ class RosterManager:
         )
 
     def _reconcile_cached_players(self, team: Dict, cached: Dict) -> List[Dict]:
-        """Apply the requested profile policy to cached players as well.
+        """Revisit cached players' profiles, only when asked to with 'always'.
 
-        A previously scraped cache may predate a profile-heavy run or a sparse
-        refresh, so cache reuse must not bypass the selected profile mode.
+        Many players never list a previous school, so 'missing' would fetch most
+        profiles again on every resumed run. backfill_profile_details.py fills
+        gaps in cached rosters and remembers which pages had nothing.
         """
         original = cached.get('players', [])
-        if not original or self.scraper.profiles_mode == 'never':
+        if not original or self.scraper.profiles_mode != 'always':
             return original
         players = [self._player_from_dict(player) for player in original]
         self.scraper.enrich_profiles(players)
@@ -1063,8 +1114,12 @@ class RosterManager:
 
             for team, result in zip(pending, results):
                 player_dicts = [p.to_dict() for p in result.players]
-                self._write_cache(team, result, player_dicts)
                 self._record(team, result.status, player_dicts, result.detail)
+                kept = [] if player_dicts else self._keep_previous_players(team, result)
+                if kept:
+                    player_dicts = kept
+                else:
+                    self._write_cache(team, result, player_dicts)
                 all_player_dicts.extend(player_dicts)
 
         logger.info("=" * 80)
@@ -1165,8 +1220,9 @@ Examples:
     parser.add_argument('--refresh', action='store_true',
                         help='Ignore cached per-team results and re-scrape')
     parser.add_argument('--profiles', choices=['missing', 'always', 'never'], default='missing',
-                        help="When to fetch player profile pages: 'missing' (only when the "
-                             "roster omits a target detail; default), 'always', or 'never' (fastest)")
+                        help="When to fetch player profile pages: 'missing' (only when a newly "
+                             "scraped roster omits a target detail; default), 'always' (cached "
+                             "rosters too), or 'never' (fastest)")
     parser.add_argument('--concurrency', type=int, default=6,
                         help='Max concurrent page loads, global (default: 6)')
     parser.add_argument('--per-host', type=int, default=3,
