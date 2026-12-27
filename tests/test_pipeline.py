@@ -236,3 +236,69 @@ def test_wmt_api_roster_is_requested_for_the_sport(monkeypatch):
     result, = scraper.scrape_rosters([TEAM], '2026', 'wsoc')
     assert result.status == 'ok'
     assert calls == ['https://t.test/website-api/x', ({'data': []}, 'womens-soccer')]
+
+
+# --- Sidearm's unlabeled custom slot --------------------------------------------------
+
+def custom_slot_player(profile_fields):
+    """A Delaware Valley-style row, whose custom1 span has no label, and its profile."""
+    roster = (
+        '<ul><li class="sidearm-roster-player"><span class="sidearm-roster-player-jersey-number">0</span>'
+        f'<h3><a href="{BASE}/roster/jenelle-frye/1">Jenelle Frye</a></h3>'
+        '<div class="sidearm-roster-player-position"><span class="text-bold">GK</span>'
+        '<span class="sidearm-roster-player-custom1">Animal Science</span></div>'
+        '<span class="sidearm-roster-player-academic-year">Jr.</span>'
+        '<span class="sidearm-roster-player-hometown">Shamokin, Pa.</span>'
+        '<span class="sidearm-roster-player-highschool">Line Mountain</span></li></ul>')
+    profile = '<ul>' + ''.join(
+        f'<li><span class="sidearm-roster-player-field-label">{label}</span><span>{value}</span></li>'
+        for label, value in profile_fields) + '</ul>'
+    pages = Pages({f'{BASE}/roster/2026': page(roster), f'{BASE}/roster/jenelle-frye/1': page(profile)})
+    scraper = ss.StandardScraper(fetcher=pages)
+    players = scraper.scrape_rosters([TEAM], '2026', 'wsoc')[0].players
+    scraper.enrich_profiles(players)
+    return players[0].to_dict()
+
+
+@pytest.mark.parametrize('profile_fields, major, previous_school', [
+    ([('Major', 'Animal Science')], 'Animal Science', ''),
+    ([('Previous School', 'Rider'), ('Major', 'Animal Science')], 'Animal Science', 'Rider'),
+    ([('Height', '5-4')], '', 'Animal Science'),  # nothing says what it is: keep it
+])
+def test_profile_label_settles_the_custom_slot(profile_fields, major, previous_school):
+    player = custom_slot_player(profile_fields)
+    assert (player['major'], player['previous_school']) == (major, previous_school)
+    assert 'previous_school_unlabeled' not in player
+
+
+def test_confirmed_majors_settle_the_slot_for_the_whole_team():
+    def player(team_id, name, slot, unlabeled=True):
+        return ss.Player(team_id=team_id, team='T', season='2026', name=name, position='M', hometown='X',
+                         high_school='Y', previous_school=slot, previous_school_unlabeled=unlabeled,
+                         url=f'{BASE}/roster/{name}/{team_id}')
+
+    def profile(major):
+        return f'<span class="sidearm-roster-player-field-label">Major</span><span>{major}</span>'
+
+    majors = [player(1, 'ann', 'Biology'), player(1, 'bea', 'Nursing'), player(1, 'cat', 'Undeclared'),
+              player(1, 'dee', 'Art'), player(1, 'eve', 'Rider', unlabeled=False)]
+    clubs = [player(2, 'fay', 'Solar FC'), player(2, 'gia', 'FC Delco')]
+    pages = Pages({majors[0].url: profile('Biology'), majors[1].url: profile('Nursing'),
+                   majors[2].url: profile('Accounting'), majors[3].url: '<p></p>',
+                   clubs[0].url: profile('History'), clubs[1].url: '<p></p>'})
+    ss.StandardScraper(fetcher=pages).enrich_profiles(majors + clubs)
+    assert [(p.major, p.previous_school) for p in majors] == [
+        ('Biology', ''), ('Nursing', ''), ('Undeclared', ''), ('Art', ''), ('', 'Rider')]
+    assert [(p.major, p.previous_school) for p in clubs] == [('History', 'Solar FC'), ('', 'FC Delco')]
+
+
+def test_custom_slot_that_names_itself_a_major():
+    """Idaho labels the slot; a transfer has a tagged previous school as well."""
+    def item(name, extra=''):
+        return (f'<li class="sidearm-roster-player"><h3><a href="{BASE}/roster/{name}/1">{name}</a></h3>'
+                '<span class="sidearm-roster-player-jersey-number">7</span>'
+                f'<span class="sidearm-roster-player-custom1">Major: Criminology</span>{extra}</li>')
+
+    transfer = '<span class="sidearm-roster-player-previous-school">Oklahoma</span>'
+    players = parse(f'<ul>{item("mia")}{item("jaycee", transfer)}</ul>')
+    assert [(p.major, p.previous_school) for p in players] == [('Criminology', ''), ('Criminology', 'Oklahoma')]

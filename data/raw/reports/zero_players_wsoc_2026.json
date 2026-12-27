@@ -12,12 +12,6 @@
     "url": "https://alaskananooks.com/sports/womens-soccer"
   },
   {
-    "team": "Anderson (IN) Ravens",
-    "ncaa_id": 939,
-    "division": "III",
-    "url": "https://anderson.edu/sports/womens-soccer"
-  },
-  {
     "team": "Ark.-Monticello Boll Weevils",
     "ncaa_id": 8411,
     "division": "II",
@@ -46,12 +40,6 @@
     "ncaa_id": 996,
     "division": "II",
     "url": "https://cameronaggies.com/sports/womens-soccer"
-  },
-  {
-    "team": "Carleton Knights",
-    "ncaa_id": 118,
-    "division": "III",
-    "url": "https://apps.carleton.edu/sports/womens-soccer"
   },
   {
     "team": "Chadron St. Eagles",
@@ -144,18 +132,6 @@
     "url": "https://athletics.loc.edu/sports/womens-soccer"
   },
   {
-    "team": "Lycoming Warriors",
-    "ncaa_id": 373,
-    "division": "III",
-    "url": "https://lycoming.edu/sports/womens-soccer"
-  },
-  {
-    "team": "Maranatha Baptist Sabercats",
-    "ncaa_id": 1194,
-    "division": "III",
-    "url": "https://mbu.edu/sports/soccer"
-  },
-  {
     "team": "MCLA Trailblazers",
     "ncaa_id": 486,
     "division": "III",
@@ -172,12 +148,6 @@
     "ncaa_id": 30042,
     "division": "III",
     "url": "https://mitchellathletics.com/sports/wsoc"
-  },
-  {
-    "team": "Rose-Hulman Fightin' Engineers",
-    "ncaa_id": 585,
-    "division": "III",
-    "url": "https://rose-hulman.edu/sports/womens-soccer"
   },
   {
     "team": "Savannah St. Tigers",
@@ -210,12 +180,6 @@
     "url": "https://javelinaathletics.com/sports/womens-soccer"
   },
   {
-    "team": "Trinity (CT) Bantams",
-    "ncaa_id": 713,
-    "division": "III",
-    "url": "https://trincoll.edu/sports/womens-soccer"
-  },
-  {
     "team": "UVa-Wise Highland Cavaliers",
     "ncaa_id": 30181,
     "division": "II",
@@ -226,6 +190,12 @@
     "ncaa_id": 744,
     "division": "II",
     "url": "https://vuusports.com/sports/womens-soccer"
+  },
+  {
+    "team": "York (NY) Cardinals",
+    "ncaa_id": 2730,
+    "division": "III",
+    "url": "https://yorkathletics.com/sports/womens-soccer"
   },
   {
     "team": "Agnes Scott College",
@@ -246,48 +216,6 @@
     "url": ""
   },
   {
-    "team": "Amherst Mammoths",
-    "ncaa_id": 24,
-    "division": "III",
-    "url": "https://amherst.edu/sports/womens-soccer"
-  },
-  {
-    "team": "Catholic Cardinals",
-    "ncaa_id": 124,
-    "division": "III",
-    "url": ""
-  },
-  {
-    "team": "Coe Kohawks",
-    "ncaa_id": 150,
-    "division": "III",
-    "url": ""
-  },
-  {
-    "team": "Colby Mules",
-    "ncaa_id": 151,
-    "division": "III",
-    "url": ""
-  },
-  {
-    "team": "Colorado Mesa Mavericks",
-    "ncaa_id": 11416,
-    "division": "II",
-    "url": ""
-  },
-  {
-    "team": "Davenport Panthers",
-    "ncaa_id": 30221,
-    "division": "II",
-    "url": ""
-  },
-  {
-    "team": "Delaware Valley Aggies",
-    "ncaa_id": 179,
-    "division": "III",
-    "url": "https://delval.edu/sports/womens-soccer"
-  },
-  {
     "team": "Dist. Columbia Firebirds",
     "ncaa_id": 186,
     "division": "II",
@@ -300,33 +228,9 @@
     "url": ""
   },
   {
-    "team": "Findlay Oilers",
-    "ncaa_id": 1079,
-    "division": "II",
-    "url": ""
-  },
-  {
     "team": "Glenville St. Pioneers",
     "ncaa_id": 1098,
     "division": "II",
-    "url": ""
-  },
-  {
-    "team": "Grove City Wolverines",
-    "ncaa_id": 265,
-    "division": "III",
-    "url": ""
-  },
-  {
-    "team": "Heidelberg The Student Prince",
-    "ncaa_id": 278,
-    "division": "III",
-    "url": ""
-  },
-  {
-    "team": "Husson Eagles",
-    "ncaa_id": 1133,
-    "division": "III",
     "url": ""
   },
   {
@@ -344,24 +248,6 @@
   {
     "team": "Lesley Lynx",
     "ncaa_id": 24317,
-    "division": "III",
-    "url": ""
-  },
-  {
-    "team": "Linfield Wildcats",
-    "ncaa_id": 1179,
-    "division": "III",
-    "url": "https://linfield.edu/sports/womens-soccer"
-  },
-  {
-    "team": "Luther Norse",
-    "ncaa_id": 372,
-    "division": "III",
-    "url": ""
-  },
-  {
-    "team": "Lynchburg Hornets",
-    "ncaa_id": 374,
     "division": "III",
     "url": ""
   },
@@ -408,28 +294,10 @@
     "url": "https://athletics.hbg.psu.edu/sports/womens-soccer"
   },
   {
-    "team": "Point Park Pioneers",
-    "ncaa_id": 30080,
-    "division": "II",
-    "url": ""
-  },
-  {
-    "team": "Purdue Northwest Lions",
-    "ncaa_id": 30222,
-    "division": "II",
-    "url": ""
-  },
-  {
     "team": "Regis (MA) Pride",
     "ncaa_id": 569,
     "division": "III",
     "url": "https://goregispride.com/sports/wsoc"
-  },
-  {
-    "team": "Ripon Red Hawks",
-    "ncaa_id": 577,
-    "division": "III",
-    "url": ""
   },
   {
     "team": "Sage Colleges Gators",
@@ -456,27 +324,9 @@
     "url": "https://simpsonathletics.com/sports/wsoc"
   },
   {
-    "team": "Southern Va. Knights",
-    "ncaa_id": 30164,
-    "division": "III",
-    "url": ""
-  },
-  {
     "team": "Benedict",
     "ncaa_id": 55,
     "division": "III",
-    "url": ""
-  },
-  {
-    "team": "St. Elizabeth Eagles",
-    "ncaa_id": 9684,
-    "division": "III",
-    "url": ""
-  },
-  {
-    "team": "St. Edward's Hilltoppers",
-    "ncaa_id": 1334,
-    "division": "II",
     "url": ""
   },
   {
@@ -492,28 +342,10 @@
     "url": "https://gosuffolkrams.com/sports/wsoc"
   },
   {
-    "team": "Susquehanna River Hawks",
-    "ncaa_id": 685,
-    "division": "III",
-    "url": ""
-  },
-  {
     "team": "Va. Wesleyan Marlins",
     "ncaa_id": 745,
     "division": "III",
     "url": "https://vwcathletics.com/sports/womens-soccer"
-  },
-  {
-    "team": "Westminster (MO) Blue Jays",
-    "ncaa_id": 1450,
-    "division": "III",
-    "url": "https://westminster-mo.edu/sports/womens-soccer"
-  },
-  {
-    "team": "Wheaton (MA) Lyons",
-    "ncaa_id": 779,
-    "division": "III",
-    "url": ""
   },
   {
     "team": "Wittenberg Tigers",

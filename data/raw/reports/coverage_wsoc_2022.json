@@ -1,10 +1,10 @@
 {
   "season": "2022",
-  "generated_at": "2026-12-27T17:32:39.193536+00:00",
+  "generated_at": "2026-12-27T22:26:21.635635+00:00",
   "publication_status": "complete",
   "expected_teams": 338,
   "successful_teams": 338,
-  "player_count": 9743,
+  "player_count": 9778,
   "divisions": {
     "I": {
       "expected": 337,
@@ -13,7 +13,7 @@
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 9718
+      "players": 9753
     },
     "III": {
       "expected": 1,

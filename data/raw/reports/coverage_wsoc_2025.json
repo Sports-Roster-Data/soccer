@@ -1,10 +1,10 @@
 {
   "season": "2025",
-  "generated_at": "2026-12-27T17:32:40.020978+00:00",
+  "generated_at": "2026-12-27T22:26:21.650025+00:00",
   "publication_status": "complete",
   "expected_teams": 338,
   "successful_teams": 338,
-  "player_count": 9337,
+  "player_count": 9366,
   "divisions": {
     "I": {
       "expected": 337,
@@ -13,7 +13,7 @@
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 9310
+      "players": 9339
     },
     "III": {
       "expected": 1,

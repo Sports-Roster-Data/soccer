@@ -679,8 +679,8 @@ class StandardScraper:
 
     @classmethod
     def _needs_profile(cls, player: Player) -> bool:
-        """A player needs a profile fetch if any target detail is still empty."""
-        return any(not getattr(player, f, '') for f in cls.PROFILE_FIELDS)
+        """A player needs a profile fetch if any target detail is empty or a guess."""
+        return player.previous_school_unlabeled or any(not getattr(player, f, '') for f in cls.PROFILE_FIELDS)
 
     @staticmethod
     def _referer_for(url: str) -> Optional[str]:
@@ -898,6 +898,7 @@ class StandardScraper:
         if not targets:
             return
 
+        guesses = [(p, p.previous_school) for p in targets if p.previous_school_unlabeled]
         logger.info(f"Enriching {len(targets)} player profile(s)")
         items = [(p.url, self._referer_for(p.url)) for p in targets]
         results = self.fetcher.fetch_many(items, wait_selector=PROFILE_WAIT_SELECTOR)
@@ -913,6 +914,25 @@ class StandardScraper:
                     logger.warning(f"Error parsing profile for {player.name}: {e}")
             else:
                 logger.warning(f"Failed to fetch profile for {player.name}: {status}")
+        self._settle_custom_slots(guesses)
+
+    @staticmethod
+    def _settle_custom_slots(guesses: List[Tuple[Player, str]]) -> None:
+        """Move a team's remaining unlabeled values to major once profiles show
+        that its site uses the slot for majors.
+
+        A profile may list no major, or a newer one than the season's roster.
+        """
+        teams: Dict[Tuple, List[Tuple[Player, str]]] = {}
+        for player, value in guesses:
+            teams.setdefault((player.team_id, player.season), []).append((player, value))
+        for members in teams.values():
+            confirmed = sum(FieldExtractors.school_values_match(p.major, value) for p, value in members)
+            if confirmed < 2:
+                continue
+            for player, value in members:
+                if player.previous_school_unlabeled and player.previous_school == value:
+                    player.major, player.previous_school = value, ''
 
 
 # ============================================================================

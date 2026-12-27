@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "team": "Alcorn Lady Braves",
+    "ncaa_id": 17,
+    "division": "I",
+    "url": "https://alcornsports.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2024 season",
+    "source_url": "https://alcornsports.com/sports/womens-soccer/roster",
+    "platform": ""
+  }
+]

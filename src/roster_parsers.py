@@ -120,8 +120,13 @@ def parse_sidearm_players(html, team_id, team_name, season, division, base_url):
 
             # Previous school (check standard field, then custom1)
             prev_elem = item.find('span', class_='sidearm-roster-player-previous-school')
-            if not prev_elem:
-                prev_elem = item.find('span', class_='sidearm-roster-player-custom1')
+            custom_elem = item.find('span', class_='sidearm-roster-player-custom1')
+            # Read the label before clean_text strips it ("Major: Biology")
+            if custom_elem and re.match(r'\s*major\s*:', custom_elem.get_text(), re.IGNORECASE):
+                major = major or FieldExtractors.clean_text(custom_elem.get_text())
+                custom_elem = None
+            unlabeled = not prev_elem
+            prev_elem = prev_elem or custom_elem
             previous_school = FieldExtractors.clean_text(prev_elem.get_text()) if prev_elem else ''
 
             # Create Player object
@@ -139,6 +144,7 @@ def parse_sidearm_players(html, team_id, team_name, season, division, base_url):
                 hometown=hometown,
                 high_school=high_school,
                 previous_school=previous_school,
+                previous_school_unlabeled=unlabeled and bool(previous_school),
                 url=profile_url
             )
 
@@ -913,6 +919,11 @@ def parse_card_items(html, team_id: int, team_name: str, season: str, division: 
     if extracted.subdomain:
         domain = f"{extracted.subdomain}.{domain}"
 
+    def tagged(block, field):
+        """Text of one labelled value; a block's values have no separator."""
+        elem = block.find('span', class_=f'sidearm-roster-player-{field}')
+        return FieldExtractors.clean_text(elem.get_text()) if elem else ''
+
     for item in card_items:
         try:
             # Jersey number - in sidearm-roster-player-jersey span
@@ -948,17 +959,24 @@ def parse_card_items(html, team_id: int, team_name: str, season: str, division: 
             # Height, weight, year - often in combined div
             height = ''
             year = ''
+            major = ''
             hwyr_elem = item.find('div', class_='sidearm-roster-details-height-weight-year-custom')
             if hwyr_elem:
                 text = hwyr_elem.get_text()
                 height = FieldExtractors.extract_height(text)
-                year = FieldExtractors.normalize_academic_year(text)
+                year = FieldExtractors.normalize_academic_year(tagged(hwyr_elem, 'academic-year') or text)
+                major = tagged(hwyr_elem, 'player-major')
 
             # Hometown and schools - in combined div
             hometown = ''
             high_school = ''
+            previous_school = ''
             hs_elem = item.find('div', class_='sidearm-roster-details-hometown-schools')
-            if hs_elem:
+            if hs_elem and hs_elem.find('span', class_='sidearm-roster-player-hometown'):
+                hometown = tagged(hs_elem, 'hometown')
+                high_school = tagged(hs_elem, 'highschool')
+                previous_school = tagged(hs_elem, 'previous-school')
+            elif hs_elem:
                 text = FieldExtractors.clean_text(hs_elem.get_text())
                 # Usually format like "City, State / High School"
                 if '/' in text:
@@ -979,10 +997,10 @@ def parse_card_items(html, team_id: int, team_name: str, season: str, division: 
                 position=position,
                 height=height,
                 year=year,
-                major='',
+                major=major,
                 hometown=hometown,
                 high_school=high_school,
-                previous_school='',
+                previous_school=previous_school,
                 url=profile_url
             )
 

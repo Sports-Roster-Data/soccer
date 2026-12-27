@@ -134,3 +134,36 @@ def test_oas_payload_conversion():
     assert p['position'] == 'F'
     assert p['height'] == '6-1'
     assert p['url'] == 'https://ex.com/sports/womens-soccer/roster/kai-lund'
+
+
+# --- real sidearm cards: separate hometown and school tags -------------------
+
+def test_card_items_keep_schools_out_of_hometown():
+    html = soup('card_items', 'green_bay')
+    assert which_layout(html) == 'card_items'
+    players = parsers.best_parse(html, 794, 'Green Bay', '2025', 'I',
+                                 'https://greenbayphoenix.com/sports/womens-soccer')
+    fields = [(p.hometown, p.high_school, p.previous_school) for p in players]
+    assert fields == [
+        ('Battle Creek, Mich.', 'Delton Kellogg HS', ''),
+        ('Rochester Hills, Mich.', '', 'Delta College'),
+    ]
+
+
+def test_card_items_split_combined_hometown_text():
+    html = BeautifulSoup(
+        '<li class="sidearm-list-card-item">'
+        '<a class="sidearm-roster-player-name" href="/sports/womens-soccer/roster/jane-doe/1">Jane Doe</a>'
+        '<div class="sidearm-roster-details-hometown-schools">Elmira, N.Y. / Notre Dame</div></li>',
+        'html.parser')
+    player = parsers.best_parse(html, 1, 'Test', '2025', 'III', 'https://ex.com/sports/womens-soccer')[0]
+    assert (player.hometown, player.high_school) == ('Elmira, N.Y.', 'Notre Dame')
+
+
+def test_card_items_keep_major_out_of_class():
+    players = parsers.best_parse(soup('card_items', 'ripon'), 577, 'Ripon', '2026', 'III',
+                                 'https://riponredhawks.com/sports/womens-soccer')
+    assert [(p.height, p.year, p.major) for p in players] == [
+        ('5\'8"', 'Sophomore', 'Communication & English'),
+        ('5\'4"', 'Sophomore', 'Psychology'),
+    ]

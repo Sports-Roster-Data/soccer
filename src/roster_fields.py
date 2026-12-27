@@ -566,9 +566,15 @@ class FieldExtractors:
                 put('year', FieldExtractors.normalize_academic_year(value))
                 return True
         elif field_name == 'major':
+            changed = False
             if not get('major'):
                 put('major', value)
-                return True
+                changed = True
+            # An unlabeled roster value was taken for a school; it is the major.
+            if FieldExtractors.school_values_match(value, get('previous_school')):
+                put('previous_school', '')
+                changed = True
+            return changed
         elif field_name == 'hometown':
             changed = False
             hometown, hs = FieldExtractors.extract_hometown_parts(value)
@@ -588,10 +594,12 @@ class FieldExtractors:
                     put('previous_school', '')
                 return True
         elif field_name == 'previous_school':
-            if not get('previous_school'):
+            if not get('previous_school') or getattr(store, 'previous_school_unlabeled', False):
                 if FieldExtractors.school_values_match(value, get('high_school')):
                     return False
                 put('previous_school', value)
+                if not is_dict:
+                    store.previous_school_unlabeled = False
                 return True
         return False
 
@@ -614,6 +622,8 @@ class Player:
     high_school: str = ""
     previous_school: str = ""
     url: str = ""
+    # previous_school came from a slot sites also use for majors and clubs
+    previous_school_unlabeled: bool = False
 
     def to_dict(self) -> Dict[str, Any]:
         """Convert to dictionary for CSV output"""
@@ -633,6 +643,7 @@ class Player:
         d['ncaa_id'] = d.pop('team_id')
         # Remove player_id from CSV output (internal use only)
         d.pop('player_id', None)
+        d.pop('previous_school_unlabeled', None)
         return d
 
 
