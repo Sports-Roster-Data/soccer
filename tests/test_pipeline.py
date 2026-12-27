@@ -141,6 +141,11 @@ def test_combined_hometown_is_split():
     assert (player.hometown, player.high_school) == ('Darien, CT', 'Darien HS')
 
 
+def test_slash_in_a_place_name_is_not_a_school():
+    player, = parse(classic(hometown='Minneapolis/St. Paul, Minn.'))
+    assert (player.hometown, player.high_school) == ('Minneapolis/St. Paul, Minn.', '')
+
+
 @pytest.mark.parametrize('section', ['staff', 'coaches'])
 def test_staff_profiles_are_not_players(section):
     body = classic() + classic('Coach Joe', f'/sports/womens-soccer/roster/{section}/coach-joe/9')

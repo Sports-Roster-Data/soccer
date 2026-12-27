@@ -96,3 +96,20 @@ def test_parse_hometown_school_plain():
     r = FE.parse_hometown_school('Berlin, Germany')
     assert r['hometown'] == 'Berlin, Germany'
     assert r['high_school'] == ''
+
+
+@pytest.mark.parametrize('text, hometown, school', [
+    ('Minneapolis/St. Paul, Minn.', 'Minneapolis/St. Paul, Minn.', ''),
+    ('Biel / Bienne, Switzerland', 'Biel / Bienne, Switzerland', ''),
+    ('Minneapolis/St. Paul, Minn. / Central HS', 'Minneapolis/St. Paul, Minn.', 'Central HS'),
+    ('Darien, CT / Darien HS', 'Darien, CT', 'Darien HS'),
+    ('Singapore / Stamford American School', 'Singapore', 'Stamford American School'),
+    ('Singapore / American School, Woodlands', 'Singapore', 'American School, Woodlands'),
+    ('/ Burlington HS', '', 'Burlington HS'),
+    ('Dijon, France /', 'Dijon, France', ''),
+    ('/', '', ''),
+])
+def test_slash_inside_a_hometown(text, hometown, school):
+    assert FE.extract_hometown_parts(text) == (hometown, school)
+    parts = FE.parse_hometown_school(text)
+    assert (parts['hometown'], parts['high_school']) == (hometown, school)

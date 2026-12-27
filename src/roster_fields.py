@@ -3,7 +3,7 @@ import re
 import datetime
 import logging
 from dataclasses import asdict, dataclass
-from typing import Any, Dict, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 logger = logging.getLogger(__name__)
 
@@ -226,6 +226,21 @@ class FieldExtractors:
         return v
 
     @staticmethod
+    def _split_after_place(text: str) -> List[str]:
+        """Split "hometown / school / ..." without cutting a slash in the place.
+
+        In "Minneapolis/St. Paul, Minn." the state comes only after the slash,
+        so both cities are the hometown.
+        """
+        parts = [part.strip() for part in text.split('/')]
+        if (len(parts) > 1 and parts[0] and ',' not in parts[0] and ',' in parts[1]
+                and not re.search(r"\b(?:H\.?S|High|School|Academy|College|University|Prep)\b",
+                                  parts[1], re.IGNORECASE)):
+            place = re.match(r'[^/]*/[^/]*', text).group().strip()
+            return [place, *parts[2:]]
+        return parts
+
+    @staticmethod
     def parse_hometown_school(text: str) -> Dict[str, str]:
         """
         Parse hometown and school information from combined text
@@ -246,7 +261,7 @@ class FieldExtractors:
 
         # Pattern 1: City, State/Country followed by school info separated by /
         if '/' in text:
-            parts = [p.strip() for p in text.split('/')]
+            parts = FieldExtractors._split_after_place(text)
             result['hometown'] = parts[0] if parts else ''
 
             if len(parts) > 1:
@@ -455,9 +470,10 @@ class FieldExtractors:
 
         # Look for patterns like "City, State / High School"
         # (either side may be blank, e.g. "/" when a school lists neither)
-        match = re.match(r'\s*([^/]*?)\s*/\s*(.*)', hometown_text)
-        if match:
-            return (match.group(1).strip(), match.group(2).strip())
+        if '/' in hometown_text:
+            place = FieldExtractors._split_after_place(hometown_text)[0]
+            rest = hometown_text.strip()[len(place):].strip()
+            return (place, rest.removeprefix('/').strip())
 
         # Look for patterns like "City, State (High School)"
         match = re.match(r'(.+?)\s*\(([^)]+)\)\s*$', hometown_text)
