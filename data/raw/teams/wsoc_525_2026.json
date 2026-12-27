@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2026",
+  "division": "III",
+  "fetched_at": "",
+  "requested_url": "",
+  "source_url": "",
+  "roster_url": "",
+  "fetcher": "",
+  "season_verification": "unknown",
+  "platform": "",
+  "imported_from": "rosters_wsoc_2026_III.csv",
+  "team": "Olivet Comets",
+  "ncaa_id": 525,
+  "url": "https://olivetcomets.com/sports/wsoc",
+  "status": "empty",
+  "detail": "earlier scraper found no players or could not fetch the page",
+  "player_count": 0,
+  "players": []
+}

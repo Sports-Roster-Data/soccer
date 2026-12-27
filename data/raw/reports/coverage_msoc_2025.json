@@ -1,0 +1,53 @@
+{
+  "season": "2025",
+  "generated_at": "2026-12-27T17:32:38.182776+00:00",
+  "publication_status": "incomplete",
+  "expected_teams": 820,
+  "successful_teams": 818,
+  "player_count": 26243,
+  "divisions": {
+    "II": {
+      "expected": 203,
+      "successful": 202,
+      "empty": 1,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 7110
+    },
+    "III": {
+      "expected": 406,
+      "successful": 405,
+      "empty": 1,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 12973
+    },
+    "I": {
+      "expected": 211,
+      "successful": 211,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 6160
+    }
+  },
+  "uncovered_teams": [
+    {
+      "team": "Dallas Baptist",
+      "ncaa_id": 588079,
+      "division": "II",
+      "url": "https://dbupatriots.com/sports/mens-soccer"
+    },
+    {
+      "team": "Fontbonne",
+      "ncaa_id": 588379,
+      "division": "III",
+      "url": "https://www.fontbonnegriffins.com/sports/msoc/index"
+    }
+  ],
+  "coverage_exceptions": [],
+  "validation_problems": []
+}

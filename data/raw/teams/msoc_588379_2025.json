@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "sport": "msoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "",
+  "requested_url": "",
+  "source_url": "",
+  "roster_url": "",
+  "fetcher": "",
+  "season_verification": "unknown",
+  "platform": "",
+  "imported_from": "rosters_2025.csv",
+  "team": "Fontbonne",
+  "ncaa_id": 588379,
+  "url": "https://www.fontbonnegriffins.com/sports/msoc/index",
+  "status": "empty",
+  "detail": "earlier scraper found no players or could not fetch the page",
+  "player_count": 0,
+  "players": []
+}

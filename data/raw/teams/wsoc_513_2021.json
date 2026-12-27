@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2021",
+  "division": "I",
+  "fetched_at": "",
+  "requested_url": "",
+  "source_url": "",
+  "roster_url": "",
+  "fetcher": "",
+  "season_verification": "unknown",
+  "platform": "",
+  "imported_from": "rosters_wsoc_2021.csv",
+  "team": "Notre Dame Fighting Irish",
+  "ncaa_id": 513,
+  "url": "https://fightingirish.com/sports/wsoc",
+  "status": "ok",
+  "detail": "",
+  "player_count": 1,
+  "players": [
+    {
+      "ncaa_id": 513,
+      "team": "Notre Dame Fighting Irish",
+      "season": "2021",
+      "division": "I",
+      "jersey": "0",
+      "name": "Mattie Interian",
+      "position": "GK",
+      "height": "5-10",
+      "class": "Senior",
+      "major": "",
+      "hometown": "Pasadena, CA",
+      "high_school": "Halstrom Academy",
+      "previous_school": "",
+      "url": "https://fightingirish.com/sports/wsoc/roster/season/2021-22/player/mattie-interian"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2026",
+  "division": "II",
+  "fetched_at": "",
+  "requested_url": "",
+  "source_url": "",
+  "roster_url": "",
+  "fetcher": "",
+  "season_verification": "unknown",
+  "platform": "",
+  "imported_from": "rosters_wsoc_2026_II.csv",
+  "team": "Hillsdale Chargers",
+  "ncaa_id": 280,
+  "url": "https://hillsdalechargers.com/sports/womens-soccer",
+  "status": "empty",
+  "detail": "earlier scraper found no players or could not fetch the page",
+  "player_count": 0,
+  "players": []
+}

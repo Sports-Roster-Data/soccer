@@ -1,0 +1,29 @@
+{
+  "season": "2015",
+  "generated_at": "2026-12-27T17:32:37.855455+00:00",
+  "publication_status": "incomplete",
+  "expected_teams": 211,
+  "successful_teams": 210,
+  "player_count": 5768,
+  "divisions": {
+    "I": {
+      "expected": 211,
+      "successful": 210,
+      "empty": 1,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 5768
+    }
+  },
+  "uncovered_teams": [
+    {
+      "team": "Kentucky",
+      "ncaa_id": 334,
+      "division": "I",
+      "url": "https://ukathletics.com/sports/msoc"
+    }
+  ],
+  "coverage_exceptions": [],
+  "validation_problems": []
+}

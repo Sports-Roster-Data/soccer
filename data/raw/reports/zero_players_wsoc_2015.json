@@ -1,0 +1,26 @@
+[
+  {
+    "team": "Idaho Vandals",
+    "ncaa_id": 295,
+    "division": "I",
+    "url": "https://govandals.com/sports/womens-soccer"
+  },
+  {
+    "team": "Iowa Hawkeyes",
+    "ncaa_id": 312,
+    "division": "I",
+    "url": "https://hawkeyesports.com/sports/wsoc"
+  },
+  {
+    "team": "Richmond Spiders",
+    "ncaa_id": 575,
+    "division": "I",
+    "url": "https://richmondspiders.com/sports/womens-soccer"
+  },
+  {
+    "team": "UCF Knights",
+    "ncaa_id": 128,
+    "division": "I",
+    "url": "https://ucfknights.com/sports/womens-soccer"
+  }
+]

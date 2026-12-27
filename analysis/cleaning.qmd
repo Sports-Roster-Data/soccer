@@ -9,13 +9,13 @@ library(rvest)
 ```{r}
 
 teams <- read_csv("../data/input/teams.csv")
-rosters25 <- read_csv("../data/raw/csv/rosters_2025.csv")
+rosters25 <- read_csv("../data/raw/csv/rosters_msoc_2025.csv")
 
 unique_roster_teams <- rosters25 |> distinct(ncaa_id)
 
 need_rosters <- teams |> anti_join(unique_roster_teams)
 
-rosters25 <- read_csv("../data/raw/csv/rosters_2025.csv") |> filter(division == 'I')
+rosters25 <- read_csv("../data/raw/csv/rosters_msoc_2025.csv") |> filter(division == 'I')
 
 
 ```
