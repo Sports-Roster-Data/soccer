@@ -195,6 +195,30 @@ def test_season_verifier(title, expected):
     assert ss.SeasonVerifier.classify(BeautifulSoup(page('', title), 'html.parser'), '2026') == expected
 
 
+@pytest.mark.parametrize('headings, expected', [
+    # Other content on the page can't rule the roster out
+    ('<h1>Roster</h1><h2>2025 Schedule</h2>', 'unknown'),
+    ('<h3>Soccer signs 2028 class</h3>', 'unknown'),
+    # The page's own headings can
+    ('<h1>2025 Women\u2019s Soccer</h1>', 'mismatch'),
+    ('<h2>2025 Roster</h2>', 'mismatch'),
+    ("<h2>2025-26 Women's Soccer</h2>", 'mismatch'),
+    # ... and outweigh a sidebar that names the requested season
+    ('<h2>2025 Roster</h2><h3>2026 Schedule</h3>', 'mismatch'),
+    ('<h2>2026 Roster</h2><h3>2025 Results</h3>', 'matched')])
+def test_season_verifier_headings(headings, expected):
+    html = BeautifulSoup(page(headings, "Women's Soccer"), 'html.parser')
+    assert ss.SeasonVerifier.classify(html, '2026') == expected
+
+
+def test_sidebar_year_does_not_reject_a_season_url():
+    sidebar = page(classic() + '<h2>2028 Schedule</h2>', "Women's Soccer Roster")
+    result, _ = scrape({f'{BASE}/roster/2026': sidebar})
+    assert (result.status, result.season_verification) == ('ok', 'url_only')
+    result, _ = scrape({f'{BASE}/roster': sidebar})
+    assert result.status == 'season_unverified'
+
+
 def test_wmt_api_roster_is_requested_for_the_sport(monkeypatch):
     body = '<script>"/website-api/player-rosters?filter[roster_id]=1"</script>'
     calls = []

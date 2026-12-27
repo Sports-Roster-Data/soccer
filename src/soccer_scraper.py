@@ -121,12 +121,21 @@ class SeasonVerifier:
     """Classify the season identified by roster-relevant page headings."""
 
     @staticmethod
+    def _describes_page(kind: str, text: str) -> bool:
+        """Whether a heading is about this roster rather than a sidebar or news item."""
+        text = FieldExtractors.clean_text(text).replace('\u2019', "'")
+        return (kind == 'h1' or bool(re.search(r'\broster\b', text, re.IGNORECASE))
+                or bool(re.fullmatch(
+                    r"(?:20[\d\s–—-]+)?(?:(?:wo)?men'?s\s+)?soccer(?:\s+20[\d\s–—-]+)?",
+                    text, re.IGNORECASE)))
+
+    @staticmethod
     def classify(html, season: str) -> str:
         candidates = []
         if html.title and html.title.get_text():
             candidates.append(('title', html.title.get_text()))
         for tag in html.find_all(['h1', 'h2', 'h3']):
-            candidates.append(('heading', tag.get_text()))
+            candidates.append((tag.name, tag.get_text()))
         if not any(text.strip() for _kind, text in candidates):
             return 'unknown'
         try:
@@ -154,10 +163,14 @@ class SeasonVerifier:
         if title_evidence in ('matched', 'mismatch'):
             return title_evidence
 
+        about_page = {year_evidence(text) for kind, text in candidates
+                      if SeasonVerifier._describes_page(kind, text)}
+        for evidence in ('matched', 'mismatch'):
+            if evidence in about_page:
+                return evidence
+        # Another year in a sidebar ("2026 Schedule") says nothing about the roster.
         if any(year_evidence(text) == 'matched' for _kind, text in candidates):
             return 'matched'
-        if any(year_evidence(text) == 'mismatch' for _kind, text in candidates):
-            return 'mismatch'
         return 'unknown'
 
 
@@ -969,10 +982,8 @@ class RosterManager:
             and isinstance(players, list)
             and cached.get('player_count') == len(players)
         )
-        # The old scraper recorded failed fetches as zero players, so an imported
-        # empty result is not settled.
-        settled = ('ok',) if cached.get('imported_from') else ('ok', 'empty')
-        if identity_matches and cached.get('status') in settled and not cached.get('failed_refresh'):
+        # Zero players may only mean that the page had not finished rendering.
+        if identity_matches and cached.get('status') == 'ok' and not cached.get('failed_refresh'):
             return cached
         logger.info(f"  Retrying stale, invalid, or failed cache for {team['team']}")
         return None

@@ -69,8 +69,8 @@ source URL or season verification. Two things to know about them:
 - The women's 2015–2025 files had no division. It was filled from the current
   `teams_wsoc.csv`, so a school that has since changed division shows its
   current one.
-- Teams that had zero players are retried by the next scrape, because the
-  earlier scraper recorded failed fetches that way. Teams with players are kept
+- Zero players may mean a failed fetch, because the earlier scraper recorded
+  both the same way. The next scrape retries those teams and keeps the rest
   until you pass `--refresh`.
 
 ## Team manifests
@@ -123,7 +123,7 @@ D-II and D-III rows from ncaa.com; it also has `--audit` and `--repair` modes.
   link that redirects away from the player is ignored. Use the backfiller for gaps
   in cached teams; `always` also revisits them.
 - Finished teams are served from their cache, so an interrupted run resumes.
-  Failures are retried. `--refresh` re-scrapes everything selected. When a
+  Failures and teams with zero players are retried. `--refresh` re-scrapes everything selected. When a
   re-scrape finds no players, the team's earlier roster is kept, listed under
   `failed_refreshes` in the coverage report, and retried by the next run.
 

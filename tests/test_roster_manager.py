@@ -62,23 +62,20 @@ def test_mens_and_womens_teams_sharing_an_id_keep_separate_caches(tmp_path, make
         ['msoc_1001_2025.json', 'wsoc_1001_2025.json']
 
 
-def test_failed_fetch_is_retried_but_empty_roster_is_settled(make_manager):
+def test_failed_and_empty_teams_are_reported_and_retried(make_manager):
     failed, empty = team_row(1), team_row(2)
     manager = make_manager({1: ss.TeamResult(status='http_error', detail='HTTP 500'),
                             2: ss.TeamResult(status='empty')})
     manager.scrape_teams([failed, empty])
     assert manager._load_cache(failed) is None
-    assert manager._load_cache(empty)['status'] == 'empty'
+    assert manager._load_cache(empty) is None
     assert [t['ncaa_id'] for t in manager.failed_teams] == [1]
     assert [t['ncaa_id'] for t in manager.zero_player_teams] == [2]
 
 
-def test_imported_empty_result_is_retried(tmp_path, make_manager):
-    manager = make_manager({})
-    write_cache(tmp_path, team_row(1), [], status='empty', imported_from='old.csv')
-    write_cache(tmp_path, team_row(2), [player_row(2)], imported_from='old.csv')
-    assert manager._load_cache(team_row(1)) is None
-    assert manager._load_cache(team_row(2))['player_count'] == 1
+def test_imported_roster_is_settled(tmp_path, make_manager):
+    write_cache(tmp_path, team_row(), [player_row()], imported_from='old.csv')
+    assert make_manager({})._load_cache(team_row())['player_count'] == 1
 
 
 @pytest.mark.parametrize('change', [{'team': 'Renamed'}, {'url': 'https://new.test'}, {'division': 'II'}])

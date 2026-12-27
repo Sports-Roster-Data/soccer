@@ -94,8 +94,8 @@ README.md has the staged refresh and URL-repair workflows. Downstream cleaning:
 - **Season N is fall N**, academic year N-(N+1). `current_season()` rolls over in
   July; earlier seasons are "past" and are scraped from season-specific URLs
   only.
-- **Caches are canonical.** `RosterManager` writes one per team. `ok` and `empty`
-  are served on later runs, anything else is retried, and a cache whose
+- **Caches are canonical.** `RosterManager` writes one per team. Only `ok` is
+  served on later runs; anything else, `empty` included, is retried, and a cache whose
   manifest row changed is re-scraped. If a re-scrape finds no players, the earlier
   ones are kept and `failed_refresh` marks the cache for retry. Season files come from the full
   manifest's caches, so a `--team` or `--limit` run can't drop other teams.
@@ -114,8 +114,7 @@ Behavior that is easy to miss:
 - `ncaa_id` is a school id that men's and women's teams **share**. Caches,
   corrections logs and season files all carry the sport for that reason.
 - Caches with `imported_from` came from season CSVs that predate the caches and have no
-  provenance. Their `empty` results are retried, since the old scraper recorded
-  failed fetches as zero players.
+  provenance. The old scraper recorded failed fetches as zero players.
 - `FieldExtractors.clean_text` strips label prefixes such as "Hometown:". Don't
   call it on text whose label you still need to match.
 - `requires_js` in the manifests is documentation; every page is rendered.
