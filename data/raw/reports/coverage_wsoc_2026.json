@@ -1,37 +1,37 @@
 {
   "season": "2026",
-  "generated_at": "2026-12-27T17:32:40.392350+00:00",
+  "generated_at": "2026-12-27T22:26:21.740470+00:00",
   "publication_status": "incomplete",
   "expected_teams": 933,
-  "successful_teams": 845,
-  "player_count": 23874,
+  "successful_teams": 872,
+  "player_count": 24735,
   "divisions": {
     "I": {
       "expected": 337,
-      "successful": 337,
+      "successful": 336,
       "empty": 0,
-      "failed": 0,
+      "failed": 1,
       "unsupported": 0,
       "waived": 0,
-      "players": 9298
+      "players": 9304
     },
     "III": {
       "expected": 345,
-      "successful": 297,
-      "empty": 48,
+      "successful": 319,
+      "empty": 26,
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 8303
+      "players": 8962
     },
     "II": {
       "expected": 251,
-      "successful": 211,
-      "empty": 40,
+      "successful": 217,
+      "empty": 34,
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 6273
+      "players": 6469
     }
   },
   "uncovered_teams": [
@@ -46,12 +46,6 @@
       "ncaa_id": 12,
       "division": "II",
       "url": "https://alaskananooks.com/sports/womens-soccer"
-    },
-    {
-      "team": "Anderson (IN) Ravens",
-      "ncaa_id": 939,
-      "division": "III",
-      "url": "https://anderson.edu/sports/womens-soccer"
     },
     {
       "team": "Ark.-Monticello Boll Weevils",
@@ -82,12 +76,6 @@
       "ncaa_id": 996,
       "division": "II",
       "url": "https://cameronaggies.com/sports/womens-soccer"
-    },
-    {
-      "team": "Carleton Knights",
-      "ncaa_id": 118,
-      "division": "III",
-      "url": "https://apps.carleton.edu/sports/womens-soccer"
     },
     {
       "team": "Chadron St. Eagles",
@@ -180,18 +168,6 @@
       "url": "https://athletics.loc.edu/sports/womens-soccer"
     },
     {
-      "team": "Lycoming Warriors",
-      "ncaa_id": 373,
-      "division": "III",
-      "url": "https://lycoming.edu/sports/womens-soccer"
-    },
-    {
-      "team": "Maranatha Baptist Sabercats",
-      "ncaa_id": 1194,
-      "division": "III",
-      "url": "https://mbu.edu/sports/soccer"
-    },
-    {
       "team": "MCLA Trailblazers",
       "ncaa_id": 486,
       "division": "III",
@@ -208,12 +184,6 @@
       "ncaa_id": 30042,
       "division": "III",
       "url": "https://mitchellathletics.com/sports/wsoc"
-    },
-    {
-      "team": "Rose-Hulman Fightin' Engineers",
-      "ncaa_id": 585,
-      "division": "III",
-      "url": "https://rose-hulman.edu/sports/womens-soccer"
     },
     {
       "team": "Savannah St. Tigers",
@@ -246,12 +216,6 @@
       "url": "https://javelinaathletics.com/sports/womens-soccer"
     },
     {
-      "team": "Trinity (CT) Bantams",
-      "ncaa_id": 713,
-      "division": "III",
-      "url": "https://trincoll.edu/sports/womens-soccer"
-    },
-    {
       "team": "UVa-Wise Highland Cavaliers",
       "ncaa_id": 30181,
       "division": "II",
@@ -262,6 +226,12 @@
       "ncaa_id": 744,
       "division": "II",
       "url": "https://vuusports.com/sports/womens-soccer"
+    },
+    {
+      "team": "York (NY) Cardinals",
+      "ncaa_id": 2730,
+      "division": "III",
+      "url": "https://yorkathletics.com/sports/womens-soccer"
     },
     {
       "team": "Agnes Scott College",
@@ -282,48 +252,6 @@
       "url": ""
     },
     {
-      "team": "Amherst Mammoths",
-      "ncaa_id": 24,
-      "division": "III",
-      "url": "https://amherst.edu/sports/womens-soccer"
-    },
-    {
-      "team": "Catholic Cardinals",
-      "ncaa_id": 124,
-      "division": "III",
-      "url": ""
-    },
-    {
-      "team": "Coe Kohawks",
-      "ncaa_id": 150,
-      "division": "III",
-      "url": ""
-    },
-    {
-      "team": "Colby Mules",
-      "ncaa_id": 151,
-      "division": "III",
-      "url": ""
-    },
-    {
-      "team": "Colorado Mesa Mavericks",
-      "ncaa_id": 11416,
-      "division": "II",
-      "url": ""
-    },
-    {
-      "team": "Davenport Panthers",
-      "ncaa_id": 30221,
-      "division": "II",
-      "url": ""
-    },
-    {
-      "team": "Delaware Valley Aggies",
-      "ncaa_id": 179,
-      "division": "III",
-      "url": "https://delval.edu/sports/womens-soccer"
-    },
-    {
       "team": "Dist. Columbia Firebirds",
       "ncaa_id": 186,
       "division": "II",
@@ -336,33 +264,9 @@
       "url": ""
     },
     {
-      "team": "Findlay Oilers",
-      "ncaa_id": 1079,
-      "division": "II",
-      "url": ""
-    },
-    {
       "team": "Glenville St. Pioneers",
       "ncaa_id": 1098,
       "division": "II",
-      "url": ""
-    },
-    {
-      "team": "Grove City Wolverines",
-      "ncaa_id": 265,
-      "division": "III",
-      "url": ""
-    },
-    {
-      "team": "Heidelberg The Student Prince",
-      "ncaa_id": 278,
-      "division": "III",
-      "url": ""
-    },
-    {
-      "team": "Husson Eagles",
-      "ncaa_id": 1133,
-      "division": "III",
       "url": ""
     },
     {
@@ -380,24 +284,6 @@
     {
       "team": "Lesley Lynx",
       "ncaa_id": 24317,
-      "division": "III",
-      "url": ""
-    },
-    {
-      "team": "Linfield Wildcats",
-      "ncaa_id": 1179,
-      "division": "III",
-      "url": "https://linfield.edu/sports/womens-soccer"
-    },
-    {
-      "team": "Luther Norse",
-      "ncaa_id": 372,
-      "division": "III",
-      "url": ""
-    },
-    {
-      "team": "Lynchburg Hornets",
-      "ncaa_id": 374,
       "division": "III",
       "url": ""
     },
@@ -444,28 +330,10 @@
       "url": "https://athletics.hbg.psu.edu/sports/womens-soccer"
     },
     {
-      "team": "Point Park Pioneers",
-      "ncaa_id": 30080,
-      "division": "II",
-      "url": ""
-    },
-    {
-      "team": "Purdue Northwest Lions",
-      "ncaa_id": 30222,
-      "division": "II",
-      "url": ""
-    },
-    {
       "team": "Regis (MA) Pride",
       "ncaa_id": 569,
       "division": "III",
       "url": "https://goregispride.com/sports/wsoc"
-    },
-    {
-      "team": "Ripon Red Hawks",
-      "ncaa_id": 577,
-      "division": "III",
-      "url": ""
     },
     {
       "team": "Sage Colleges Gators",
@@ -492,27 +360,9 @@
       "url": "https://simpsonathletics.com/sports/wsoc"
     },
     {
-      "team": "Southern Va. Knights",
-      "ncaa_id": 30164,
-      "division": "III",
-      "url": ""
-    },
-    {
       "team": "Benedict",
       "ncaa_id": 55,
       "division": "III",
-      "url": ""
-    },
-    {
-      "team": "St. Elizabeth Eagles",
-      "ncaa_id": 9684,
-      "division": "III",
-      "url": ""
-    },
-    {
-      "team": "St. Edward's Hilltoppers",
-      "ncaa_id": 1334,
-      "division": "II",
       "url": ""
     },
     {
@@ -528,28 +378,10 @@
       "url": "https://gosuffolkrams.com/sports/wsoc"
     },
     {
-      "team": "Susquehanna River Hawks",
-      "ncaa_id": 685,
-      "division": "III",
-      "url": ""
-    },
-    {
       "team": "Va. Wesleyan Marlins",
       "ncaa_id": 745,
       "division": "III",
       "url": "https://vwcathletics.com/sports/womens-soccer"
-    },
-    {
-      "team": "Westminster (MO) Blue Jays",
-      "ncaa_id": 1450,
-      "division": "III",
-      "url": "https://westminster-mo.edu/sports/womens-soccer"
-    },
-    {
-      "team": "Wheaton (MA) Lyons",
-      "ncaa_id": 779,
-      "division": "III",
-      "url": ""
     },
     {
       "team": "Wittenberg Tigers",
@@ -562,19 +394,27 @@
       "ncaa_id": 809,
       "division": "III",
       "url": "https://wsulancers.com/sports/wsoc"
+    },
+    {
+      "team": "Mississippi Val. Devilettes",
+      "ncaa_id": 432,
+      "division": "I",
+      "url": "https://mvsusports.com/sports/womens-soccer",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2026 season",
+      "source_url": "https://mvsusports.com/sports/womens-soccer/roster",
+      "platform": ""
     }
   ],
   "coverage_exceptions": [],
   "validation_problems": [
     "unwaived empty result: Alas. Anchorage Seawolves (11)",
     "unwaived empty result: Alas. Fairbanks Nanooks (12)",
-    "unwaived empty result: Anderson (IN) Ravens (939)",
     "unwaived empty result: Ark.-Monticello Boll Weevils (8411)",
     "unwaived empty result: Ark.-Fort Smith Lions (30105)",
     "unwaived empty result: Arkansas Tech Wonder Boys (947)",
     "unwaived empty result: Bowie St. Bulldogs (70)",
     "unwaived empty result: Cameron Aggies (996)",
-    "unwaived empty result: Carleton Knights (118)",
     "unwaived empty result: Chadron St. Eagles (1012)",
     "unwaived empty result: Central St. (OH) Marauders (30049)",
     "unwaived empty result: Claflin Panthers (30058)",
@@ -590,43 +430,26 @@
     "unwaived empty result: Lake Superior St. Lakers (345)",
     "unwaived empty result: Lane Dragons (347)",
     "unwaived empty result: LeMoyne-Owen Magicians (350)",
-    "unwaived empty result: Lycoming Warriors (373)",
-    "unwaived empty result: Maranatha Baptist Sabercats (1194)",
     "unwaived empty result: MCLA Trailblazers (486)",
     "unwaived empty result: Miles Golden Bears (422)",
     "unwaived empty result: Mitchell Mariners (30042)",
-    "unwaived empty result: Rose-Hulman Fightin' Engineers (585)",
     "unwaived empty result: Savannah St. Tigers (632)",
     "unwaived empty result: Sonoma St. Seawolves (645)",
     "unwaived empty result: Southeastern Okla. Savage Storm (1371)",
     "unwaived empty result: Southern Ark. Muleriders (1376)",
     "unwaived empty result: Tex. A&M-Kingsville Javelinas (696)",
-    "unwaived empty result: Trinity (CT) Bantams (713)",
     "unwaived empty result: UVa-Wise Highland Cavaliers (30181)",
     "unwaived empty result: Virginia Union Panthers (744)",
+    "unwaived empty result: York (NY) Cardinals (2730)",
     "unwaived empty result: Agnes Scott College (11324)",
     "unwaived empty result: Albertus Magnus Falcons (2798)",
     "unwaived empty result: Allen Yellow Jackets (30240)",
-    "unwaived empty result: Amherst Mammoths (24)",
-    "unwaived empty result: Catholic Cardinals (124)",
-    "unwaived empty result: Coe Kohawks (150)",
-    "unwaived empty result: Colby Mules (151)",
-    "unwaived empty result: Colorado Mesa Mavericks (11416)",
-    "unwaived empty result: Davenport Panthers (30221)",
-    "unwaived empty result: Delaware Valley Aggies (179)",
     "unwaived empty result: Dist. Columbia Firebirds (186)",
     "unwaived empty result: Edward Waters Tigers (30244)",
-    "unwaived empty result: Findlay Oilers (1079)",
     "unwaived empty result: Glenville St. Pioneers (1098)",
-    "unwaived empty result: Grove City Wolverines (265)",
-    "unwaived empty result: Heidelberg The Student Prince (278)",
-    "unwaived empty result: Husson Eagles (1133)",
     "unwaived empty result: Juniata Eagles (325)",
     "unwaived empty result: La Roche Redhawks (1163)",
     "unwaived empty result: Lesley Lynx (24317)",
-    "unwaived empty result: Linfield Wildcats (1179)",
-    "unwaived empty result: Luther Norse (372)",
-    "unwaived empty result: Lynchburg Hornets (374)",
     "unwaived empty result: Mars Hill Lions (1199)",
     "unwaived empty result: Northwood Timberwolves (510)",
     "unwaived empty result: Ohio Northern Polar Bears (517)",
@@ -634,26 +457,18 @@
     "unwaived empty result: Penn St.-Behrend Behrend Lions (538)",
     "unwaived empty result: Penn St.-Altoona Lions (25719)",
     "unwaived empty result: Penn St. Harrisburg Lions (30081)",
-    "unwaived empty result: Point Park Pioneers (30080)",
-    "unwaived empty result: Purdue Northwest Lions (30222)",
     "unwaived empty result: Regis (MA) Pride (569)",
-    "unwaived empty result: Ripon Red Hawks (577)",
     "unwaived empty result: Sage Colleges Gators (11036)",
     "unwaived empty result: Salem St. Vikings (621)",
     "unwaived empty result: Schreiner Mountaineers (1355)",
     "unwaived empty result: Simpson Storm (641)",
-    "unwaived empty result: Southern Va. Knights (30164)",
     "unwaived empty result: Benedict (55)",
-    "unwaived empty result: St. Elizabeth Eagles (9684)",
-    "unwaived empty result: St. Edward's Hilltoppers (1334)",
     "unwaived empty result: Saint Joseph (CT) (8687)",
     "unwaived empty result: Suffolk Rams (684)",
-    "unwaived empty result: Susquehanna River Hawks (685)",
     "unwaived empty result: Va. Wesleyan Marlins (745)",
-    "unwaived empty result: Westminster (MO) Blue Jays (1450)",
-    "unwaived empty result: Wheaton (MA) Lyons (779)",
     "unwaived empty result: Wittenberg Tigers (806)",
     "unwaived empty result: Worcester St. Lancers (809)",
-    "933 team cache(s) were imported from earlier season CSVs and have no fetch provenance or season verification"
+    "unwaived season_mismatch result: Mississippi Val. Devilettes (432)",
+    "895 team cache(s) were imported from earlier season CSVs and have no fetch provenance or season verification"
   ]
 }

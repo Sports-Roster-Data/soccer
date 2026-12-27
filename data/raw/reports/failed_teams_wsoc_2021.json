@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "team": "Mercer Bears",
+    "ncaa_id": 406,
+    "division": "I",
+    "url": "https://mercerbears.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2021 season",
+    "source_url": "https://mercerbears.com/sports/womens-tennis/roster/season/2027",
+    "platform": ""
+  },
+  {
+    "team": "Tarleton St. Texans",
+    "ncaa_id": 1395,
+    "division": "I",
+    "url": "https://tarletonsports.com/sports/wsoc",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2021 season",
+    "source_url": "https://tarletonsports.com/sports/wsoc/roster",
+    "platform": ""
+  }
+]

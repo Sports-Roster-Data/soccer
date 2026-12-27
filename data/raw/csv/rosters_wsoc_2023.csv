@@ -290,32 +290,37 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 27,App State Mountaineers,2023,I,32,Bella Doganavsargil,F,"5'6""",Sophomore,,"Greensboro, N.C.",North Carolina Fusion,,https://appstatesports.com/sports/womens-soccer/roster/bella-doganavsargil/8350
 27,App State Mountaineers,2023,I,33,Skyler Walk,D,"5'3""",Junior,,"Charlotte, N.C.",Providence,,https://appstatesports.com/sports/womens-soccer/roster/skyler-walk/8366
 27,App State Mountaineers,2023,I,40,Brezlyn Parsons,GK,"5'11""",Freshman,,"Pawleys Island, S.C.",Waccamaw,,https://appstatesports.com/sports/womens-soccer/roster/brezlyn-parsons/8375
-28,Arizona St. Sun Devils,2023,I,1,Kennedy Zorn,GK,5′7″,Sophomore,,"Peoria, Ariz.",,,https://thesundevils.com/sports/soccer/roster/player/kennedy-zorn
-28,Arizona St. Sun Devils,2023,I,2,Jenna Whinney,D,5′2″,Freshman,,"Cambridge, England",,,https://thesundevils.com/sports/soccer/roster/player/jenna-whinney
-28,Arizona St. Sun Devils,2023,I,3,Mya Angus,D,5′11″,Freshman,,"Ottawa, Ontario, Canada",,,https://thesundevils.com/sports/soccer/roster/player/mya-angus
-28,Arizona St. Sun Devils,2023,I,4,Gator DeMark,D,5′6″,Freshman,,"Phoenix, Ariz.",,,https://thesundevils.com/sports/soccer/roster/player/alexandra-demark
-28,Arizona St. Sun Devils,2023,I,5,Lucy Fazackerley,D,5′11″,Senior,,"Wigan, England",,,https://thesundevils.com/sports/soccer/roster/player/lucy-fazackerley
-28,Arizona St. Sun Devils,2023,I,6,Peyton Marcisz,M,5′4″,Graduate Student,,"San Mateo, Calif.",,,https://thesundevils.com/sports/soccer/roster/player/peyton-marcisz
-28,Arizona St. Sun Devils,2023,I,8,Addison Haws,M,5′4″,Junior,,"San Carlos, Calif.",,,https://thesundevils.com/sports/soccer/roster/player/addison-haws
-28,Arizona St. Sun Devils,2023,I,9,Kierra Blundell,F,5′8″,Junior,,"Langley, British Columbia, Canada",,,https://thesundevils.com/sports/soccer/roster/player/kierra-blundell
-28,Arizona St. Sun Devils,2023,I,11,Addison Baltodano,F,5′5″,Sophomore,,"Chandler, Ariz.",,,https://thesundevils.com/sports/soccer/roster/player/addison-baltodano
-28,Arizona St. Sun Devils,2023,I,12,Amy Medley,D,5′5″,Freshman,,"Montréal, Québec, Canada",,,https://thesundevils.com/sports/soccer/roster/player/amy-medley
-28,Arizona St. Sun Devils,2023,I,13,Miki Hayashi,M,5′2″,Senior,,"Fujieda, Japan",,,https://thesundevils.com/sports/soccer/roster/player/miki-hayashi
-28,Arizona St. Sun Devils,2023,I,14,Camila Agudelo,M,5′2″,Freshman,,"Bogotá, Colombia",,,https://thesundevils.com/sports/soccer/roster/player/camila-agudelo
-28,Arizona St. Sun Devils,2023,I,15,May Balmer,M,5′4″,Freshman,,"Lancing, West Sussex, England",,,https://thesundevils.com/sports/soccer/roster/player/may-balmer
-28,Arizona St. Sun Devils,2023,I,16,Linden Alkema,GK,5′7″,Freshman,,"Enschede, Netherlands",,,https://thesundevils.com/sports/soccer/roster/player/linden-alkema
-28,Arizona St. Sun Devils,2023,I,17,Ava Willard,F,5′8″,Freshman,,"Centennial, Colo.",,,https://thesundevils.com/sports/soccer/roster/player/ava-willard
-28,Arizona St. Sun Devils,2023,I,18,Maja Madon,M,5′1″,Freshman,,"Zirovnica, Slovenia",,,https://thesundevils.com/sports/soccer/roster/player/maja-madon
-28,Arizona St. Sun Devils,2023,I,19,Sierra Bergen,F,5′9″,Junior,,"Cultus Lake, British Columbia, Canada",,,https://thesundevils.com/sports/soccer/roster/player/sierra-bergen
-28,Arizona St. Sun Devils,2023,I,20,Mechal Green,F,5′4″,Freshman,,"Los Angeles, Calif.",,,https://thesundevils.com/sports/soccer/roster/player/mechal-green
-28,Arizona St. Sun Devils,2023,I,22,Abbie Kelly,D,5′5″,Freshman,,"Corona, Calif.",,,https://thesundevils.com/sports/soccer/roster/player/abbie-kelly
-28,Arizona St. Sun Devils,2023,I,23,Emmie Ennis,M,5′6″,Senior,,"Burlingame, Calif.",,,https://thesundevils.com/sports/soccer/roster/player/emmie-ennis
-28,Arizona St. Sun Devils,2023,I,24,Natalie Drotzmann,D,5′9″,Senior,,"Portland, Ore.",,,https://thesundevils.com/sports/soccer/roster/player/natalie-drotzmann
-28,Arizona St. Sun Devils,2023,I,25,Ella Opkvitne,M,5′5″,Senior,,"Kragero, Telemark, Norway",,,https://thesundevils.com/sports/soccer/roster/player/ella-opkvitne
-28,Arizona St. Sun Devils,2023,I,26,Ella Kettles,M,5′2″,Junior,,"Ottawa, Ontario, Canada",,,https://thesundevils.com/sports/soccer/roster/player/ella-kettles
-28,Arizona St. Sun Devils,2023,I,27,Tano Uzezi-Itesa,F,5′6″,Sophomore,,"Fort Worth, Texas",,,https://thesundevils.com/sports/soccer/roster/player/tano-uzezi-itesa
-28,Arizona St. Sun Devils,2023,I,29,Bela Puccinelli,F,5′10″,Sophomore,,"Curitiba, Brazil",,,https://thesundevils.com/sports/soccer/roster/player/isabela-puccinelli
-28,Arizona St. Sun Devils,2023,I,32,Izzy Duink,GK,5′8″,Sophomore,,"Roseville, Calif.",,,https://thesundevils.com/sports/soccer/roster/player/izzy-duink
+28,Arizona St. Sun Devils,2023,I,0,Kayla Letcher,GK,5′5″,Sophomore,,"Naperville, Ill.",Naperville North,,https://thesundevils.com/sports/soccer/roster/season/2023/player/kayla-letcher
+28,Arizona St. Sun Devils,2023,I,1,Birta Gudlaugsdottir,GK,5′6″,Junior,,"Olafsvik, Iceland","Fjolbrautaskolinn Gardabae, Gardabaer (Fjölbrautaskólinn í Garðabæ, Garðabær)",,https://thesundevils.com/sports/soccer/roster/season/2023/player/birta-gudlaugsdottir
+28,Arizona St. Sun Devils,2023,I,2,Emilie Simpson,D,5′8″,Freshman,,"Cambridge, England",Hills Road Sixth Form College,,https://thesundevils.com/sports/soccer/roster/season/2023/player/emilie-simpson
+28,Arizona St. Sun Devils,2023,I,3,Lucy Johnson,D,5′3″,Senior,,"Nottingham, England",Belvoir,,https://thesundevils.com/sports/soccer/roster/season/2023/player/lucy-johnson
+28,Arizona St. Sun Devils,2023,I,4,Lieske Carleer,D,5′9″,Graduate,,"Winterswijk, Netherlands",Sint-Joris College,,https://thesundevils.com/sports/soccer/roster/season/2023/player/lieske-carleer
+28,Arizona St. Sun Devils,2023,I,5,Olivia Coleman,D,5′4″,Junior,,"Austin, Texas",Vandegrift,,https://thesundevils.com/sports/soccer/roster/season/2023/player/olivia-coleman
+28,Arizona St. Sun Devils,2023,I,6,Andrea Kraetzer,D,5′8″,Sophomore,,"Kelowna, B.C.",Burnaby Central Secondary School,,https://thesundevils.com/sports/soccer/roster/season/2023/player/andrea-kraetzer
+28,Arizona St. Sun Devils,2023,I,7,Gabi Rennie,F,5′6″,Senior,,"Christchurch, New Zealand",Rangiora High School,Indiana,https://thesundevils.com/sports/soccer/roster/season/2023/player/gabi-rennie
+28,Arizona St. Sun Devils,2023,I,8,Edie Priest,D,5′6″,Freshman,,"London, England",Alleyns School,,https://thesundevils.com/sports/soccer/roster/season/2023/player/edie-priest
+28,Arizona St. Sun Devils,2023,I,9,Suzuka Yosue,F,5′4″,,,"Osaka, Japan",Futaba Mirai,The Citadel,https://thesundevils.com/sports/soccer/roster/season/2023/player/suzuka-yosue
+28,Arizona St. Sun Devils,2023,I,10,Enasia Colon,M,5′4″,Sophomore,,"Bradenton, Fla.",IMG Academy,,https://thesundevils.com/sports/soccer/roster/season/2023/player/enasia-colon
+28,Arizona St. Sun Devils,2023,I,11,Keri Matthews,F,5′7″,Junior,,"Barnsley, England","Penistone Grammar School (Sheffield, England)",,https://thesundevils.com/sports/soccer/roster/season/2023/player/keri-matthews
+28,Arizona St. Sun Devils,2023,I,12,Ava Wright,D,5′11″,Sophomore,,"Coldstream, B.C.",Burnaby Central Secondary School,,https://thesundevils.com/sports/soccer/roster/season/2023/player/ava-wright
+28,Arizona St. Sun Devils,2023,I,13,Ashley Leonhart,M,5′6″,Freshman,,"Düsseldorf, Germany",St. George's School Düsseldorf Rhein-Ruhr,,https://thesundevils.com/sports/soccer/roster/season/2023/player/ashley-leonhart
+28,Arizona St. Sun Devils,2023,I,14,Allison Carabin,D,6′0″,Freshman,,"Stouffville, Ontario",Bill Crothers Secondary School,,https://thesundevils.com/sports/soccer/roster/season/2023/player/allison-carabin
+28,Arizona St. Sun Devils,2023,I,15,Brianna Nunley,M,5′3″,Sophomore,,"Chandler, Ariz.",Seton Catholic Prep,,https://thesundevils.com/sports/soccer/roster/season/2023/player/brianna-nunley
+28,Arizona St. Sun Devils,2023,I,16,Pauline Nelles,GK,5′9″,Sophomore,,"Bonn, Germany",,,https://thesundevils.com/sports/soccer/roster/season/2023/player/pauline-nelles
+28,Arizona St. Sun Devils,2023,I,17,Meighan Farrell,D,5′2″,Sophomore,,"Walnut Creek, Calif.",Northgate,,https://thesundevils.com/sports/soccer/roster/season/2023/player/meighan-farrell
+28,Arizona St. Sun Devils,2023,I,18,Dahlia Welter,M,5′6″,Freshman,,"Tempe, Ariz.",Tempe Preparatory Academy,,https://thesundevils.com/sports/soccer/roster/season/2023/player/dahlia-welter
+28,Arizona St. Sun Devils,2023,I,19,Savannah Maley,F,5′8″,Freshman,,"Rochester, Ill.",Rochester,,https://thesundevils.com/sports/soccer/roster/season/2023/player/savannah-maley
+28,Arizona St. Sun Devils,2023,I,20,Hannah Leitner,F,5′2″,Senior,,"Tucson, Ariz.",University,New Mexico State,https://thesundevils.com/sports/soccer/roster/season/2023/player/hannah-leitner
+28,Arizona St. Sun Devils,2023,I,21,Olivia Herrera,GK,5′8″,Freshman,,"Long Beach, Calif.",Woodrow Wilson High School,,https://thesundevils.com/sports/soccer/roster/season/2023/player/olivia-herrera
+28,Arizona St. Sun Devils,2023,I,22,Eva Allen,F,5′3″,Freshman,,"Phoenix, Ariz.",Xavier College Preparatory,,https://thesundevils.com/sports/soccer/roster/season/2023/player/eva-allen
+28,Arizona St. Sun Devils,2023,I,23,Florence Vaillancourt,F,5′9″,Graduate,,"Quebec City, Quebec",Seminaire Des Peres Maristes,Syracuse,https://thesundevils.com/sports/soccer/roster/season/2023/player/florence-vaillancourt
+28,Arizona St. Sun Devils,2023,I,24,Mya Wheeler,D,5′4″,Sophomore,,"San Jose, Calif.",Archbishop Mitty,,https://thesundevils.com/sports/soccer/roster/season/2023/player/mya-wheeler
+28,Arizona St. Sun Devils,2023,I,25,Ella Opkvitne,M,5′5″,Freshman,Mechanical Engineering,"Kragero, Telemark, Norway",Norwegian College of Elite Sports,,https://thesundevils.com/sports/soccer/roster/season/2023/player/ella-opkvitne
+28,Arizona St. Sun Devils,2023,I,27,Lauren Kirberg,D,5′9″,Junior,,"Peoria, Ariz.",Sandra Day O'Connor,,https://thesundevils.com/sports/soccer/roster/season/2023/player/lauren-kirberg
+28,Arizona St. Sun Devils,2023,I,28,Mia Lanni,M,5′5″,Sophomore,,"Commerce, Mich.",Walled Lake Northern,,https://thesundevils.com/sports/soccer/roster/season/2023/player/mia-lanni
+28,Arizona St. Sun Devils,2023,I,29,Lisette Gregoris,F,5′7″,Freshman,,"Patterson, Calif.",Patterson High School,,https://thesundevils.com/sports/soccer/roster/season/2023/player/lisette-gregoris
+28,Arizona St. Sun Devils,2023,I,30,Sarah Donick,D,5′3″,Freshman,,"Kelowna, B.C.",Immaculata Regional High School,,https://thesundevils.com/sports/soccer/roster/season/2023/player/sarah-donick
+28,Arizona St. Sun Devils,2023,I,31,Hannah Lapeire,M,5′6″,Redshirt Senior,,"Buffalo Grove, Ill.",Stevenson High School,Purdue,https://thesundevils.com/sports/soccer/roster/season/2023/player/hannah-lapeire
 29,Arizona Wildcats,2023,I,0,Hope Hisey,GK,5' 9'',Graduate,,"Tucson, Ariz.",Canyon Del Oro High School,,https://arizonawildcats.com/sports/womens-soccer/roster/hope-hisey/15492
 29,Arizona Wildcats,2023,I,00,Ciara Ulreich-Power,GK,5' 10'',Freshman,,"Scottsdale, Ariz.",Chaparral High School,,https://arizonawildcats.com/sports/womens-soccer/roster/ciara-ulreichpower/16721
 29,Arizona Wildcats,2023,I,1,Hannah Mitchell,GK,5' 8'',Graduate,,"Clinton, N.J.",UCLA,,https://arizonawildcats.com/sports/womens-soccer/roster/hannah-mitchell/15498
@@ -366,34 +371,44 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 2678,Ark.-Pine Bluff Lady Lions,2023,I,23,Sydney Azuero,D,"5'7""",Freshman,,"Denver, Colorado",Grandview HS,,https://uapblionsroar.com/sports/womens-soccer/roster/sydney-azuero/3995
 2678,Ark.-Pine Bluff Lady Lions,2023,I,24,Alondra Lepe,M,"5'2""",Senior,,"San Bernardino, California",Cajon HS,,https://uapblionsroar.com/sports/womens-soccer/roster/alondra-lepe/3978
 2678,Ark.-Pine Bluff Lady Lions,2023,I,29,Madison Hernandez,F,"5'2""",Senior,,"Las Vegas, Nevada",Palo Verde HS,,https://uapblionsroar.com/sports/womens-soccer/roster/madison-hernandez/3976
-31,Arkansas Razorbacks,2023,I,23,MacKenzie Gwin,F,5-7,Freshman,,"Camarillo, Calif.",Adolfo Camarillo HS,,https://arkansasrazorbacks.com/roster/mackenzie-gwin/
-31,Arkansas Razorbacks,2023,I,13,Aynsley Nuckols,F,5-10,Freshman,,"Phoenix, Ariz.",Pinnacle HS,,https://arkansasrazorbacks.com/roster/aynsley-nuckols/
-31,Arkansas Razorbacks,2023,I,0,Julia Ivanova,GK,6-0,Freshman,,"Strongsville, Ohio",IMG Academy,,https://arkansasrazorbacks.com/roster/julia-ivanova/
-31,Arkansas Razorbacks,2023,I,33,Madden McDonald,D,5-6,Junior,,"Columbia, S.C.",IMG Academy/South Carolina,,https://arkansasrazorbacks.com/roster/madden-mcdonald/
-31,Arkansas Razorbacks,2023,I,35,Lauren Van Rhein,F,5-6,Freshman,,"Clayton, Mo.",Clayton HS,,https://arkansasrazorbacks.com/roster/lauren-van-rhein/
-31,Arkansas Razorbacks,2023,I,1,Emily Jenkins,GK,5-8,Freshman,,"North Bend, Wash.",Mount Si HS,,https://arkansasrazorbacks.com/roster/emily-jenkins/
-31,Arkansas Razorbacks,2023,I,7,Ivy Harding,M,5-7,Freshman,,"Highland, Utah",Lone Peak HS,,https://arkansasrazorbacks.com/roster/ivy-harding/
-31,Arkansas Razorbacks,2023,I,9,Londyn Green,D,5-9,Freshman,,"Sandy, Utah",Brighton HS,,https://arkansasrazorbacks.com/roster/londyn-green/
-31,Arkansas Razorbacks,2023,I,16,Jordan Bryant,D,5-8,Freshman,,"Dallas, Texas",Memorial HS,,https://arkansasrazorbacks.com/roster/jordyn-bryant/
-31,Arkansas Razorbacks,2023,I,24,Kayla Morawietz,D,6-0,Sophomore,,"College Station, Texas",A&M Consolidated HS,,https://arkansasrazorbacks.com/roster/kayla-morawietz/
-31,Arkansas Razorbacks,2023,I,20,Natalie Wagner,F,5-4,Sophomore,,"Midlothian, Texas",Midlothian HS,,https://arkansasrazorbacks.com/roster/natalie-wagner/
-31,Arkansas Razorbacks,2023,I,19,Paige Szymanski,F,5-9,Sophomore,,"Buffalo, N.Y.",Williamsville South HS,,https://arkansasrazorbacks.com/roster/paige-szymanski/
-31,Arkansas Razorbacks,2023,I,11,Aniyah Nurse-Whyte,M,5-9,Junior,,"Brampton, Ontario, Canada",Notre Dame HS/Seminole State (OK),,https://arkansasrazorbacks.com/roster/aniyah-nurse-whyte/
-31,Arkansas Razorbacks,2023,I,12,Vailana Tu’ua,F,5-5,Sophomore,,"Redondo Beach, Calif.",Redondo Union HS,,https://arkansasrazorbacks.com/roster/vailana-tuua/
-31,Arkansas Razorbacks,2023,I,21,Molly Teed,F,5-6,Sophomore,,"Frisco, Texas",Independence HS,,https://arkansasrazorbacks.com/roster/molly-teed/
-31,Arkansas Razorbacks,2023,I,4,Presley Marvil,D,5-9,Sophomore,,"San Marcos, Calif.",San Marcos HS,,https://arkansasrazorbacks.com/roster/presley-marvil/
-31,Arkansas Razorbacks,2023,I,3,Nuria Craig,D,5-8,Sophomore,,"Houston, Texas",Texas Connections Academy,,https://arkansasrazorbacks.com/roster/nuria-craig/
-31,Arkansas Razorbacks,2023,I,27,Dejionee Anderson,D,5-9,5th.,,"Passagefort, Jamaica",Excelsior HS/Daytona State,,https://arkansasrazorbacks.com/roster/d-anderson/
-31,Arkansas Razorbacks,2023,I,28,Kyndal Ewertz,F,5-9,Junior,,"Wichita, Kan.",Maize South HS,,https://arkansasrazorbacks.com/roster/kyndal-ewertz/
-31,Arkansas Razorbacks,2023,I,2,Keegan Smith,GK,5-11,Junior,,"Bath, N.Y.",Haverling HS,,https://arkansasrazorbacks.com/roster/keegan-smith/
-31,Arkansas Razorbacks,2023,I,17,Kennedy Ball,M,5-9,Senior,,"Lookout Mountain, Ga.",Girls Preparatory School,,https://arkansasrazorbacks.com/roster/kennedy-ball/
-31,Arkansas Razorbacks,2023,I,18,Avery Wren,D,5-8,Senior,,"Plano, Texas",Plano West Senior HS,,https://arkansasrazorbacks.com/roster/avery-wren/
-31,Arkansas Razorbacks,2023,I,15,Sabrina Jones,F,5-9,Senior,,"Springfield, Mo.",Kickapoo HS,,https://arkansasrazorbacks.com/roster/sabrina-jones/
-31,Arkansas Razorbacks,2023,I,6,Cora Hair,D,5-10,Senior,,"Broken Arrow, Okla.",Broken Arrow HS,,https://arkansasrazorbacks.com/roster/cora-hair/
-31,Arkansas Razorbacks,2023,I,5,Bella Field,F,5-10,Senior,,"Leawood, Kan.",Blue Valley West HS,,https://arkansasrazorbacks.com/roster/bella-field/
-31,Arkansas Razorbacks,2023,I,8,Kate Carter,D,5-6,Senior,,"Bentonville, Ark.",Bentonville West HS,,https://arkansasrazorbacks.com/roster/kate-carter/
-31,Arkansas Razorbacks,2023,I,14,Makenzie Malham,D,5-9,5th,,"Broken Arrow, Okla.",Union HS,,https://arkansasrazorbacks.com/roster/makenzie-malham/
-31,Arkansas Razorbacks,2023,I,99,Zoe Susi,F,5-2,5th,,"Wilkesboro, N.C.",Wilkes Central HS,,https://arkansasrazorbacks.com/roster/zoe-susi/
+31,Arkansas Razorbacks,2023,I,0,Phoebe Carver,GK,5-11,Freshman,,"Arlington, Va.",Bishop O'Connell HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/phoebe-carver
+31,Arkansas Razorbacks,2023,I,00,Peyton Whipple,GK,5-7,Junior,,"Flower Mound, Texas",Flower Mound HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/peyton-whipple
+31,Arkansas Razorbacks,2023,I,1,Sierra Cota-Yarde,GK,5-11,Junior,,"Toronto, Ontario",Central Ontario Academy,Prairie View A&M,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/sierra-cota-yarde
+31,Arkansas Razorbacks,2023,I,2,Ainsley Jeffrey,F,5-3,Senior,,"Heath, Texas",Rockwall-Heath HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/ainsley-jeffrey
+31,Arkansas Razorbacks,2023,I,3,Kiley Dulaney,F,5-9,Senior,,"Jacksonville, Ark.",Jacksonville HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/kiley-dulaney
+31,Arkansas Razorbacks,2023,I,4,Kate Carter,D,5-6,Freshman,,"Bentonville, Ark.",Bentonville West HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/kate-carter
+31,Arkansas Razorbacks,2023,I,5,Bella Field,F,5-10,Freshman,,"Leawood, Kan.",Blue Valley West HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/bella-field
+31,Arkansas Razorbacks,2023,I,6,Cora Hair,D,5-10,Freshman,,"Broken Arrow, Okla.",Broken Arrow HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/cora-hair
+31,Arkansas Razorbacks,2023,I,7,Macy Schultz,F,5-11,Senior,,"Tinmath, Colo.",Fossil Ridge HS,Texas Tech,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/macy-schultz
+31,Arkansas Razorbacks,2023,I,8,Bea Franklin,M,5-10,Graduate,,"Seattle, Wash.",Seattle Prep,Notre Dame,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/bea-franklin
+31,Arkansas Razorbacks,2023,I,10,Ellie Podojil,M,5-5,Senior,,"Cincinnati, Ohio",Indian Hill HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/ellie-podojil
+31,Arkansas Razorbacks,2023,I,11,Ava Jackson,F,5-7,Freshman,,"Burnaby, British Columbia",Burnaby Central Secondary School,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/ava-jackson
+31,Arkansas Razorbacks,2023,I,12,Ava Furrow,M,5-8,Sophomore,,"Fort Collins, Colo.",Fossil Ridge HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/ava-furrow
+31,Arkansas Razorbacks,2023,I,13,Merrin Lien,D,5-8,Sophomore,,"Parker, Colo.",Legend HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/merrin-lien
+31,Arkansas Razorbacks,2023,I,14,Makenzie Malham,M,5-9,Sophomore,,"Broken Arrow, Okla.",Union HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/makenzie-malham
+31,Arkansas Razorbacks,2023,I,15,Sabrina Jones,F,5-8,Freshman,,"Springfield, Mo.",Kickapoo HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/sabrina-jones
+31,Arkansas Razorbacks,2023,I,16,Anna Podojil,F,5-5,Graduate,,"Cincinnati, Ohio",Indian Hill HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/anna-podojil
+31,Arkansas Razorbacks,2023,I,17,Kennedy Ball,F,5-9,Freshman,,"Lookout Mountain, Ga.",Girls Preparatory School,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/kennedy-ball
+31,Arkansas Razorbacks,2023,I,18,Avery Wren,D,5-6,Freshman,,"Plano, Texas",Plano West Senior HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/avery-wren
+31,Arkansas Razorbacks,2023,I,19,Margot Reemtsen,D,5-5,Senior,,"Little Rock, Ark.",Pulaski Academy,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/margot-reemtsen
+31,Arkansas Razorbacks,2023,I,20,Emilee Hauser,M,5-7,Senior,,"Cape Coral, Fla.",North Fort Myers HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/emilee-hauser
+31,Arkansas Razorbacks,2023,I,21,Ava Tankersley,F,5-11,Senior,,"Saint Peters, Mo.",Ft. Zumwalt HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/ava-tankersley
+31,Arkansas Razorbacks,2023,I,22,Ainsley Erzen,M,5-6,Sophomore,,"Des Moines, Iowa",Carlisle HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/ainsley-erzen
+31,Arkansas Razorbacks,2023,I,23,Ella Riley,D,5-8,Sophomore,,"Murfreesboro, Tenn.",Oakland HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/ella-riley
+31,Arkansas Razorbacks,2023,I,24,Van Fitch,D,5-9,Junior,,"Jenks, Okla.",Jenks HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/van-fitch
+31,Arkansas Razorbacks,2023,I,25,Morgan Hippeli,F,5-11,Freshman,,"Norcross, Ga.",Norcross HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/morgan-hippeli
+31,Arkansas Razorbacks,2023,I,27,Kacie Laurie,M,5-6,Sophomore,,"Littleton, Colo.",Columbine HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/kacie-laurie
+31,Arkansas Razorbacks,2023,I,29,Audrey King,D,5-8,Freshman,,"Louisville, Ky.",South Oldham HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/audrey-king
+31,Arkansas Razorbacks,2023,I,30,Zoe Shepherd,F,5-6,Sophomore,,"Novato, Calif.",Marin Catholic HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/zoe-shepherd
+31,Arkansas Razorbacks,2023,I,31,Taliyah Spain,D,5-6,Freshman,,"Dripping Springs, Texas",Dripping Springs HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/taliyah-spain
+31,Arkansas Razorbacks,2023,I,32,Mia Riddick,GK,5-10,Freshman,,"Roswell, Ga.",Roswell HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/mia-riddick
+31,Arkansas Razorbacks,2023,I,33,Sophia Aragón,F,5-8,Junior,,"Escondido, Calif.",Cathedral Catholic HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/sophia-aragon
+31,Arkansas Razorbacks,2023,I,34,Morgan White,F,5-2,Graduate,,"Cincinnati, Ohio",Fairfield HS,Marshall,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/morgan-white
+31,Arkansas Razorbacks,2023,I,36,Taylor Berman,F,5-9,Sophomore,,"Overland Park, Kan.",Blue Valley West HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/taylor-berman
+31,Arkansas Razorbacks,2023,I,42,Taylor Tommack,D,5-7,Sophomore,,"San Antonio, Texas",Tom C. Clark HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/taylor-tommack
+31,Arkansas Razorbacks,2023,I,77,Patricia Tsokos,M,5-7,Freshman,,"Richmond Hill, Ontario",Bill Crothers Secondary School,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/patricia-tsokos
+31,Arkansas Razorbacks,2023,I,92,Emma Johns,F,5-8,Freshman,,"Euless, Texas",Trinity HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/emma-johns
+31,Arkansas Razorbacks,2023,I,99,Zoe Susi,M,5-2,Sophomore,,"Wilkesboro, N.C.",Wilkes Central HS,,https://arkansasrazorbacks.com/sports/w-soccer/roster/season/2023-24/player/zoe-susi
 30,Arkansas St. Red Wolves,2023,I,0,Olivia Luther,GK,,Senior,,"Lakeland, Tenn.",St. Benedict Auburndale HS,,https://astateredwolves.com/sports/womens-soccer/roster/olivia-luther/6190
 30,Arkansas St. Red Wolves,2023,I,1,Damaris Deschaine,GK,,Redshirt Sophomore,,"Burleson, Texas",R.L. Paschal HS,,https://astateredwolves.com/sports/womens-soccer/roster/damaris-deschaine/6186
 30,Arkansas St. Red Wolves,2023,I,2,Katie Steinhoff,D,,Freshman,,"O'Fallon, Mo.",Fort Zumwalt West HS,,https://astateredwolves.com/sports/womens-soccer/roster/katie-steinhoff/6205
@@ -511,35 +526,38 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 43,Austin Peay Governors,2023,I,31,Maddy Bellisari,M,"5'4""",Sophomore,,"Dublin, Ohio",Bishop Watterson HS,,https://letsgopeay.com/sports/womens-soccer/roster/maddy-bellisari/10334
 43,Austin Peay Governors,2023,I,32,Alexis Shuster,D,"5'5""",Freshman,,"St. Louis, Mo.",Liberty HS,,https://letsgopeay.com/sports/womens-soccer/roster/alexis-shuster/10350
 43,Austin Peay Governors,2023,I,33,Kasidy Schenk,M,"5'3""",Sophomore,,"Indianapolis, Ind.",North Central HS,,https://letsgopeay.com/sports/womens-soccer/roster/kasidy-schenk/10347
-77,BYU Cougars,2023,I,0,Eva Crane,GK,5-9,Junior,,"Highland, Utah",,Lone Peak High School,https://byucougars.com/sports/womens-soccer/roster/player/eva-chenn
-77,BYU Cougars,2023,I,00,Chelsea Peterson,GK,5-8,Senior,,"Orem, Utah",,Utah,https://byucougars.com/sports/womens-soccer/roster/player/chelsea-peterson
-77,BYU Cougars,2023,I,1,Paiton Collins,GK,5-10,Junior,,"Mapleton, Utah",,Maple Mountain High School,https://byucougars.com/sports/womens-soccer/roster/player/paiton-collins
-77,BYU Cougars,2023,I,2,Halle Dixon,M,5-2,Junior,,"Carlsbad, California",,Carlsbad High School,https://byucougars.com/sports/womens-soccer/roster/player/halle-dixon
-77,BYU Cougars,2023,I,3,Ella Rustand-Ford,D,5-7,Senior,,"Tucson, Arizona",,Sabino High School,https://byucougars.com/sports/womens-soccer/roster/player/ella-rustand
-77,BYU Cougars,2023,I,4,Avery Frischknecht,D,5-10,Senior,,"Mapleton, Utah",,Springville High School,https://byucougars.com/sports/womens-soccer/roster/player/avery-frischknecht
-77,BYU Cougars,2023,I,5,Ella Labrum,M,5-6,Junior,,"Draper, Utah",,Alta High School,https://byucougars.com/sports/womens-soccer/roster/player/ella-labrum
-77,BYU Cougars,2023,I,6,Kate Fuller,M,5-6,Freshman,,"Highland, Utah",,Lone Peak High School,https://byucougars.com/sports/womens-soccer/roster/player/kate-fuller
-77,BYU Cougars,2023,I,7,Ellie Karl,D,5-9,Freshman,,"Midway, Utah",,Wasatch High School,https://byucougars.com/sports/womens-soccer/roster/player/ellie-karl
-77,BYU Cougars,2023,I,8,Mika Krommenhoek,M,5-8,Junior,,"Mapleton, Utah",,Maple Mountain High School,https://byucougars.com/sports/womens-soccer/roster/player/mika-krommenhoek
-77,BYU Cougars,2023,I,9,Emma Neff,D,5-5,Senior,,"Salt Lake City, Utah",,Olympus High School,https://byucougars.com/sports/womens-soccer/roster/player/emma-neff
-77,BYU Cougars,2023,I,10,Sophie Sivulich,F,5-3,Sophomore,,"South Weber, Utah",,Northridge HS,https://byucougars.com/sports/womens-soccer/roster/player/sophie-sivulich
-77,BYU Cougars,2023,I,11,Anna Neff,M,5-2,Freshman,,"Salt Lake City, Utah",,Olympus High School,https://byucougars.com/sports/womens-soccer/roster/player/anna-neff
-77,BYU Cougars,2023,I,12,Afton Perry,M,5-6,Sophomore,,"Saratoga Springs, Utah",,Westlake High School UT,https://byucougars.com/sports/womens-soccer/roster/player/afton-perry
-77,BYU Cougars,2023,I,14,Emma Hamberlin,F,5-8,Junior,,"Vienna, Virginia",,James Madison High School,https://byucougars.com/sports/womens-soccer/roster/player/emma-hammberlin
-77,BYU Cougars,2023,I,15,Ellie Walbruch,F,5-10,Senior,,"Highland, Utah",,UCLA,https://byucougars.com/sports/womens-soccer/roster/player/ellie-walbruch
-77,BYU Cougars,2023,I,16,Sophie Williams,F,5-8,Freshman,,"Anthem, Arizona",,Boulder Creek High School,https://byucougars.com/sports/womens-soccer/roster/player/sophie-williams
-77,BYU Cougars,2023,I,18,Kyleigh Hastings,F,5-10,Sophomore,,"Smithfield, Utah",,Green Canyon HS,https://byucougars.com/sports/womens-soccer/roster/player/kyleigh-hastings
-77,BYU Cougars,2023,I,19,Brynnli Tolbert,F,5-4,Freshman,,"Fort Lauderdale, Florida",,Broward High School,https://byucougars.com/sports/womens-soccer/roster/player/brynnli-tolbert
-77,BYU Cougars,2023,I,20,Presley Freeman,D,5-7,Junior,,"Atlanta, Georgia",,West Forsyth High School,https://byucougars.com/sports/womens-soccer/roster/player/presley-freeman
-77,BYU Cougars,2023,I,21,Mia Goettsche,F,5-8,Sophomore,,"Eastvale, California",,Eleanor Roosevelt High School,https://byucougars.com/sports/womens-soccer/roster/player/mia-goettsche
-77,BYU Cougars,2023,I,22,Camryn Jorgensen,M,5-5,Junior,,"Highland, Utah",,Lone Peak High School,https://byucougars.com/sports/womens-soccer/roster/player/camryn-jorgensen
-77,BYU Cougars,2023,I,24,Bella Woods,M,5-6,Senior,,"Draper, Utah",,University of Utah,https://byucougars.com/sports/womens-soccer/roster/player/bella-woods
-77,BYU Cougars,2023,I,25,Tianna Hunsaker,F,5-9,Sophomore,,"Henderson, Nevada",,Foothill High School,https://byucougars.com/sports/womens-soccer/roster/player/tianna-hunsaker
-77,BYU Cougars,2023,I,28,Sydney Snow,F,5-4,Freshman,,"Kennesaw, Georgia",,Harrison High School,https://byucougars.com/sports/womens-soccer/roster/player/sydney-snow
-77,BYU Cougars,2023,I,29,Diana Tuilevuka,F,5-10,Freshman,,"Oceanside, California",,El Camino High School,https://byucougars.com/sports/womens-soccer/roster/player/diana-tuilevuka
-77,BYU Cougars,2023,I,30,Mattyn Summers-Oviatt,F,5-6,Senior,,"Saratoga Springs, Utah",,St. Louis University,https://byucougars.com/sports/womens-soccer/roster/player/mattyn-summers-oviatt
-77,BYU Cougars,2023,I,32,Sarah Mathis,GK,5-6,Sophomore,,"American Fork, Utah",,American Fork HS,https://byucougars.com/sports/womens-soccer/roster/player/sarah-mathis
-77,BYU Cougars,2023,I,33,Lucy Kesler,M,5-7,Junior,,"American Fork, Utah",,American Fork High School,https://byucougars.com/sports/womens-soccer/roster/player/lucy-kesler
+77,BYU Cougars,2023,I,00,Lynette Bryant,GK,5-11,Freshman,,"Corona, California",,Washington State,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/lynette-hernaez
+77,BYU Cougars,2023,I,1,Haven Empey,GK,5-9,Sophomore,,"American Fork, Utah",American Fork High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/haven-empey
+77,BYU Cougars,2023,I,2,Olivia Smith-Griffitts,D,5-6,Junior,,"Eagle, Idaho",Eagle High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/olivia-smith-griffitts
+77,BYU Cougars,2023,I,3,Lytiana Akinaka,F,5-6,Junior,,"Maui, Hawaii",King Kekaulike High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/lytiana-akinaka
+77,BYU Cougars,2023,I,4,Avery Frischknecht,F,5-10,Freshman,,"Mapleton, Utah",Springville High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/avery-frischknecht
+77,BYU Cougars,2023,I,5,Zoe Jacobs,D,5-3,Senior,,"Kaysville, Utah",Davis High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/zoe-jacobs
+77,BYU Cougars,2023,I,6,Tylie Pratt,D,5-6,Freshman,,"Gilbert, Arizona",Highland High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/tylie-pratt
+77,BYU Cougars,2023,I,7,Erin Bailey,F,5-5,Sophomore,,"Layton, Utah",Layton High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/erin-bailey
+77,BYU Cougars,2023,I,8,Sierra Pennock,M,5-5,Sophomore,,"Lindon, Utah",Timpanogos High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/sierra-pennock
+77,BYU Cougars,2023,I,9,Emma Neff,M,5-5,Freshman,,"Salt Lake City, Utah",Olympus High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/emma-neff
+77,BYU Cougars,2023,I,10,Olivia Wade-Katoa,M,5-8,Senior,,"Kaysville, Utah",Davis High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/olivia-wade-katoa
+77,BYU Cougars,2023,I,11,Ellie Boren,F,5-8,Senior,,"North Ogden, Utah",Weber High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/ellie-boren
+77,BYU Cougars,2023,I,12,Jamie Shepherd,M,5-7,Senior,,"American Fork, Utah",American Fork High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/jamie-shepherd
+77,BYU Cougars,2023,I,13,Brecken Mozingo,F,5-6,Senior,,"Sandy, Utah",,UCLA,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/brecken-mozingo
+77,BYU Cougars,2023,I,14,Ellie Ford,M,5-8,Freshman,,"Provo, Utah",Timpview High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/ellie-ford
+77,BYU Cougars,2023,I,15,Ellie Walbruch,F,5-10,Sophomore,,"Highland, Utah",,UCLA,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/ellie-walbruch
+77,BYU Cougars,2023,I,16,Kendell Petersen,D,5-9,Senior,,"South Weber, Utah",Northridge High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/kendell-petersen
+77,BYU Cougars,2023,I,18,Josie Shepherd,M,5-6,Freshman,,"American Fork, Utah",American Fork High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/josie-shepherd
+77,BYU Cougars,2023,I,19,Halle Dixon,M,5-2,Freshman,,"Carlsbad, California",Carlsbad High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/halle-dixon
+77,BYU Cougars,2023,I,20,Camryn Jorgensen,M,5-5,Freshman,,"Highland, Utah",Lone Peak High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/camryn-jorgensen
+77,BYU Cougars,2023,I,21,Tara Warner,M,5-6,Junior,,"Springville, Utah",Springville High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/tara-warner
+77,BYU Cougars,2023,I,22,Bella Folino,F,5-6,Senior,,"Aliso Viejo, California",Aliso Nigel High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/bella-folino
+77,BYU Cougars,2023,I,23,Allie Fryer,F,5-7,Sophomore,,"Spanish Fork, Utah",Maple Mountain High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/allie-fryer
+77,BYU Cougars,2023,I,24,Izzi Stratton,M,6-0,Sophomore,,"Alpine, Utah",American Heritage School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/izzi-stratton
+77,BYU Cougars,2023,I,25,Ella Rustand-Ford,D,5-7,Freshman,,"Tucson, Arizona",Sabino High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/ella-rustand
+77,BYU Cougars,2023,I,26,Laveni Vaka,D,5-6,Senior,,"Sandy, Utah",Juan Diego High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/laveni-vaka
+77,BYU Cougars,2023,I,28,Addie Gardner-Olson,F,5-7,Sophomore,,"Highland, Utah",American Fork High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/addie-gardner-olson
+77,BYU Cougars,2023,I,29,Caroline Stringfellow,M,5-4,Sophomore,,"Syracuse, Utah",Syracuse High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/caroline-stringfellow
+77,BYU Cougars,2023,I,30,Jacey Wood,M,5-6,Freshman,,"Las Vegas, Nevada",Desert Oasis High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/jacey-wood
+77,BYU Cougars,2023,I,32,Kelsey Hoopes,GK,5-7,Freshman,,"Livermore, California",Livermore High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/kelsey-hoopes
+77,BYU Cougars,2023,I,33,Rachel McCarthy,F,5-7,Senior,,"American Fork, Utah",American Fork High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/rachel-mccarthy
+77,BYU Cougars,2023,I,66,Savanna Mason,GK,5-10,Junior,,"American Fork, Utah",American Fork High School,,https://byucougars.com/sports/womens-soccer/roster/season/2023/player/savanna-mason
 47,Ball St. Cardinals,2023,I,00,Abby Jenkins,GK,5' 11'',Junior,,"Fishers, Ind.",Hamilton Southeastern,,https://ballstatesports.com/sports/womens-soccer/roster/abby-jenkins/12665
 47,Ball St. Cardinals,2023,I,1,Grace Konopatzki,GK,5' 7'',Sophomore,,"Redford, Mich.",Garden City,,https://ballstatesports.com/sports/womens-soccer/roster/grace-konopatzki/12667
 47,Ball St. Cardinals,2023,I,2,Jordyn Jeffers,D,5' 2'',Senior,,"Sussex, Wis.",Hamilton,,https://ballstatesports.com/sports/womens-soccer/roster/jordyn-jeffers/12096
@@ -1983,30 +2001,32 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 194,Duquesne Dukes,2023,I,34,Maya Matesa,F,"5'10""",Sophomore,,"Lebanon, Ohio",Ursuline Academy,Cincinnati United Premier GA,https://goduquesne.com/sports/womens-soccer/roster/maya-matesa/11965
 194,Duquesne Dukes,2023,I,35,Cait Mackey,M,"5'9""",Sophomore,,"West Chester, Ohio",Mount Notre Dame,Cincinnati United Premier GA,https://goduquesne.com/sports/womens-soccer/roster/cait-mackey/11963
 194,Duquesne Dukes,2023,I,44,Natalie Gilbert,D,"5'6""",Sophomore,,"Upper St. Clair, Pa.",Upper St. Clair (Xavier),,https://goduquesne.com/sports/womens-soccer/roster/natalie-gilbert/11952
-198,ETSU Buccaneers (Bucs),2023,I,1,Finley Dybik,GK,"5'4""",Redshirt Sophomore,,"Mount Pleasant, S.C.",Wando,,https://etsubucs.com/sports/womens-soccer/roster/finley-dybik/7687
-198,ETSU Buccaneers (Bucs),2023,I,2,Alex Beck,M,"5'9""",Sophomore,,"Orlando, Fla.",Timber Creek,,https://etsubucs.com/sports/womens-soccer/roster/alex-beck/7678
-198,ETSU Buccaneers (Bucs),2023,I,3,Ainsley Parker,M,"5'5""",Sophomore,,"Ontario, Canada",Greenwood College School,,https://etsubucs.com/sports/womens-soccer/roster/ainsley-parker/7695
-198,ETSU Buccaneers (Bucs),2023,I,4,Natalie Capannelli,M,"5'5""",Graduate,,"Ontario, Canada",Holy Trinity Catholic,,https://etsubucs.com/sports/womens-soccer/roster/natalie-capannelli/7680
-198,ETSU Buccaneers (Bucs),2023,I,5,Abbey Hayberg,M,"5'7""",Sophomore,,"Harrison, Ga.",Harrison,,https://etsubucs.com/sports/womens-soccer/roster/abbey-hayberg/7691
-198,ETSU Buccaneers (Bucs),2023,I,6,Ava Flanary,D,"5'4""",Sophomore,,"Kingsport, Tenn.",Dobyns Bennett,,https://etsubucs.com/sports/womens-soccer/roster/ava-flanary/7690
-198,ETSU Buccaneers (Bucs),2023,I,7,McKlain Jones,D,"5'6""",Sophomore,,"Germantown, Tenn.",Houston,,https://etsubucs.com/sports/womens-soccer/roster/mcklain-jones/7692
-198,ETSU Buccaneers (Bucs),2023,I,8,Lauren Leslie,D,"5'8""",Redshirt Sophomore,,"Knoxville, Tenn.",Farragut,,https://etsubucs.com/sports/womens-soccer/roster/lauren-leslie/7694
-198,ETSU Buccaneers (Bucs),2023,I,9,Bailey Coston,M,,Redshirt Freshman,,"Cinnaminson, N.J.",Cinnaminson,James Madison,https://etsubucs.com/sports/womens-soccer/roster/bailey-coston/7736
-198,ETSU Buccaneers (Bucs),2023,I,10,Sadie Commerford,M,"5'5""",Junior,,"Fort Mill, S.C.",Catawba Ridge,,https://etsubucs.com/sports/womens-soccer/roster/sadie-commerford/7683
-198,ETSU Buccaneers (Bucs),2023,I,11,Jada Cooper,F,"5'5""",Junior,,"Chattanooga, Tenn.",Baylor School,,https://etsubucs.com/sports/womens-soccer/roster/jada-cooper/7684
-198,ETSU Buccaneers (Bucs),2023,I,12,Emery Conway,F,"5'6""",Freshman,,"Kingston, Tenn.",Roane County (Kingston),,https://etsubucs.com/sports/womens-soccer/roster/emery-conway/7735
-198,ETSU Buccaneers (Bucs),2023,I,14,Molly Cason,M,"5'6""",Redshirt Junior,,"Ringgold, Ga.",Heritage,,https://etsubucs.com/sports/womens-soccer/roster/molly-cason/7681
-198,ETSU Buccaneers (Bucs),2023,I,15,Ava Duffey,M,"5'6""",Junior,,"Signal Mountain, Tenn.",Signal Mountain,,https://etsubucs.com/sports/womens-soccer/roster/ava-duffey/7686
-198,ETSU Buccaneers (Bucs),2023,I,17,Georgia Shields,M,"5'5""",Junior,,"Franklin, Tenn.",Franklin,,https://etsubucs.com/sports/womens-soccer/roster/georgia-shields/7698
-198,ETSU Buccaneers (Bucs),2023,I,18,Hannah Dawson,F,"5'5""",Redshirt Sophomore,,"Johnson City, Tenn.",Science Hill,,https://etsubucs.com/sports/womens-soccer/roster/hannah-dawson/7685
-198,ETSU Buccaneers (Bucs),2023,I,19,Reagan Fitzgerald,F,"5'5""",Senior,,"Oviedo, Fla.",Oviedo,,https://etsubucs.com/sports/womens-soccer/roster/reagan-fitzgerald/7689
-198,ETSU Buccaneers (Bucs),2023,I,20,Caroline Wawak,D,"5'10""",Sophomore,,"Charlotte, N.C.",South Mecklenburg,,https://etsubucs.com/sports/womens-soccer/roster/caroline-wawak/7699
-198,ETSU Buccaneers (Bucs),2023,I,21,Ary Patterson,F,"5'6""",Sophomore,,"Johnson City, Tenn.",Tennessee High,,https://etsubucs.com/sports/womens-soccer/roster/ary-patterson/7697
-198,ETSU Buccaneers (Bucs),2023,I,22,Megan Burleson,F,"5'6""",Redshirt Junior,,"Johnson City, Tenn.",Science Hill,,https://etsubucs.com/sports/womens-soccer/roster/megan-burleson/7679
-198,ETSU Buccaneers (Bucs),2023,I,23,Taryn Childers,M,"5'4""",Sophomore,,"Livingston, Tenn.",Livingston Academy,,https://etsubucs.com/sports/womens-soccer/roster/taryn-childers/7682
-198,ETSU Buccaneers (Bucs),2023,I,24,Kassie Estep,M,"5'4""",Junior,,"Jonesborough, Tenn.",Daniel Boone,,https://etsubucs.com/sports/womens-soccer/roster/kassie-estep/7688
-198,ETSU Buccaneers (Bucs),2023,I,26,Ella Parker,D,"5'6""",Senior,,"Jefferson, Ga.",Jefferson,,https://etsubucs.com/sports/womens-soccer/roster/ella-parker/7696
-198,ETSU Buccaneers (Bucs),2023,I,41,Addison Yelton,GK,"5'11""",Redshirt Junior,,"Johnson City, Tenn.",Baylor School,Tennessee,https://etsubucs.com/sports/womens-soccer/roster/addison-yelton/7700
+198,ETSU Buccaneers (Bucs),2023,I,2,Emma Arnold,F,"5'10""",Senior,,"Bristol, Tenn.",Tennessee High School,,https://etsubucs.com/sports/womens-soccer/roster/emma-arnold/5728
+198,ETSU Buccaneers (Bucs),2023,I,3,Lindsey Cook,M,"5'8""",Junior,,"Greeneville, Tenn.",Greeneville High School,,https://etsubucs.com/sports/womens-soccer/roster/lindsey-cook/5729
+198,ETSU Buccaneers (Bucs),2023,I,4,Natalie Capannelli,M,"5'5""",Sophomore,,"Ontario, Canada",,,https://etsubucs.com/sports/womens-soccer/roster/natalie-capannelli/5730
+198,ETSU Buccaneers (Bucs),2023,I,5,Taylor Limprevil,D,"5'8""",Graduate,,"Spring Hill, Tenn.",Summit High School,,https://etsubucs.com/sports/womens-soccer/roster/taylor-limprevil/5731
+198,ETSU Buccaneers (Bucs),2023,I,6,Paige Carlsen,D,"5'5""",Senior,,"Johnson City, Tenn.",Science Hill High School,,https://etsubucs.com/sports/womens-soccer/roster/paige-carlsen/5732
+198,ETSU Buccaneers (Bucs),2023,I,7,Sydney Somogyi,D,"5'7""",Junior,,"Germantown, Tenn.",Houston High School,,https://etsubucs.com/sports/womens-soccer/roster/sydney-somogyi/5733
+198,ETSU Buccaneers (Bucs),2023,I,9,Kinsten Evans,D,"5'6""",Sophomore,,"Nolensville, Tenn.",Father Ryan High School,,https://etsubucs.com/sports/womens-soccer/roster/kinsten-evans/5734
+198,ETSU Buccaneers (Bucs),2023,I,10,Katie Philips,F,"5'5""",Graduate,,"Tega Cay, S.C.",Fort Mill High School,,https://etsubucs.com/sports/womens-soccer/roster/katie-philips/5735
+198,ETSU Buccaneers (Bucs),2023,I,11,Sinoxolo Cesane,M,"5'1""",Junior,,"Cape Town, South Africa",,University of Western Cape,https://etsubucs.com/sports/womens-soccer/roster/sinoxolo-cesane/5736
+198,ETSU Buccaneers (Bucs),2023,I,12,Aliya Cooper,F,"5'6""",Sophomore,,"Chattanooga, Tenn.",Baylor School,,https://etsubucs.com/sports/womens-soccer/roster/aliya-cooper/5737
+198,ETSU Buccaneers (Bucs),2023,I,13,Ruby Teixeira,M,"5'4""",Redshirt Freshman,,"Nashville, Tenn.",Leland High School,West Virginia,https://etsubucs.com/sports/womens-soccer/roster/ruby-teixeira/5738
+198,ETSU Buccaneers (Bucs),2023,I,14,Molly Cason,M,"5'6""",Freshman,,"Ringgold, Ga.",,,https://etsubucs.com/sports/womens-soccer/roster/molly-cason/5739
+198,ETSU Buccaneers (Bucs),2023,I,16,Jenna Brown,F,"5'7""",Senior,,"Claremore, Okla.",,Kansas State,https://etsubucs.com/sports/womens-soccer/roster/jenna-brown/5740
+198,ETSU Buccaneers (Bucs),2023,I,17,Selena Wimbish,M,"5'5""",Sophomore,,"Chula Vista, Calif.",Eastlake High School,,https://etsubucs.com/sports/womens-soccer/roster/selena-wimbish/5741
+198,ETSU Buccaneers (Bucs),2023,I,18,Grace Eatz,M,"5'8""",Sophomore,,"Roswell, Ga.",Blessed Trinity High School,,https://etsubucs.com/sports/womens-soccer/roster/grace-eatz/5742
+198,ETSU Buccaneers (Bucs),2023,I,19,Reagan Fitzgerald,F,"5'5""",Freshman,,"Oviedo, Fla.",,,https://etsubucs.com/sports/womens-soccer/roster/reagan-fitzgerald/5743
+198,ETSU Buccaneers (Bucs),2023,I,20,Madi Hook,D,"5'9""",Junior,,"Fareham, England",,Henry Cort CC,https://etsubucs.com/sports/womens-soccer/roster/madi-hook/5744
+198,ETSU Buccaneers (Bucs),2023,I,21,Ellie Cornell,D,"5'8""",Junior,,"Knoxville, Tenn.",Halls High School,,https://etsubucs.com/sports/womens-soccer/roster/ellie-cornell/5745
+198,ETSU Buccaneers (Bucs),2023,I,22,Megan Burleson,F,"5'6""",Freshman,,"Johnson City, Tenn.",,,https://etsubucs.com/sports/womens-soccer/roster/megan-burleson/5746
+198,ETSU Buccaneers (Bucs),2023,I,23,Kyra Ranvek,F,"5'9""",Senior,,"Knoxville, Tenn.",Hardin Valley Academy,,https://etsubucs.com/sports/womens-soccer/roster/kyra-ranvek/5747
+198,ETSU Buccaneers (Bucs),2023,I,24,Ava Matherne,F,"5'7""",Freshman,,"Gulf Breeze, Fla.",Gulf Breeze High School,,https://etsubucs.com/sports/womens-soccer/roster/ava-matherne/5748
+198,ETSU Buccaneers (Bucs),2023,I,25,Rachel Reid,M,"5'5""",Graduate,,"Maryville, Tenn.",Maryville High School,,https://etsubucs.com/sports/womens-soccer/roster/rachel-reid/5749
+198,ETSU Buccaneers (Bucs),2023,I,26,Annabelle Ekern,M,"5'11""",Freshman,,"Knoxville, Tenn.",Farragut High School,,https://etsubucs.com/sports/womens-soccer/roster/annabelle-ekern/5750
+198,ETSU Buccaneers (Bucs),2023,I,27,Ella Parker,D,"5'6""",Freshman,,"Jefferson, Ga.",,,https://etsubucs.com/sports/womens-soccer/roster/ella-parker/5751
+198,ETSU Buccaneers (Bucs),2023,I,28,Rhyan Connolly,GK,"5'8""",Redshirt Sophomore,,"Canton, Ga.",Sequoyah High School,,https://etsubucs.com/sports/womens-soccer/roster/rhyan-connolly/5752
+198,ETSU Buccaneers (Bucs),2023,I,31,Ashton Blair,GK,"6'2""",Redshirt Sophomore,,"Knoxville, Tenn.",Knox Central High School,,https://etsubucs.com/sports/womens-soccer/roster/ashton-blair/5753
 196,East Carolina Pirates,2023,I,0,McKayla Wetsel,GK,,3rd YR,,"Cedar Hills, Utah",Lone Peak,Idaho State,https://ecupirates.com/sports/womens-soccer/roster/mckayla-wetsel/13961
 196,East Carolina Pirates,2023,I,2,Sofia Serrano,D,,2nd YR,,"Henderson, Nev.",Green Valley,,https://ecupirates.com/sports/womens-soccer/roster/sofia-serrano/13952
 196,East Carolina Pirates,2023,I,3,Samantha Moxie,F,,3rd YR,,"Edison, N.J.",Edison,,https://ecupirates.com/sports/womens-soccer/roster/samantha-moxie/13180
@@ -2392,33 +2412,27 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 235,Florida Gators,2023,I,34,Avery Upton,D,5' 10'',Freshman,,"Jacksonville, Fla.",Creekside H.S.,,https://floridagators.com/sports/womens-soccer/roster/avery-upton/18216
 235,Florida Gators,2023,I,40,Mary Martin Hampton,F,5' 4'',Freshman,,"Lexington, Ky.",Lexington Catholic H.S.,,https://floridagators.com/sports/womens-soccer/roster/mary-martin-hampton/16207
 235,Florida Gators,2023,I,99,Julianne Leskauskas,M,5' 7'',Senior,,"Manasquan, N.J.",Saint Rose H.S.,,https://floridagators.com/sports/womens-soccer/roster/julianne-leskauskas/16155
-234,Florida St. Seminoles,2023,I,1,Kate Ockene,GK,5' 9'',Sophomore,,"Sandy, Utah",East,,https://seminoles.com/sports/womens-soccer/roster/kate-ockene/8803
-234,Florida St. Seminoles,2023,I,2,Ryana Dill,D,5' 5'',Freshman,,"Waldorf, Md.",,,https://seminoles.com/sports/womens-soccer/roster/ryana-dill/8819
-234,Florida St. Seminoles,2023,I,3,Jaida McGrew,F,5' 7'',Sophomore,,"Stanley, N.C.",Mountain Island Charter School,,https://seminoles.com/sports/womens-soccer/roster/jaida-mcgrew/8802
-234,Florida St. Seminoles,2023,I,4,Kai Price,D,5' 5'',Sophomore,,"Duluth, Ga.",Greater Atlanta Christian School,,https://seminoles.com/sports/womens-soccer/roster/kai-price/8805
-234,Florida St. Seminoles,2023,I,5,Bridget Mutipula,D,5' 6'',Freshman,,"Halifax, Nova Scotia",,,https://seminoles.com/sports/womens-soccer/roster/bridget-mutipula/8820
-234,Florida St. Seminoles,2023,I,6,Lara Dantas,M,5' 8'',Junior,,"Rio de Janeiro, Brazil",IMG Academy,,https://seminoles.com/sports/womens-soccer/roster/lara-dantas/8798
-234,Florida St. Seminoles,2023,I,7,Nyanya Touray,M,5' 7'',Sophomore,,"Silver Spring, Md.",Northwood,,https://seminoles.com/sports/womens-soccer/roster/nyanya-touray/8807
-234,Florida St. Seminoles,2023,I,8,Janet Okeke,D,5' 7'',Junior,,"Laval, Canada",École Secondaire George Vanier,,https://seminoles.com/sports/womens-soccer/roster/janet-okeke/8804
-234,Florida St. Seminoles,2023,I,9,Tanner Strickland,F,5' 3'',Senior,,"Parrish, Fla.",Plant,,https://seminoles.com/sports/womens-soccer/roster/tanner-strickland/8821
-234,Florida St. Seminoles,2023,I,10,Ashley Henderson,M,5' 6'',Senior,,"Memphis, Tenn.",Harding Academy,,https://seminoles.com/sports/womens-soccer/roster/ashley-henderson/8822
-234,Florida St. Seminoles,2023,I,11,Shaneil Buckley,M,5' 3'',Junior,,"St. Catherine, Jamaica",Excelsior,,https://seminoles.com/sports/womens-soccer/roster/shaneil-buckley/8823
-234,Florida St. Seminoles,2023,I,12,Peyton McGovern,M,5' 1'',Junior,,"Bristow, Va.",Brentsville District,,https://seminoles.com/sports/womens-soccer/roster/peyton-mcgovern/8801
-234,Florida St. Seminoles,2023,I,15,Anniyah Gordon Rodney,F,5' 8'',Freshman,,"Bromley, England",Royal Russell School,,https://seminoles.com/sports/womens-soccer/roster/anniyah-gordon-rodney/8824
-234,Florida St. Seminoles,2023,I,16,Sammy Kaczmar,F,5' 4'',Freshman,,"Oakham, England",Oakham,,https://seminoles.com/sports/womens-soccer/roster/sammy-kaczmar/8928
-234,Florida St. Seminoles,2023,I,17,Grace Hoytink,D,5' 6'',Junior,,"Menomonee Falls, Wis.",Sussex Hamilton,,https://seminoles.com/sports/womens-soccer/roster/grace-hoytink/8825
-234,Florida St. Seminoles,2023,I,18,Fernanda Mayrink,GK,5' 7'',Junior,,"Belo Horizonte, Brazil",Escola Estadual Adolfo Gordo,,https://seminoles.com/sports/womens-soccer/roster/fernanda-mayrink/8826
-234,Florida St. Seminoles,2023,I,19,Nyah Rose,F,5' 6'',Senior,,"Markham, Ontario",Bill Crothers Secondary School,,https://seminoles.com/sports/womens-soccer/roster/nyah-rose/8828
-234,Florida St. Seminoles,2023,I,20,Joelle Jung,M,5' 4'',Senior,,"San Jose, Calif.",Lynbrook,,https://seminoles.com/sports/womens-soccer/roster/joelle-jung/8829
-234,Florida St. Seminoles,2023,I,21,Nawreen Ahmad,M,5' 6'',Sophomore,,"Falls Church, Va.",McLean,,https://seminoles.com/sports/womens-soccer/roster/nawreen-ahmad/8797
-234,Florida St. Seminoles,2023,I,22,Claire Rain,D,5' 9'',5th,,"Tampa, Fla.",H.B. Plant,,https://seminoles.com/sports/womens-soccer/roster/claire-rain/8806
-234,Florida St. Seminoles,2023,I,24,Anaiyah Robinson,F,,Junior,,"Cypress, Texas",Bridgeland,,https://seminoles.com/sports/womens-soccer/roster/anaiyah-robinson/8830
-234,Florida St. Seminoles,2023,I,26,Sam Erbach,M,5' 7'',Junior,,"Lebanon, Ohio",Waynesville,,https://seminoles.com/sports/womens-soccer/roster/sam-erbach/8831
-234,Florida St. Seminoles,2023,I,28,Olivia Page,D,5' 10'',Senior,,"Shawnee, Kan.",Mill Valley,,https://seminoles.com/sports/womens-soccer/roster/olivia-page/8832
-234,Florida St. Seminoles,2023,I,38,Savannah Dixon,GK,5' 7'',5th,,"Raleigh, N.C.",Athens Drive,,https://seminoles.com/sports/womens-soccer/roster/savannah-dixon/8833
-234,Florida St. Seminoles,2023,I,42,Wrianna Hudson,F,6' 2'',Junior,,"Rochester, N.Y.",Greece Athen,,https://seminoles.com/sports/womens-soccer/roster/wrianna-hudson/8799
-234,Florida St. Seminoles,2023,I,50,Omotara Junaid,M,5' 2'',Sophomore,,"Jacksonville, Fla.",Tabor Academy,,https://seminoles.com/sports/womens-soccer/roster/omotara-junaid/8800
-234,Florida St. Seminoles,2023,I,99,Ryder Ajeto,F,,Freshman,,"Las Vegas, Nev.",,,https://seminoles.com/sports/womens-soccer/roster/ryder-ajeto/8834
+234,Florida St. Seminoles,2023,I,0,Olivia Garcia,F,5' 7'',Sophomore,,"Las Vegas, Nevada",Mother of Divine Grace School,,https://seminoles.com/sports/womens-soccer/roster/olivia-garcia/1867
+234,Florida St. Seminoles,2023,I,1,Cristina Roque,GK,5' 7'',Senior,,"Winter Garden, Fla.",West Orange High School,,https://seminoles.com/sports/womens-soccer/roster/cristina-roque/1872
+234,Florida St. Seminoles,2023,I,3,Taylor Huff,M,5' 8'',Junior,,"Mansfield, Ohio",Madison Comprehensive,Tennessee,https://seminoles.com/sports/womens-soccer/roster/taylor-huff/7007
+234,Florida St. Seminoles,2023,I,4,Maggie Taitano,M,,Freshman,,"Carlsbad, Calif.",San Marcos,,https://seminoles.com/sports/womens-soccer/roster/maggie-taitano/1864
+234,Florida St. Seminoles,2023,I,6,Onyi Echegini,M,5' 8'',Senior,,"London, England",Bexleyheath Academy,Mississippi State,https://seminoles.com/sports/womens-soccer/roster/onyi-echegini/1879
+234,Florida St. Seminoles,2023,I,7,Ran Iwai,M,5' 3'',Senior,,"Mitaka City, Tokyo, Japan",Futaba Mirai Gakuen,,https://seminoles.com/sports/womens-soccer/roster/ran-iwai/7008
+234,Florida St. Seminoles,2023,I,8,Lauren Flynn,D,5' 6'',Senior,,"Arlington, Va.",Yorktown High School,,https://seminoles.com/sports/womens-soccer/roster/lauren-flynn/1883
+234,Florida St. Seminoles,2023,I,9,Beata Olsson,F,,Senior,,"Enkoping, Sweden",Celsiusskolan Uppsala,University of Florida,https://seminoles.com/sports/womens-soccer/roster/beata-olsson/1886
+234,Florida St. Seminoles,2023,I,10,Jody Brown,F,5' 3'',Senior,,"St. Ann, Jamaica",Montverde Academy,,https://seminoles.com/sports/womens-soccer/roster/jody-brown/1891
+234,Florida St. Seminoles,2023,I,11,Jordynn Dudley,F,5' 11'',Freshman,,"Milton, Ga.",Cambridge,,https://seminoles.com/sports/womens-soccer/roster/jordynn-dudley/7883
+234,Florida St. Seminoles,2023,I,13,Leilanni Nesbeth,F,5' 4'',Senior,,"St. David's, Bermuda",Bedes Senior School (UK),,https://seminoles.com/sports/womens-soccer/roster/leilanni-nesbeth/1896
+234,Florida St. Seminoles,2023,I,14,Peyton Nourse,M,5' 5'',Freshman,,"Denver, Colo.",Cherry Creek,,https://seminoles.com/sports/womens-soccer/roster/peyton-nourse/7889
+234,Florida St. Seminoles,2023,I,15,Kaitlyn Zipay,M,,Redshirt Junior,,"Winter Springs, Fla.",Oviedo High School,,https://seminoles.com/sports/womens-soccer/roster/kaitlyn-zipay/1899
+234,Florida St. Seminoles,2023,I,16,Sophia Nguyen,M,5' 6'',Sophomore,,"Pensacola, Fla.",Pensacola High,,https://seminoles.com/sports/womens-soccer/roster/sophia-nguyen/7888
+234,Florida St. Seminoles,2023,I,17,Mimi Van Zanten,M,5' 5'',Freshman,,"Buffalo Grove, Ill.",Adlai E. Stevenson,,https://seminoles.com/sports/womens-soccer/roster/mimi-van-zanten/7896
+234,Florida St. Seminoles,2023,I,18,Maria Alagoa,M,,Junior,,"Viseu, Portugal",Escola Secundaria Alves Martins,,https://seminoles.com/sports/womens-soccer/roster/maria-alagoa/1909
+234,Florida St. Seminoles,2023,I,20,Heather Gilchrist,D,5' 8'',Sophomore,,"Boulder, Colo.",Fairview High School,,https://seminoles.com/sports/womens-soccer/roster/heather-gilchrist/7884
+234,Florida St. Seminoles,2023,I,21,Olivia Lebdaoui,F,5' 6'',Sophomore,,"Panama City Beach, Fla.",J R Arnold High School,,https://seminoles.com/sports/womens-soccer/roster/olivia-lebdaoui/7009
+234,Florida St. Seminoles,2023,I,22,Claire Rain,D,5' 9'',Junior,,"Tampa, Fla.",H.B. Plant,Tennessee,https://seminoles.com/sports/womens-soccer/roster/claire-rain/8806
+234,Florida St. Seminoles,2023,I,23,Addie Todd,GK,5' 8'',Freshman,,"Littleton, Colo.",Columbine,,https://seminoles.com/sports/womens-soccer/roster/addie-todd/7895
+234,Florida St. Seminoles,2023,I,30,Leah Pais,F,5' 4'',Senior,,"Mississauga, Ontario",St. Marcellinus,Pitt,https://seminoles.com/sports/womens-soccer/roster/leah-pais/6458
 236,Fordham Rams,2023,I,0,Serena Mensah,GK,"5'9""",Senior,,"Bowie, Md.",Our Lady of Good Counsel,,https://fordhamsports.com/sports/womens-soccer/roster/serena-mensah/12595
 236,Fordham Rams,2023,I,2,Kaitlyn Murphy,M,"5'4""",Sophomore,,"Avon, Conn.",Avon,,https://fordhamsports.com/sports/womens-soccer/roster/kaitlyn-murphy/12597
 236,Fordham Rams,2023,I,3,Sari Frankl,M,"5'1""",Freshman,,"Brookline, Mass.",Brookline,,https://fordhamsports.com/sports/womens-soccer/roster/sari-frankl/12857
@@ -2737,33 +2751,38 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 254,Georgia St. Panthers,2023,I,33,Morgan Hill,D,"5'6""",So. (2nd),,"Hoschton, Ga.",Mill Creek | Tophat Gold GA,,https://georgiastatesports.com/sports/womens-soccer/roster/morgan-hill/6746
 254,Georgia St. Panthers,2023,I,34,Payton Conti,F,"5'4""",Fr. (1st),,"Dallas, Ga.",North Paulding | Southern Soccer Academy,,https://georgiastatesports.com/sports/womens-soccer/roster/payton-conti/6862
 254,Georgia St. Panthers,2023,I,36,Keira Schroter,GK,"5'6""",So. (2nd),,"Canton, Ga.",Sequoyah | Southern Soccer Academy GA,,https://georgiastatesports.com/sports/womens-soccer/roster/keira-schroter/6753
-260,Gonzaga Bulldogs,2023,I,0,Sydney Head,GK,5' 10'',Junior,,"Pleasanton, CA",Amador Valley,,https://gozags.com/sports/womens-soccer/roster/sydney-head/6340
-260,Gonzaga Bulldogs,2023,I,1,Michaela McCollum,GK,5' 9'',Senior,,"Portland, OR",Grant,,https://gozags.com/sports/womens-soccer/roster/michaela-mccollum/6342
-260,Gonzaga Bulldogs,2023,I,2,Emma Hensley,M,,Freshman,,"Bellevue, WA",Issaquah,,https://gozags.com/sports/womens-soccer/roster/emma-hensley/6365
-260,Gonzaga Bulldogs,2023,I,3,Audrey Dizon,D,5' 7'',Junior,,"Vancouver, WA",Mountain View,,https://gozags.com/sports/womens-soccer/roster/audrey-dizon/6337
-260,Gonzaga Bulldogs,2023,I,4,Makayla Werner,D,5' 7'',Senior,,"Rockford, WA",Freeman,,https://gozags.com/sports/womens-soccer/roster/makayla-werner/6352
-260,Gonzaga Bulldogs,2023,I,5,Summer Chen,D,5' 3'',Sophomore,,"Coppell, TX",Coppell,,https://gozags.com/sports/womens-soccer/roster/summer-chen/6335
-260,Gonzaga Bulldogs,2023,I,6,Avery O'Donnell,D,5' 4'',Sophomore,,"Seattle, WA",Roosevelt,,https://gozags.com/sports/womens-soccer/roster/avery-odonnell/6344
-260,Gonzaga Bulldogs,2023,I,7,Brooke Metcalfe,F,5' 6'',Sophomore,,"Parker, CO",Regis Jesuit,,https://gozags.com/sports/womens-soccer/roster/brooke-metcalfe/6343
-260,Gonzaga Bulldogs,2023,I,8,Anna Rydin,D,6' 0'',Junior,,"Chapel Hill, NC",Chapel Hill,Clemson,https://gozags.com/sports/womens-soccer/roster/anna-rydin/6347
-260,Gonzaga Bulldogs,2023,I,9,Ailani Franklin,M,,Freshman,,"Hilo, HI",Waiakea,,https://gozags.com/sports/womens-soccer/roster/ailani-franklin/6353
-260,Gonzaga Bulldogs,2023,I,10,Olivia Lester,M,5' 7'',Senior,,"Las Vegas, NV",Sierra Vista,,https://gozags.com/sports/womens-soccer/roster/olivia-lester/6341
-260,Gonzaga Bulldogs,2023,I,11,Piper Davidson,F,5' 5'',Junior,,"Wenatchee, WA",Wenatchee,Louisville,https://gozags.com/sports/womens-soccer/roster/piper-davidson/6336
-260,Gonzaga Bulldogs,2023,I,12,Myra Boehm,D,,Freshman,,"Bellingham, WA",Sehome,,https://gozags.com/sports/womens-soccer/roster/myra-boehm/6354
-260,Gonzaga Bulldogs,2023,I,13,Samantha Snorsky,F,5' 4'',Sophomore,,"Kenmore, WA",Inglemoor,,https://gozags.com/sports/womens-soccer/roster/samantha-snorsky/6350
-260,Gonzaga Bulldogs,2023,I,14,Amelia Severn,M,5' 4'',Junior,,"Shoreline, WA",Shorewood,,https://gozags.com/sports/womens-soccer/roster/amelia-severn/6348
-260,Gonzaga Bulldogs,2023,I,16,Hata Begic,D,,Freshman,,"San Diego, CA",Del Norte,,https://gozags.com/sports/womens-soccer/roster/hata-begic/6355
-260,Gonzaga Bulldogs,2023,I,17,Abbie Sicilia,D,5' 10'',Senior,,"Spokane, WA",West Valley,,https://gozags.com/sports/womens-soccer/roster/abbie-sicilia/6349
-260,Gonzaga Bulldogs,2023,I,18,Shila Rasoul,F,5' 10'',Senior,,"Richmond, BC",A.R. MacNeill Secondary,New Mexico State,https://gozags.com/sports/womens-soccer/roster/shila-rasoul/6346
-260,Gonzaga Bulldogs,2023,I,19,Lola Pierce,F,5' 4'',Sophomore,,"Portland, OR",Cleveland,,https://gozags.com/sports/womens-soccer/roster/lola-pierce/6345
-260,Gonzaga Bulldogs,2023,I,20,Harper Boninsegna-Mullins,M,,Freshman,,"Columbus, OH",Columbus Academy,,https://gozags.com/sports/womens-soccer/roster/harper-boninsegnamullins/6356
-260,Gonzaga Bulldogs,2023,I,21,Sophia Schlicklin,F,,Junior,,"Phoenix, AZ",Sandra Day O'Connor,Southern Illinois,https://gozags.com/sports/womens-soccer/roster/sophia-schlicklin/6357
-260,Gonzaga Bulldogs,2023,I,23,Sienna Jenson,M,,Freshman,,"Riverton, UT",Riverton,,https://gozags.com/sports/womens-soccer/roster/sienna-jenson/6358
-260,Gonzaga Bulldogs,2023,I,24,Addison Dye-Blondell,GK,5' 6'',Sophomore,,"Eugene, OR",Sheldon,,https://gozags.com/sports/womens-soccer/roster/addison-dyeblondell/6338
-260,Gonzaga Bulldogs,2023,I,26,Sofia Fox,D,5' 7'',Sophomore,,"Kirkland, WA",Lake Washington,,https://gozags.com/sports/womens-soccer/roster/sofia-fox/6339
-260,Gonzaga Bulldogs,2023,I,28,Emily Todd,F,5' 2'',Senior,,"Spokane, WA",North Central,,https://gozags.com/sports/womens-soccer/roster/emily-todd/6351
-260,Gonzaga Bulldogs,2023,I,29,Kalia Franklin,F,5' 4'',Sophomore,,"Hilo, HI",Waiakea,Washington State,https://gozags.com/sports/womens-soccer/roster/kalia-franklin/6359
-260,Gonzaga Bulldogs,2023,I,30,Kelli Chapple,D,,Freshman,,"Scottsdale, AZ",Chaparral,,https://gozags.com/sports/womens-soccer/roster/kelli-chapple/6360
+260,Gonzaga Bulldogs,2023,I,0,Lauren Towne,GK,5' 10'',Junior,,"Sacramento, CA",Christian Brothers,,https://gozags.com/sports/womens-soccer/roster/lauren-towne/5297
+260,Gonzaga Bulldogs,2023,I,00,Michaela McCollum,GK,5' 9'',Freshman,,"Portland, OR",Grant,,https://gozags.com/sports/womens-soccer/roster/michaela-mccollum/6342
+260,Gonzaga Bulldogs,2023,I,1,Amy Stineman,GK,5' 6'',Junior,,"San Jose, CA",Archbishop Mitty,,https://gozags.com/sports/womens-soccer/roster/amy-stineman/4706
+260,Gonzaga Bulldogs,2023,I,2,Lauren Chin,M,5' 2'',Sophomore,,"Seattle, WA",Ingraham,,https://gozags.com/sports/womens-soccer/roster/lauren-chin/5781
+260,Gonzaga Bulldogs,2023,I,3,Kylie Jones,M,5' 7'',Sophomore,,"Kirkland, WA",Lake Washington,,https://gozags.com/sports/womens-soccer/roster/kylie-jones/5788
+260,Gonzaga Bulldogs,2023,I,4,Maddie Kemp,M,5' 7'',Redshirt Senior,,"Camas, WA",Camas,,https://gozags.com/sports/womens-soccer/roster/maddie-kemp/4699
+260,Gonzaga Bulldogs,2023,I,5,Giana Riley,F,5' 8'',Sophomore,,"Manteca, CA",John C. Kimball,,https://gozags.com/sports/womens-soccer/roster/giana-riley/5161
+260,Gonzaga Bulldogs,2023,I,6,Willow Collins,D,5' 8'',Junior,,"Draper, UT",Corner Canyon,,https://gozags.com/sports/womens-soccer/roster/willow-collins/4692
+260,Gonzaga Bulldogs,2023,I,7,Kelsey Oyler,D,5' 7'',Junior,,"Meridian, Idaho",Rocky Mountain,,https://gozags.com/sports/womens-soccer/roster/kelsey-oyler/4704
+260,Gonzaga Bulldogs,2023,I,8,Kyah Le,M,5' 3'',Sophomore,,"Spokane, WA",Gonzaga Prep,,https://gozags.com/sports/womens-soccer/roster/kyah-le/4701
+260,Gonzaga Bulldogs,2023,I,9,Ashley Tonthat,M,5' 1'',Junior,,"Richland, WA",Richland,,https://gozags.com/sports/womens-soccer/roster/ashley-tonthat/5296
+260,Gonzaga Bulldogs,2023,I,10,Olivia Lester,M,5' 7'',Freshman,,"Las Vegas, NV",Sierra Vista,,https://gozags.com/sports/womens-soccer/roster/olivia-lester/6341
+260,Gonzaga Bulldogs,2023,I,11,Marissa Garcia,F,5' 6'',Junior,,"Rowland Heights, CA",John A. Rowland,,https://gozags.com/sports/womens-soccer/roster/marissa-garcia/5283
+260,Gonzaga Bulldogs,2023,I,12,Kate Doyle,F,5' 6'',Redshirt Junior,,"Seattle, WA",Roosevelt,,https://gozags.com/sports/womens-soccer/roster/kate-doyle/5148
+260,Gonzaga Bulldogs,2023,I,13,Chelsea Le,M,5' 5'',Senior,,"Spokane, WA",Gonzaga Prep,,https://gozags.com/sports/womens-soccer/roster/chelsea-le/5289
+260,Gonzaga Bulldogs,2023,I,14,Ellie Williams,F,5' 3'',Senior,,"Frisco, TX",Southeastern Louisiana,,https://gozags.com/sports/womens-soccer/roster/ellie-williams/4709
+260,Gonzaga Bulldogs,2023,I,15,Taryn Barraclough,D,5' 6'',Sophomore,,"Kaysville, UT",Farmington,,https://gozags.com/sports/womens-soccer/roster/taryn-barraclough/5779
+260,Gonzaga Bulldogs,2023,I,16,Taylor Gentry,D,5' 6'',Sophomore,,"Centennial, CO",Grandview,,https://gozags.com/sports/womens-soccer/roster/taylor-gentry/5784
+260,Gonzaga Bulldogs,2023,I,17,Abbie Sicilia,D,5' 10'',Freshman,,"Spokane, WA",West Valley,,https://gozags.com/sports/womens-soccer/roster/abbie-sicilia/6349
+260,Gonzaga Bulldogs,2023,I,18,Isabelle Moultray,M,5' 9'',Senior,,"Selah, WA",Selah,,https://gozags.com/sports/womens-soccer/roster/isabelle-moultray/4702
+260,Gonzaga Bulldogs,2023,I,19,Paige Alexander,F,5' 4'',Junior,,"Salem, OR",West Salem,,https://gozags.com/sports/womens-soccer/roster/paige-alexander/5280
+260,Gonzaga Bulldogs,2023,I,20,Hannah Gray,M,5' 4'',Sophomore,,"Seattle, WA",Holy Names Academy,,https://gozags.com/sports/womens-soccer/roster/hannah-gray/5785
+260,Gonzaga Bulldogs,2023,I,21,Katelyn Rigg,F,5' 9'',Freshman,,"Olympia, WA",Olympia,,https://gozags.com/sports/womens-soccer/roster/katelyn-rigg/5792
+260,Gonzaga Bulldogs,2023,I,22,Shelby Runje,F,5' 9'',Freshman,,"Issaquah, WA",Issaquah,,https://gozags.com/sports/womens-soccer/roster/shelby-runje/5162
+260,Gonzaga Bulldogs,2023,I,23,Grace Courter,D,5' 11'',Junior,,"Bellevue, WA",Bellevue,,https://gozags.com/sports/womens-soccer/roster/grace-courter/5147
+260,Gonzaga Bulldogs,2023,I,24,Faith Fenwick,GK,5' 8'',Freshman,,"Markham, ON",Carothers Secondary,,https://gozags.com/sports/womens-soccer/roster/faith-fenwick/5149
+260,Gonzaga Bulldogs,2023,I,25,Finley Heslam,D,5' 11'',Freshman,,"Portland, OR",Roosevelt,,https://gozags.com/sports/womens-soccer/roster/finley-heslam/5287
+260,Gonzaga Bulldogs,2023,I,26,Kristen Puels,F,5' 5'',Freshman,,"Goodyear, AZ",Millennium,,https://gozags.com/sports/womens-soccer/roster/kristen-puels/5292
+260,Gonzaga Bulldogs,2023,I,27,Makayla Werner,D,5' 7'',Freshman,,"Rockford, WA",Freeman,,https://gozags.com/sports/womens-soccer/roster/makayla-werner/6352
+260,Gonzaga Bulldogs,2023,I,28,Emily Todd,D,5' 2'',Freshman,,"Spokane, WA",North Central,,https://gozags.com/sports/womens-soccer/roster/emily-todd/6351
+260,Gonzaga Bulldogs,2023,I,30,Mia Hashimoto,D,5' 5'',Freshman,,"Pearl City, HI",Punahou,,https://gozags.com/sports/womens-soccer/roster/mia-hashimoto/5786
+260,Gonzaga Bulldogs,2023,I,31,Emelia Warta,M,5' 5'',Freshman,,"Vancouver, WA",La Salle Catholic,,https://gozags.com/sports/womens-soccer/roster/emelia-warta/5298
 261,Grambling Lady Tigers,2023,I,0,Madison Covey-Taylor,GK,"5'6""",Sophomore,,"Lodi, Calif.",,Tokay HS,https://gsutigers.com/sports/womens-soccer/roster/madison-covey-taylor/6536
 261,Grambling Lady Tigers,2023,I,00,Tiaona Henderson,GK,"5'9""",Freshman,,"Orlando, Fla.",,West Orange HS,https://gsutigers.com/sports/womens-soccer/roster/tiaona-henderson/6565
 261,Grambling Lady Tigers,2023,I,1,Aimee Benton,GK,"5'9""",Freshman,,"Adelaide, South Australia",,Concordia HS,https://gsutigers.com/sports/womens-soccer/roster/aimee-benton/6570
@@ -2824,38 +2843,34 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 1104,Grand Canyon Lopes,2023,I,32,Destinee Duran-Wise,D,5' 6'',Junior,,"Phoenix, Ariz.",,,https://gculopes.com/sports/womens-soccer/roster/destinee-duranwise/13111
 1104,Grand Canyon Lopes,2023,I,33,Lexi Flint,D,5' 2'',Sophomore,,"Overland Park, Kan.",,,https://gculopes.com/sports/womens-soccer/roster/lexi-flint/11048
 1104,Grand Canyon Lopes,2023,I,99,Bekah Valdez,F,5' 4'',Senior,,"Dublin, Calif.",,,https://gculopes.com/sports/womens-soccer/roster/bekah-valdez/11063
-794,Green Bay Phoenix,2023,I,0,Mallorie Benhart,GK,,Freshman,,"Lakeville, Minn. Salvo SC",,,https://greenbayphoenix.com/sports/womens-soccer/roster/mallorie-benhart/3835
-794,Green Bay Phoenix,2023,I,2,Morgan Peters,D,,Sophomore,,"Noblesville, Ind. Noblesville",,,https://greenbayphoenix.com/sports/womens-soccer/roster/morgan-peters/3839
-794,Green Bay Phoenix,2023,I,3,Ryann Hafenbrak,F,,Freshman,,"Winnipeg, Mb. Balmoral HS",,,https://greenbayphoenix.com/sports/womens-soccer/roster/ryann-hafenbrak/3833
-794,Green Bay Phoenix,2023,I,4,Laney Hoehnke,M,,Graduate,,"Bexley, Ohio Wright State",,,https://greenbayphoenix.com/sports/womens-soccer/roster/laney-hoehnke/3836
-794,Green Bay Phoenix,2023,I,5,Madeline Cruz,D,,Redshirt Senior,,"Fitchburg, Wis. Wisconsin",,,https://greenbayphoenix.com/sports/womens-soccer/roster/madeline-cruz/3840
-794,Green Bay Phoenix,2023,I,6,Santina Garcia,D,,Freshman,,"Racine, Wis. Racine Case HS",,,https://greenbayphoenix.com/sports/womens-soccer/roster/santina-garcia/3834
-794,Green Bay Phoenix,2023,I,7,Elle Blessinger,D,,Freshman,,"Evansville, Ind. Castle HS",,,https://greenbayphoenix.com/sports/womens-soccer/roster/elle-blessinger/3832
-794,Green Bay Phoenix,2023,I,8,Allison Steeno,M,,Freshman,,"Kimberly, Wis. Wisconsin United",,,https://greenbayphoenix.com/sports/womens-soccer/roster/allison-steeno/3827
-794,Green Bay Phoenix,2023,I,9,Trudy Quidzinski,M,,Graduate,,"Green Bay, Wis. Milwaukee",,,https://greenbayphoenix.com/sports/womens-soccer/roster/trudy-quidzinski/3837
-794,Green Bay Phoenix,2023,I,10,Aleah Reesman,M,,Freshman,,"Burlington, Wis. Burlington",,,https://greenbayphoenix.com/sports/womens-soccer/roster/aleah-reesman/3828
-794,Green Bay Phoenix,2023,I,11,Valerie Baca,F,,Graduate,,"Porterville, Calif. New Mexico Highlands University",,,https://greenbayphoenix.com/sports/womens-soccer/roster/valerie-baca/3852
-794,Green Bay Phoenix,2023,I,12,Hannah Savoni,M,,Sophomore,,"Amherstburg, Ontario St. Thomas of Villanova",,,https://greenbayphoenix.com/sports/womens-soccer/roster/hannah-savoni/3842
-794,Green Bay Phoenix,2023,I,13,Emmy Weisgerber,D,,Freshman,,"Menominee Falls, Wis. SC Wave",,,https://greenbayphoenix.com/sports/womens-soccer/roster/emmy-weisgerber/3853
-794,Green Bay Phoenix,2023,I,14,Maddie Ladish,D,,Freshman,,"Pewaukee, Wis. Catholic Memorial",,,https://greenbayphoenix.com/sports/womens-soccer/roster/maddie-ladish/3826
-794,Green Bay Phoenix,2023,I,15,Lanie Weikert,F,,Freshman,,"Muscatine, Iowa Muscatine HS",,,https://greenbayphoenix.com/sports/womens-soccer/roster/lanie-weikert/3831
-794,Green Bay Phoenix,2023,I,16,Grace Miller,M,,Junior,,"Macomb, Mich. L’Anse Creuse",,,https://greenbayphoenix.com/sports/womens-soccer/roster/grace-miller/3843
-794,Green Bay Phoenix,2023,I,17,Zoey Pagels,F,,Sophomore,,"Oregon, Wis. Oregon",,,https://greenbayphoenix.com/sports/womens-soccer/roster/zoey-pagels/3841
-794,Green Bay Phoenix,2023,I,18,Brooke Ricca,D,,Sophomore,,"Weston, Fla. St. Thomas Aquinas",,,https://greenbayphoenix.com/sports/womens-soccer/roster/brooke-ricca/3844
-794,Green Bay Phoenix,2023,I,19,Elle Hill,D,,Junior,,"Bismarck, N.D. Bismarck",,,https://greenbayphoenix.com/sports/womens-soccer/roster/elle-hill/3845
-794,Green Bay Phoenix,2023,I,20,Sophie Heyboer,F,,Junior,,"Jenison, Mich. MFA Revolution",,,https://greenbayphoenix.com/sports/womens-soccer/roster/sophie-heyboer/3846
-794,Green Bay Phoenix,2023,I,21,Olivia Trotter,F,,Sophomore,,"Dallas, Texas Lake Dallas",,,https://greenbayphoenix.com/sports/womens-soccer/roster/olivia-trotter/3847
-794,Green Bay Phoenix,2023,I,22,Molly Finnel,GK,,Sophomore,,"Manitowoc, Wis. Roncalli",,,https://greenbayphoenix.com/sports/womens-soccer/roster/molly-finnel/3848
-794,Green Bay Phoenix,2023,I,23,Nell Smith,D,,Freshman,,"Stillwater, Minn. St. Croix Academy",,,https://greenbayphoenix.com/sports/womens-soccer/roster/nell-smith/3830
-794,Green Bay Phoenix,2023,I,24,Grace Downey,F,,Freshman,,"Wynnewood, Pa. Lower Merion HS",,,https://greenbayphoenix.com/sports/womens-soccer/roster/grace-downey/3829
-794,Green Bay Phoenix,2023,I,25,Sierra Morgano,D,,Sophomore,,"Sussex, Wis. Hamilton",,,https://greenbayphoenix.com/sports/womens-soccer/roster/sierra-morgano/3849
-794,Green Bay Phoenix,2023,I,26,Audrey Cassata,M,,Sophomore,,"Rockton, Ill. Rockford Raptors",,,https://greenbayphoenix.com/sports/womens-soccer/roster/audrey-cassata/3850
-794,Green Bay Phoenix,2023,I,27,Vera Asare,F,,Graduate,,"Accra, Ghana Oakland",,,https://greenbayphoenix.com/sports/womens-soccer/roster/vera-asare/3838
-794,Green Bay Phoenix,2023,I,28,Payton Lang,GK,,Sophomore,,"Oregon, Wis. Oregon",,,https://greenbayphoenix.com/sports/womens-soccer/roster/payton-lang/3851
-794,Green Bay Phoenix,2023,I,,Julie Grutzner,,,,,,,,https://greenbayphoenix.com/sports/womens-soccer/roster/coaches/julie-grutzner/532
-794,Green Bay Phoenix,2023,I,,Evan Connolly,,,,,,,,https://greenbayphoenix.com/sports/womens-soccer/roster/coaches/evan-connolly/568
-794,Green Bay Phoenix,2023,I,,Chuck Coan,,,,,,,,https://greenbayphoenix.com/sports/womens-soccer/roster/coaches/chuck-coan/534
-794,Green Bay Phoenix,2023,I,,Sydney McKee,,,,,,,,https://greenbayphoenix.com/sports/womens-soccer/roster/coaches/sydney-mckee/554
+794,Green Bay Phoenix,2023,I,0,Mallorie Benhart,GK,,Freshman,,"Lakeville, Minn.",Salvo SC,,https://greenbayphoenix.com/sports/womens-soccer/roster/mallorie-benhart/3835
+794,Green Bay Phoenix,2023,I,2,Morgan Peters,D,,Sophomore,,"Noblesville, Ind.",Noblesville,,https://greenbayphoenix.com/sports/womens-soccer/roster/morgan-peters/3839
+794,Green Bay Phoenix,2023,I,3,Ryann Hafenbrak,F,,Freshman,,"Winnipeg, Mb.",Balmoral HS,,https://greenbayphoenix.com/sports/womens-soccer/roster/ryann-hafenbrak/3833
+794,Green Bay Phoenix,2023,I,4,Laney Hoehnke,M,,Graduate,,"Bexley, Ohio",Bexley,Wright State,https://greenbayphoenix.com/sports/womens-soccer/roster/laney-hoehnke/3836
+794,Green Bay Phoenix,2023,I,5,Madeline Cruz,D,,Redshirt Senior,,"Fitchburg, Wis.",Madison Edgewood,Wisconsin,https://greenbayphoenix.com/sports/womens-soccer/roster/madeline-cruz/3840
+794,Green Bay Phoenix,2023,I,6,Santina Garcia,D,,Freshman,,"Racine, Wis.",Racine Case HS,,https://greenbayphoenix.com/sports/womens-soccer/roster/santina-garcia/3834
+794,Green Bay Phoenix,2023,I,7,Elle Blessinger,D,,Freshman,,"Evansville, Ind.",Castle HS,,https://greenbayphoenix.com/sports/womens-soccer/roster/elle-blessinger/3832
+794,Green Bay Phoenix,2023,I,8,Allison Steeno,M,,Freshman,,"Kimberly, Wis.",Wisconsin United,,https://greenbayphoenix.com/sports/womens-soccer/roster/allison-steeno/3827
+794,Green Bay Phoenix,2023,I,9,Trudy Quidzinski,M,,Graduate,,"Green Bay, Wis.",Notre Dame Academy,Milwaukee,https://greenbayphoenix.com/sports/womens-soccer/roster/trudy-quidzinski/3837
+794,Green Bay Phoenix,2023,I,10,Aleah Reesman,M,,Freshman,,"Burlington, Wis.",Burlington,,https://greenbayphoenix.com/sports/womens-soccer/roster/aleah-reesman/3828
+794,Green Bay Phoenix,2023,I,11,Valerie Baca,F,,Graduate,,"Porterville, Calif.",Porterville,New Mexico Highlands University,https://greenbayphoenix.com/sports/womens-soccer/roster/valerie-baca/3852
+794,Green Bay Phoenix,2023,I,12,Hannah Savoni,M,,Sophomore,,"Amherstburg, Ontario",St. Thomas of Villanova,,https://greenbayphoenix.com/sports/womens-soccer/roster/hannah-savoni/3842
+794,Green Bay Phoenix,2023,I,13,Emmy Weisgerber,D,,Freshman,,"Menominee Falls, Wis.",SC Wave,,https://greenbayphoenix.com/sports/womens-soccer/roster/emmy-weisgerber/3853
+794,Green Bay Phoenix,2023,I,14,Maddie Ladish,D,,Freshman,,"Pewaukee, Wis.",Catholic Memorial,,https://greenbayphoenix.com/sports/womens-soccer/roster/maddie-ladish/3826
+794,Green Bay Phoenix,2023,I,15,Lanie Weikert,F,,Freshman,,"Muscatine, Iowa",Muscatine HS,,https://greenbayphoenix.com/sports/womens-soccer/roster/lanie-weikert/3831
+794,Green Bay Phoenix,2023,I,16,Grace Miller,M,,Junior,,"Macomb, Mich.",L’Anse Creuse,,https://greenbayphoenix.com/sports/womens-soccer/roster/grace-miller/3843
+794,Green Bay Phoenix,2023,I,17,Zoey Pagels,F,,Sophomore,,"Oregon, Wis.",Oregon,,https://greenbayphoenix.com/sports/womens-soccer/roster/zoey-pagels/3841
+794,Green Bay Phoenix,2023,I,18,Brooke Ricca,D,,Sophomore,,"Weston, Fla.",St. Thomas Aquinas,,https://greenbayphoenix.com/sports/womens-soccer/roster/brooke-ricca/3844
+794,Green Bay Phoenix,2023,I,19,Elle Hill,D,,Junior,,"Bismarck, N.D.",Bismarck,,https://greenbayphoenix.com/sports/womens-soccer/roster/elle-hill/3845
+794,Green Bay Phoenix,2023,I,20,Sophie Heyboer,F,,Junior,,"Jenison, Mich.",MFA Revolution,,https://greenbayphoenix.com/sports/womens-soccer/roster/sophie-heyboer/3846
+794,Green Bay Phoenix,2023,I,21,Olivia Trotter,F,,Sophomore,,"Dallas, Texas",Lake Dallas,,https://greenbayphoenix.com/sports/womens-soccer/roster/olivia-trotter/3847
+794,Green Bay Phoenix,2023,I,22,Molly Finnel,GK,,Sophomore,,"Manitowoc, Wis.",Roncalli,,https://greenbayphoenix.com/sports/womens-soccer/roster/molly-finnel/3848
+794,Green Bay Phoenix,2023,I,23,Nell Smith,D,,Freshman,,"Stillwater, Minn.",St. Croix Academy,,https://greenbayphoenix.com/sports/womens-soccer/roster/nell-smith/3830
+794,Green Bay Phoenix,2023,I,24,Grace Downey,F,,Freshman,,"Wynnewood, Pa.",Lower Merion HS,,https://greenbayphoenix.com/sports/womens-soccer/roster/grace-downey/3829
+794,Green Bay Phoenix,2023,I,25,Sierra Morgano,D,,Sophomore,,"Sussex, Wis.",Hamilton,,https://greenbayphoenix.com/sports/womens-soccer/roster/sierra-morgano/3849
+794,Green Bay Phoenix,2023,I,26,Audrey Cassata,M,,Sophomore,,"Rockton, Ill.",Rockford Raptors,,https://greenbayphoenix.com/sports/womens-soccer/roster/audrey-cassata/3850
+794,Green Bay Phoenix,2023,I,27,Vera Asare,F,,Graduate,,"Accra, Ghana",Abetiri Presby,Oakland,https://greenbayphoenix.com/sports/womens-soccer/roster/vera-asare/3838
+794,Green Bay Phoenix,2023,I,28,Payton Lang,GK,,Sophomore,,"Oregon, Wis.",Oregon,,https://greenbayphoenix.com/sports/womens-soccer/roster/payton-lang/3851
 270,Hampton Lady Pirates,2023,I,00,Sydney Johnson,GK,"5'8""",Junior,,"Waldorf, Md.",North Point High,,https://hamptonpirates.com/sports/womens-soccer/roster/sydney-johnson/6603
 270,Hampton Lady Pirates,2023,I,1,Alexis Deveaux,GK,"5'7""",Sophomore,,"Fort Lauderdale, FL",Cardinal Gibbons High,,https://hamptonpirates.com/sports/womens-soccer/roster/alexis-deveaux/6623
 270,Hampton Lady Pirates,2023,I,2,Jada Blackmon,M,"5'4""",Junior,,"Rochester, NY",Charles Finney School,,https://hamptonpirates.com/sports/womens-soccer/roster/jada-blackmon/6625
@@ -4776,30 +4791,28 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 430,Mississippi St. Bulldogs,2023,I,28,Saniya Johnson,D,5' 3'',Junior,,"Birmingham, Ala.",,,https://hailstate.com/sports/womens-soccer/roster/saniya-johnson/10063
 430,Mississippi St. Bulldogs,2023,I,29,Aitana Martinez-Montoya,F,5' 3'',Junior,,"Madrid, Spain",,,https://hailstate.com/sports/womens-soccer/roster/aitana-martinezmontoya/10863
 430,Mississippi St. Bulldogs,2023,I,33,Ashlyn Kane,M,6' 0'',Senior,,"Jacksonville, Fla.",,,https://hailstate.com/sports/womens-soccer/roster/ashlyn-kane/10837
-432,Mississippi Val. Devilettes,2023,I,00,Sydney Whitten,GK,"5'9""","5'9"" Fr.",,"Richmond, Texas Travis HS",,,https://mvsusports.com/sports/womens-soccer/roster/sydney-whitten/3469
-432,Mississippi Val. Devilettes,2023,I,2,Bailee Washington,D,"5'6""","5'6"" So.",,"Helena, Alabama Helena HS",,,https://mvsusports.com/sports/womens-soccer/roster/bailee-washington/3453
-432,Mississippi Val. Devilettes,2023,I,3,Valeria Abaga,D,"5'7""","5'7"" Jr.",,"Klein, Texas Paris JC",,,https://mvsusports.com/sports/womens-soccer/roster/valeria-abaga/3454
-432,Mississippi Val. Devilettes,2023,I,4,Kennedy Coles,D,"5'7""","5'7"" Fr.",,"Maricopa, Arizona Maricopa HS",,,https://mvsusports.com/sports/womens-soccer/roster/kennedy-coles/3455
-432,Mississippi Val. Devilettes,2023,I,5,Gianna Flores,D,"5'2""","5'2"" Fr.",,"San Antonio, Texas John F. Kennedy HS",,,https://mvsusports.com/sports/womens-soccer/roster/gianna-flores/3456
-432,Mississippi Val. Devilettes,2023,I,6,Jaslyn Sanders,F,"5'4""","5'4"" Fr.",,"Aurora, Colorado Smoky Hill HS",,,https://mvsusports.com/sports/womens-soccer/roster/jaslyn-sanders/3457
-432,Mississippi Val. Devilettes,2023,I,7,Brooke Edyvane,F,"5'7""","5'7"" So.",,"Portsmouth, England Mayville HS",,,https://mvsusports.com/sports/womens-soccer/roster/brooke-edyvane/3448
-432,Mississippi Val. Devilettes,2023,I,8,Malefo Kgotlelelo,F,"5'6""","5'6"" Jr.",,"Gauteng, South Africa Ekangala Comprehensive HS",,,https://mvsusports.com/sports/womens-soccer/roster/malefo-kgotlelelo/3450
-432,Mississippi Val. Devilettes,2023,I,9,Olujede Bridgewater,F,"5'11""","5'11"" So.",,"Basseterre, St. Kitts & Nevis Basseterre HS",,,https://mvsusports.com/sports/womens-soccer/roster/olujede-bridgewater/3447
-432,Mississippi Val. Devilettes,2023,I,10,Raheal Aka-Ety,M,"5'5""","5'5"" Gr.",,"Bolgatanga, Ghana Arizona Western CC",,,https://mvsusports.com/sports/womens-soccer/roster/raheal-aka-ety/3446
-432,Mississippi Val. Devilettes,2023,I,11,Jacquelline Kambere,F,"5'7""","5'7"" Jr.",,"Melbourne, Australia Otero JC",,,https://mvsusports.com/sports/womens-soccer/roster/jacquelline-kambere/3458
-432,Mississippi Val. Devilettes,2023,I,12,Empress Tembo-Jackson,D,"5'1""","5'1"" Fr.",,"Houston, Texas Langham Creek HS",,,https://mvsusports.com/sports/womens-soccer/roster/empress-tembo-jackson/3459
-432,Mississippi Val. Devilettes,2023,I,13,Valerie Greer,M,"5'5""","5'5"" Jr.",,"Joshua, Texas Louisiana Christian",,,https://mvsusports.com/sports/womens-soccer/roster/valerie-greer/3460
-432,Mississippi Val. Devilettes,2023,I,14,Mikaela Basquez,F,"5'6""","5'6"" Fr.",,"Baytown, Texas Ross S. Sterling HS",,,https://mvsusports.com/sports/womens-soccer/roster/mikaela-basquez/3461
-432,Mississippi Val. Devilettes,2023,I,15,Zulema Salome,D,"5'5""","5'5"" Jr.",,"San Juan, Puerto Rico Puerto Rico",,,https://mvsusports.com/sports/womens-soccer/roster/zulema-salome/3452
-432,Mississippi Val. Devilettes,2023,I,19,Abigail Vanasco,D,"5'6""","5'6"" Fr.",,"Tampa, Florida Land O’Lakes HS",,,https://mvsusports.com/sports/womens-soccer/roster/abigail-vanasco/3462
-432,Mississippi Val. Devilettes,2023,I,21,Alexandra Shimasaki,M,"5'4""","5'4"" Jr.",,"Redlands, California Southwest Mississippi CC",,,https://mvsusports.com/sports/womens-soccer/roster/alexandra-shimasaki/3463
-432,Mississippi Val. Devilettes,2023,I,22,Ludesha Reynolds,GK,"5'7""","5'7"" So.",,"Georgetown, Guyana Saint Joseph HS",,,https://mvsusports.com/sports/womens-soccer/roster/ludesha-reynolds/3451
-432,Mississippi Val. Devilettes,2023,I,23,Genesis Hernandez,M,"5'5""","5'5"" Fr.",,"Spring, Texas Legacy School of Sports & Science HS",,,https://mvsusports.com/sports/womens-soccer/roster/genesis-hernandez/3464
-432,Mississippi Val. Devilettes,2023,I,30,Gloria Martinez,M,"5'5""","5'5"" Fr.",,"Baytown, Texas Goose Creek Memorial HS",,,https://mvsusports.com/sports/womens-soccer/roster/gloria-martinez/3465
-432,Mississippi Val. Devilettes,2023,I,32,Liana Bryant,F,"5'5""","5'5"" Fr.",,"Grand Junction, Colorado Central HS",,,https://mvsusports.com/sports/womens-soccer/roster/liana-bryant/3466
-432,Mississippi Val. Devilettes,2023,I,33,Pryce Freeman,M,"5'10""","5'10"" Fr.",,"Atlanta, Georgia Charles R. Drew Charter HS",,,https://mvsusports.com/sports/womens-soccer/roster/pryce-freeman/3467
-432,Mississippi Val. Devilettes,2023,I,,Kayleigh Lambrechts,,,,,,,,https://mvsusports.com/sports/womens-soccer/roster/coaches/kayleigh-lambrechts/498
-432,Mississippi Val. Devilettes,2023,I,,Vitoria Balieiro,,,,,,,,https://mvsusports.com/sports/womens-soccer/roster/staff/vitoria-balieiro/7
+432,Mississippi Val. Devilettes,2023,I,00,Sydney Whitten,GK,"5'9""",Freshman,,"Richmond, Texas",Travis HS,,https://mvsusports.com/sports/womens-soccer/roster/sydney-whitten/3469
+432,Mississippi Val. Devilettes,2023,I,2,Bailee Washington,D,"5'6""",Sophomore,,"Helena, Alabama",Helena HS,,https://mvsusports.com/sports/womens-soccer/roster/bailee-washington/3453
+432,Mississippi Val. Devilettes,2023,I,3,Valeria Abaga,D,"5'7""",Junior,,"Klein, Texas",Klein HS,Paris JC,https://mvsusports.com/sports/womens-soccer/roster/valeria-abaga/3454
+432,Mississippi Val. Devilettes,2023,I,4,Kennedy Coles,D,"5'7""",Freshman,,"Maricopa, Arizona",Maricopa HS,,https://mvsusports.com/sports/womens-soccer/roster/kennedy-coles/3455
+432,Mississippi Val. Devilettes,2023,I,5,Gianna Flores,D,"5'2""",Freshman,,"San Antonio, Texas",John F. Kennedy HS,,https://mvsusports.com/sports/womens-soccer/roster/gianna-flores/3456
+432,Mississippi Val. Devilettes,2023,I,6,Jaslyn Sanders,F,"5'4""",Freshman,,"Aurora, Colorado",Smoky Hill HS,,https://mvsusports.com/sports/womens-soccer/roster/jaslyn-sanders/3457
+432,Mississippi Val. Devilettes,2023,I,7,Brooke Edyvane,F,"5'7""",Sophomore,,"Portsmouth, England",Mayville HS,,https://mvsusports.com/sports/womens-soccer/roster/brooke-edyvane/3448
+432,Mississippi Val. Devilettes,2023,I,8,Malefo Kgotlelelo,F,"5'6""",Junior,,"Gauteng, South Africa",Ekangala Comprehensive HS,,https://mvsusports.com/sports/womens-soccer/roster/malefo-kgotlelelo/3450
+432,Mississippi Val. Devilettes,2023,I,9,Olujede Bridgewater,F,"5'11""",Sophomore,,"Basseterre, St. Kitts & Nevis",Basseterre HS,,https://mvsusports.com/sports/womens-soccer/roster/olujede-bridgewater/3447
+432,Mississippi Val. Devilettes,2023,I,10,Raheal Aka-Ety,M,"5'5""",Graduate,,"Bolgatanga, Ghana",Bolgatanga HS,Arizona Western CC,https://mvsusports.com/sports/womens-soccer/roster/raheal-aka-ety/3446
+432,Mississippi Val. Devilettes,2023,I,11,Jacquelline Kambere,F,"5'7""",Junior,,"Melbourne, Australia",Bishop Druitt HS,Otero JC,https://mvsusports.com/sports/womens-soccer/roster/jacquelline-kambere/3458
+432,Mississippi Val. Devilettes,2023,I,12,Empress Tembo-Jackson,D,"5'1""",Freshman,,"Houston, Texas",Langham Creek HS,,https://mvsusports.com/sports/womens-soccer/roster/empress-tembo-jackson/3459
+432,Mississippi Val. Devilettes,2023,I,13,Valerie Greer,M,"5'5""",Junior,,"Joshua, Texas",Joshua HS,Louisiana Christian,https://mvsusports.com/sports/womens-soccer/roster/valerie-greer/3460
+432,Mississippi Val. Devilettes,2023,I,14,Mikaela Basquez,F,"5'6""",Freshman,,"Baytown, Texas",Ross S. Sterling HS,,https://mvsusports.com/sports/womens-soccer/roster/mikaela-basquez/3461
+432,Mississippi Val. Devilettes,2023,I,15,Zulema Salome,D,"5'5""",Junior,,"San Juan, Puerto Rico",Colegio Santa Gema HS,Puerto Rico,https://mvsusports.com/sports/womens-soccer/roster/zulema-salome/3452
+432,Mississippi Val. Devilettes,2023,I,19,Abigail Vanasco,D,"5'6""",Freshman,,"Tampa, Florida",Land O’Lakes HS,,https://mvsusports.com/sports/womens-soccer/roster/abigail-vanasco/3462
+432,Mississippi Val. Devilettes,2023,I,21,Alexandra Shimasaki,M,"5'4""",Junior,,"Redlands, California",Fletcher HS,Southwest Mississippi CC,https://mvsusports.com/sports/womens-soccer/roster/alexandra-shimasaki/3463
+432,Mississippi Val. Devilettes,2023,I,22,Ludesha Reynolds,GK,"5'7""",Sophomore,,"Georgetown, Guyana",Saint Joseph HS,,https://mvsusports.com/sports/womens-soccer/roster/ludesha-reynolds/3451
+432,Mississippi Val. Devilettes,2023,I,23,Genesis Hernandez,M,"5'5""",Freshman,,"Spring, Texas",Legacy School of Sports & Science HS,,https://mvsusports.com/sports/womens-soccer/roster/genesis-hernandez/3464
+432,Mississippi Val. Devilettes,2023,I,30,Gloria Martinez,M,"5'5""",Freshman,,"Baytown, Texas",Goose Creek Memorial HS,,https://mvsusports.com/sports/womens-soccer/roster/gloria-martinez/3465
+432,Mississippi Val. Devilettes,2023,I,32,Liana Bryant,F,"5'5""",Freshman,,"Grand Junction, Colorado",Central HS,,https://mvsusports.com/sports/womens-soccer/roster/liana-bryant/3466
+432,Mississippi Val. Devilettes,2023,I,33,Pryce Freeman,M,"5'10""",Freshman,,"Atlanta, Georgia",Charles R. Drew Charter HS,,https://mvsusports.com/sports/womens-soccer/roster/pryce-freeman/3467
 669,Missouri St. Bears,2023,I,0,Hayes Fitzgerald,GK,5' 9'',Freshman,,"Overland Park, Kan.",Olathe East High,,https://missouristatebears.com/sports/womens-soccer/roster/hayes-fitzgerald/8223
 669,Missouri St. Bears,2023,I,1,Ella Becker,GK,5' 6'',Redshirt Freshman,,"St. Louis, Mo.",Lindbergh High,,https://missouristatebears.com/sports/womens-soccer/roster/ella-becker/9601
 669,Missouri St. Bears,2023,I,2,Kaeli Benedict,M,5' 4'',Junior,,"Bridgton, Mo.",Pattonville High,,https://missouristatebears.com/sports/womens-soccer/roster/kaeli-benedict/8220
@@ -5114,32 +5127,34 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 726,Navy Midshipmen,2023,I,28,Sophie Ewing,M,"5'9""",Senior,,"Salt Lake City, Utah",Judge Memorial Catholic,,https://navysports.com/sports/womens-soccer/roster/sophie-ewing/24248
 726,Navy Midshipmen,2023,I,29,Cadence Tordai,GK,"5'7""",Freshman,,"San Diego, Calif.",Mission Hills,,https://navysports.com/sports/womens-soccer/roster/cadence-tordai/24870
 726,Navy Midshipmen,2023,I,31,Emma Frommelt,F,"5'5""",Junior,,"Edina, Minn.",Edina,,https://navysports.com/sports/womens-soccer/roster/emma-frommelt/24249
-463,Nebraska Huskers,2023,I,0,Avery Gillahan,GK,5-11,Senior,,"Strongsville, Ohio",Strongsville High School,,https://huskers.com/sports/soccer/roster/player/avery-gillahan
-463,Nebraska Huskers,2023,I,1,Ava Makovicka,F,5-8,Junior,,"Gretna, Neb.",Gretna,,https://huskers.com/sports/soccer/roster/player/ava-makovicka
-463,Nebraska Huskers,2023,I,4,Karli Williams,M,5-10,Sophomore,,"Gretna, Neb.",Gretna East,,https://huskers.com/sports/soccer/roster/player/karli-williams
-463,Nebraska Huskers,2023,I,5,Ella Guyott,M,5-5,Senior,,"Papillion, Neb.",Papillion La Vista,,https://huskers.com/sports/soccer/roster/player/ella-guyott
-463,Nebraska Huskers,2023,I,6,Sadie Sant,M,5-3,Sophomore,,"Overland Park, Kan.",Blue Valley Southwest,,https://huskers.com/sports/soccer/roster/player/sadie-sant
-463,Nebraska Huskers,2023,I,7,Emma Reda,M,5-6,Freshman,,"Toronto, Ontario, Canada",Holy Cross Catholic Academy,,https://huskers.com/sports/soccer/roster/player/emma-reda
-463,Nebraska Huskers,2023,I,8,Reese Borer,D,5-6,Senior,,"Lincoln, Neb.",Norris,,https://huskers.com/sports/soccer/roster/player/reese-borer
-463,Nebraska Huskers,2023,I,9,Alessandra Geraneo,M,5-4,Sophomore,,"Markham, Ontario, Canada",Bill Crothers Secondary,,https://huskers.com/sports/soccer/roster/player/alessandra-geraneo
-463,Nebraska Huskers,2023,I,10,Emma Donnelly,D,5-6,Freshman,,"Toronto, Ontario, Canada",Bill Crothers Secondary,,https://huskers.com/sports/soccer/roster/player/emma-donnelly
-463,Nebraska Huskers,2023,I,11,Maggie Drozda,F,5-5,Freshman,,"St. Louis, Mo.",St. Joseph's Academy,,https://huskers.com/sports/soccer/roster/player/maggie-drozda
-463,Nebraska Huskers,2023,I,12,Rin Sato,M,5-3,Fifth Year,,"Asaka-Shi, Japan",Barton CC/Sakuchosei,,https://huskers.com/sports/soccer/roster/player/rin-sato
-463,Nebraska Huskers,2023,I,14,Paige Miller,F,5-5,Freshman,,"Elkhorn, Neb.",Marian High School,,https://huskers.com/sports/soccer/roster/player/paige-miller
-463,Nebraska Huskers,2023,I,15,Alexa Gobel,GK,6-0,Junior,,"Lincoln, Neb.",Lincoln Southwest,,https://huskers.com/sports/soccer/roster/player/alexa-gobel
-463,Nebraska Huskers,2023,I,17,Jo Sees,D,5-7,Senior,,"Highlands Ranch, Colo.",Valor Christian,,https://huskers.com/sports/soccer/roster/player/jo-sees
-463,Nebraska Huskers,2023,I,18,Reese Snowden,D,5-7,Junior,,"Manhattan, Kan.",Manhattan,,https://huskers.com/sports/soccer/roster/player/reese-snowden
-463,Nebraska Huskers,2023,I,20,Emma Prososki,M,5-7,Senior,,"Omaha, Neb.",Marian,,https://huskers.com/sports/soccer/roster/player/emma-prososki
-463,Nebraska Huskers,2023,I,21,Isabel Kiser,M,5-4,Freshman,,"Lincoln, Neb.",Lincoln Southwest,,https://huskers.com/sports/soccer/roster/player/isabel-kiser
-463,Nebraska Huskers,2023,I,22,Carson Bohonek,F,5-4,Sophomore,,"Bettendorf, Iowa",Bettendorf,,https://huskers.com/sports/soccer/roster/player/carson-bohonek
-463,Nebraska Huskers,2023,I,24,Maddy Osborn,GK,6-0,Junior,,"Elkhorn, Wis.",Elkhorn Area,,https://huskers.com/sports/soccer/roster/player/maddy-osborn
-463,Nebraska Huskers,2023,I,25,Ella Rudney,M,5-6,Senior,,"Grand Island, N.Y.",Grand Island Senior,,https://huskers.com/sports/soccer/roster/player/ella-rudney
-463,Nebraska Huskers,2023,I,26,Addison Jones,M,5-8,Freshman,,"St. Charles, Mo.",Francis Howell North,,https://huskers.com/sports/soccer/roster/player/addison-jones
-463,Nebraska Huskers,2023,I,27,Nathalie Lewis,F,5-8,Senior,,"Queen Creek, Ariz.",Casteel High School,,https://huskers.com/sports/soccer/roster/player/nathalie-lewis
-463,Nebraska Huskers,2023,I,29,Kayma Carpenter,F,5-4,Senior,,"Lincoln, Neb.",Lincoln East,,https://huskers.com/sports/soccer/roster/player/kayma-carpenter
-463,Nebraska Huskers,2023,I,33,Mia Cairone,F,5-9,Sophomore,,"Newtown, Pa.",Council Rock North,,https://huskers.com/sports/soccer/roster/player/mia-cairone
-463,Nebraska Huskers,2023,I,55,Kate Eggett,F,5-8,Freshman,,"Lincoln, Neb.",Lincoln East,,https://huskers.com/sports/soccer/roster/player/kate-eggett
-463,Nebraska Huskers,2023,I,98,Charlie Wistrom,F,5-6,Sophomore,,"Springfield, Mo.",Glendale,,https://huskers.com/sports/soccer/roster/player/charlie-wistrom
+463,Nebraska Huskers,2023,I,00,Cece Villa,GK,5-10,Sophomore,,"Altoona, Iowa",Dowling Catholic,,https://huskers.com/sports/soccer/roster/season/2023/player/cece-villa
+463,Nebraska Huskers,2023,I,1,Ava Makovicka,M,5-8,Freshman,,"Gretna, Neb.",Gretna,,https://huskers.com/sports/soccer/roster/season/2023/player/ava-makovicka
+463,Nebraska Huskers,2023,I,2,Haley Peterson,M,5-6,Junior,,"Lincoln, Neb.",Lincoln East,,https://huskers.com/sports/soccer/roster/season/2023/player/haley-peterson
+463,Nebraska Huskers,2023,I,4,Nicola Hauk,D,5-7,Senior,,"Heidelberg, Germany",Delta State/Kurfurst-Friedrich,,https://huskers.com/sports/soccer/roster/season/2023/player/nicola-hauk
+463,Nebraska Huskers,2023,I,5,Ella Guyott,D,5-5,Redshirt Freshman,,"Papillion, Neb.",Papillion La Vista,,https://huskers.com/sports/soccer/roster/season/2023/player/ella-guyott
+463,Nebraska Huskers,2023,I,6,Abbey Schwarz,F,5-5,Junior,,"Bennington, Neb.",Roncalli Catholic,,https://huskers.com/sports/soccer/roster/season/2023/player/abbey-schwarz
+463,Nebraska Huskers,2023,I,7,Reagan Raabe,M,5-5,Senior,,"Omaha, Neb.",Millard West,,https://huskers.com/sports/soccer/roster/season/2023/player/reagan-raabe
+463,Nebraska Huskers,2023,I,8,Reese Borer,D,5-6,Freshman,,"Lincoln, Neb.",Norris,,https://huskers.com/sports/soccer/roster/season/2023/player/reese-borer
+463,Nebraska Huskers,2023,I,9,Eleanor Dale,F,5-7,Senior,,"Billingham, England",,,https://huskers.com/sports/soccer/roster/season/2023/player/eleanor-dale
+463,Nebraska Huskers,2023,I,10,Florence Belzile,M,5-8,Junior,,"Montreal, Quebec, Canada",Bill Crothers Secondary School,,https://huskers.com/sports/soccer/roster/season/2023/player/florence-belzile
+463,Nebraska Huskers,2023,I,11,Sadie Waite,M,5-5,Sophomore,,"St. Thomas, Ontario, Canada",Parkside Collegiate Institute,,https://huskers.com/sports/soccer/roster/season/2023/player/sadie-waite
+463,Nebraska Huskers,2023,I,15,Alexa Gobel,GK,6-0,Freshman,,"Lincoln, Neb.",Lincoln Southwest,,https://huskers.com/sports/soccer/roster/season/2023/player/alexa-gobel
+463,Nebraska Huskers,2023,I,16,Audra Clark,D,5-5,Senior,,"San Antonio, Texas",Medina Valley,,https://huskers.com/sports/soccer/roster/season/2023/player/audra-clark
+463,Nebraska Huskers,2023,I,17,Marissa Popoola,D,5-6,Senior,,"Overland Park, Kan.",Blue Valley West,,https://huskers.com/sports/soccer/roster/season/2023/player/marissa-popoola
+463,Nebraska Huskers,2023,I,19,Samantha Corrie,D,5-7,Freshman,,"Winchester, England",Peter Symonds College,,https://huskers.com/sports/soccer/roster/season/2023/player/samantha-corrie
+463,Nebraska Huskers,2023,I,20,Emma Prososki,M,5-7,Sophomore,,"Omaha, Neb.",Marian,,https://huskers.com/sports/soccer/roster/season/2023/player/emma-prososki
+463,Nebraska Huskers,2023,I,21,Lauryn Anglim,D,5-7,Sophomore,,"La Vista, Neb.",Papillion-La Vista,,https://huskers.com/sports/soccer/roster/season/2023/player/lauryn-anglim
+463,Nebraska Huskers,2023,I,22,Abby Vacek,F,5-4,Redshirt Freshman,,"Lincoln, Neb.",Lincoln Pius X,,https://huskers.com/sports/soccer/roster/season/2023/player/abby-vacek
+463,Nebraska Huskers,2023,I,23,Gwen Lane,D,5-7,Senior,,"Lincoln, Neb.",Southwest,,https://huskers.com/sports/soccer/roster/season/2023/player/gwen-lane
+463,Nebraska Huskers,2023,I,25,Ella Rudney,M,5-6,Freshman,,"Grand Island, N.Y.",Grand Island Senior,,https://huskers.com/sports/soccer/roster/season/2023/player/ella-rudney
+463,Nebraska Huskers,2023,I,29,Kayma Carpenter,F,5-4,Freshman,,"Lincoln, Neb.",Lincoln East,,https://huskers.com/sports/soccer/roster/season/2023/player/kayma-carpenter
+463,Nebraska Huskers,2023,I,34,Allie Napora,M,5-5,Redshirt Sophomore,,"Papillion, Neb.",Papillion La-Vista South,,https://huskers.com/sports/soccer/roster/season/2023/player/allison-napora
+463,Nebraska Huskers,2023,I,37,Jordan Zade,D,5-5,Junior,,"Olathe, Kan.",De Soto,,https://huskers.com/sports/soccer/roster/season/2023/player/jordan-zade
+463,Nebraska Huskers,2023,I,42,Sarah Weber,M,5-6,Junior,,"Gretna, Neb.",Gretna,,https://huskers.com/sports/soccer/roster/season/2023/player/sarah-weber
+463,Nebraska Huskers,2023,I,44,Lauren Buzzell,D,5-7,Redshirt Freshman,,"St. Francis, Minn.",St. Francis,,https://huskers.com/sports/soccer/roster/season/2023/player/lauren-buzzell
+463,Nebraska Huskers,2023,I,48,Maggie Altman,F,5-8,Junior,,"San Francisco, Calif.",Sacred Heart Cathedral Prep,,https://huskers.com/sports/soccer/roster/season/2023/player/maggie-altman
+463,Nebraska Huskers,2023,I,74,Briley Hill,D,5-8,Sophomore,,"Lincoln, Neb.",Lincoln East,,https://huskers.com/sports/soccer/roster/season/2023/player/briley-hill
+463,Nebraska Huskers,2023,I,91,Sami Hauk,GK,5-11,Senior,,"Argyle, Texas",Arizona/Denton Guyer,,https://huskers.com/sports/soccer/roster/season/2023/player/sami-hauk
 466,Nevada Wolf Pack,2023,I,00,Alyssa Szarlacki,GK,"5'8""",Redshirt Freshman,,"San Jose, Calif.",Pioneer HS,,https://nevadawolfpack.com/sports/womens-soccer/roster/alyssa-szarlacki/10210
 466,Nevada Wolf Pack,2023,I,2,Natalie Borba,D,"5'2""",Sophomore,,"Chula Vista, Calif.",Eastlake HS,,https://nevadawolfpack.com/sports/womens-soccer/roster/natalie-borba/10194
 466,Nevada Wolf Pack,2023,I,3,Emily Rich,F,"5'5""",Junior,,"Coarsegold, Calif.",Yosemite HS,,https://nevadawolfpack.com/sports/womens-soccer/roster/emily-rich/10206
@@ -5663,34 +5678,64 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 508,Northwestern St. Lady Demons,2023,I,26,Isabella Ruggiano,F,"5'5""",Junior,,"Indialantic, Fla.",Melbourne HS,,https://nsudemons.com/sports/womens-soccer/roster/isabella-ruggiano/9206
 508,Northwestern St. Lady Demons,2023,I,27,Riley Stern,M,"5'11""",Redshirt Freshman,,"Fort Worth, Texas",Timber Creek HS,,https://nsudemons.com/sports/womens-soccer/roster/riley-stern/9177
 508,Northwestern St. Lady Demons,2023,I,28,Julia Pinho Magno,M,"5'5""",Freshman,,"Lakewood Ranch, Fla.",Lakewood Ranch HS,,https://nsudemons.com/sports/womens-soccer/roster/julia-pinho-magno/9183
-509,Northwestern Wildcats,2023,I,0,Nyamma Nelson,GK,5-11,Sophomore,,"West Linn, Ore.",West Linn,,https://nusports.com/sports/womens-soccer/roster/player/nyamma-nelson
-509,Northwestern Wildcats,2023,I,1,Kadance Radwanski Balogh,GK,5-9,First-Year,,"Brighton, Mich.",Brighton,,https://nusports.com/sports/womens-soccer/roster/player/kadance-radwanski-balogh
-509,Northwestern Wildcats,2023,I,2,Liz Cardwell,F,5-8,Sophomore,,"Joliet, Ill.",Joliet Catholic Academy,,https://nusports.com/sports/womens-soccer/roster/player/liz-cardwell
-509,Northwestern Wildcats,2023,I,3,Maddie Finnerty,D,5-7,Senior,,"San Clemente, Calif.",San Clemente,,https://nusports.com/sports/womens-soccer/roster/player/maddie-finnerty
-509,Northwestern Wildcats,2023,I,4,Camryn Freeman,M,5-8,First-Year,,"Lancaster, Calif.",Paraclete,,https://nusports.com/sports/womens-soccer/roster/player/camryn-freeman
-509,Northwestern Wildcats,2023,I,5,Quinn Erim,F,5-8,Sophomore,,"Nashville, Tenn.",The Harpeth Hall School,,https://nusports.com/sports/womens-soccer/roster/player/quinn-erim
-509,Northwestern Wildcats,2023,I,6,Keira Kemmerley,M,5-7,Sophomore,,"Berwyn, Pa.",Conestoga,,https://nusports.com/sports/womens-soccer/roster/player/keira-kemmerley
-509,Northwestern Wildcats,2023,I,7,Mary Stroebel,F,5-8,Junior,,"Cedarburg, Wis.",Cedarburg,,https://nusports.com/sports/womens-soccer/roster/player/mary-stroebel
-509,Northwestern Wildcats,2023,I,8,Kayla Kamdem,F,5-10,First-Year,,"Montréal, Québec",Collège de Montréal,,https://nusports.com/sports/womens-soccer/roster/player/kayla-kamdem
-509,Northwestern Wildcats,2023,I,9,Audrey Alberts,D,5-9,Sophomore,,"Highland Park, Ill.",Highland Park,,https://nusports.com/sports/womens-soccer/roster/player/audrey-alberts
-509,Northwestern Wildcats,2023,I,10,Megan Norkett,F,5-8,Senior,,"Naperville, Ill.",Naperville Central,,https://nusports.com/sports/womens-soccer/roster/player/megan-norkett
-509,Northwestern Wildcats,2023,I,11,Keira Wagner,F,5-5,Senior,,"Redondo Beach, Calif.",Redondo Union,,https://nusports.com/sports/womens-soccer/roster/player/keira-wagner
-509,Northwestern Wildcats,2023,I,12,Amber Weaver,D,5-6,First-Year,,"Ann Arbor, Mich.",Pioneer,,https://nusports.com/sports/womens-soccer/roster/player/amber-weaver
-509,Northwestern Wildcats,2023,I,13,Elle Phillips,M,5-6,First-Year,,"Clarkston, Mich.",Clarkston,,https://nusports.com/sports/womens-soccer/roster/player/elle-phillips
-509,Northwestern Wildcats,2023,I,14,Naomi Lofthouse,D,5-7,First-Year,,"Ottawa, Ontario",John McCrae,,https://nusports.com/sports/womens-soccer/roster/player/naomi-lofthouse
-509,Northwestern Wildcats,2023,I,15,Alex Fallon,M,5-7,Junior,,"Atlanta, Ga.",The Westminster Schools,,https://nusports.com/sports/womens-soccer/roster/player/alex-fallon
-509,Northwestern Wildcats,2023,I,16,Selma Sol Sigurjonsdottir,D,5-11,Sophomore,,"Hafnarfjordur, Iceland",Verzlunarskóli Íslands,,https://nusports.com/sports/womens-soccer/roster/player/selma-sol-sigurjonsdottir
-509,Northwestern Wildcats,2023,I,17,Presley Nevadomsky,M,5-7,Senior,,"Arcadia, Calif.",Flintridge Preparatory,,https://nusports.com/sports/womens-soccer/roster/player/presley-nevadomsky
-509,Northwestern Wildcats,2023,I,18,Holland Carey,M,5-6,Senior,,"Scottsdale, Ariz.",Xavier College Preparatory,,https://nusports.com/sports/womens-soccer/roster/player/holland-carey
-509,Northwestern Wildcats,2023,I,20,Kennedy Roesch,F,5-7,Junior,,"San Diego, Calif.",Patrick Henry,,https://nusports.com/sports/womens-soccer/roster/player/kennedy-roesch
-509,Northwestern Wildcats,2023,I,21,Kate Hennen,D,5-3,Junior,,"Rumson, N.J.",Rumson-Fair Haven,,https://nusports.com/sports/womens-soccer/roster/player/kate-hennen
-509,Northwestern Wildcats,2023,I,22,Olivia Elliott,D,5-8,Junior,,"Santa Rosa, Calif.",Sonoma Academy,,https://nusports.com/sports/womens-soccer/roster/player/olivia-elliott
-509,Northwestern Wildcats,2023,I,24,Gwen Zimmerman,D,5-8,First-Year,,"Palatine, Ill.",Fremd,,https://nusports.com/sports/womens-soccer/roster/player/gwen-zimmerman
-509,Northwestern Wildcats,2023,I,29,Gabby Anderson,D,5-6,Sophomore,,"San Diego, Calif.",The Bishop's School,,https://nusports.com/sports/womens-soccer/roster/player/gabby-anderson
-509,Northwestern Wildcats,2023,I,30,CJ Roy,GK,5-10,Senior,,"Washington, D.C.",Maret School,,https://nusports.com/sports/womens-soccer/roster/player/cj-roy
-509,Northwestern Wildcats,2023,I,34,Ava Goodin,M,5-6,Junior,,"Collierville, Tenn.",Collierville,,https://nusports.com/sports/womens-soccer/roster/player/ava-goodin
-509,Northwestern Wildcats,2023,I,35,Sarah O'Donnell,F,5-6,Senior,,"Ashburn, Va.",Riverside,,https://nusports.com/sports/womens-soccer/roster/player/sarah-odonnell
+509,Northwestern Wildcats,2023,I,0,Gina Muzi,GK,5′9″,Graduate,,"Waukesha, Wis.",Kettle Moraine High School,St. John's,https://nusports.com/sports/womens-soccer/roster/season/2023/player/gina-muzi
+509,Northwestern Wildcats,2023,I,1,Reiley Fitzpatrick,GK,5′10″,Sophomore,,"Ashburn, Va.",Independence HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/reiley-fitzpatrick
+509,Northwestern Wildcats,2023,I,2,Bridget Mitchell,F,5′5″,Senior,,"Lake Forest, Ill.",Lake Forest HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/bridget-mitchell
+509,Northwestern Wildcats,2023,I,3,Maddie Finnerty,D,5′7″,Freshman,,"San Clemente, Calif.",San Clemente,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/maddie-finnerty
+509,Northwestern Wildcats,2023,I,4,Hayley Newman,F,5′2″,Sophomore,,"Old Tappan, N.J.",Northern Valley Regional HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/hayley-newman
+509,Northwestern Wildcats,2023,I,5,Jaelyn Eisenhart,D,5′3″,Graduate,,"Las Vegas, Nev.",Coronado HS,USC,https://nusports.com/sports/womens-soccer/roster/season/2023/player/jaelyn-eisenhart
+509,Northwestern Wildcats,2023,I,6,Nicole Doucette,D,5′5″,Senior,,"Lake Bluff, Ill.",Lake Forest HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/nicole-doucette
+509,Northwestern Wildcats,2023,I,7,Aurea del Carmen,F,5′5″,Graduate,,"Gilroy, Calif.",Christopher HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/aurea-del-carmen
+509,Northwestern Wildcats,2023,I,8,Josie Aulicino,M,5′3″,Senior,,"Northville, Mich.",South Lyon East HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/josie-aulicino
+509,Northwestern Wildcats,2023,I,9,Gabriella Grust,M,5′3″,Junior,,"San Diego, Calif.",Torrey Pines HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/gabriella-grust
+509,Northwestern Wildcats,2023,I,10,Megan Norkett,F,5′8″,Freshman,,"Naperville, Ill.",Naperville Central,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/megan-norkett
+509,Northwestern Wildcats,2023,I,11,Keira Wagner,D,5′5″,Freshman,,"Redondo Beach, Calif.",Redondo Union,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/keira-wagner
+509,Northwestern Wildcats,2023,I,12,Kelsey Kwon,M,5′3″,Junior,,"Redmond, Wash.",Eastlake HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/kelsey-kwon
+509,Northwestern Wildcats,2023,I,13,Caterina Regazzoni,M,5′10″,Sophomore,,"Zurich, Switzerland",Kantonsschule Rämibühl K&S,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/caterina-regazzoni
+509,Northwestern Wildcats,2023,I,14,Alisha Ware,M,5′6″,Sophomore,,"Portsmouth, United Kingdom",Purbrook Park School,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/alisha-ware
+509,Northwestern Wildcats,2023,I,16,Emma Phillips,D,5′11″,Junior,,"Munster, Indiana",Munster HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/emma-phillips
+509,Northwestern Wildcats,2023,I,17,Presley Nevadomsky,M,5′6″,Freshman,,"Arcadia, Calif.",Flintridge Preparatory,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/presley-nevadomsky
+509,Northwestern Wildcats,2023,I,18,Holland Carey,M,5′6″,Freshman,,"Scottsdale, Ariz.",Xavier College Preparatory,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/holland-carey
+509,Northwestern Wildcats,2023,I,19,Ramira Ambrose,D,5′4″,Sophomore,,"Plymouth, Minn.",Wayzata HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/ramira-ambrose
+509,Northwestern Wildcats,2023,I,23,Ingrid Falls,F,5′7″,Senior,,"Lake Forest, Ill.",Lake Forest,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/ingrid-falls
+509,Northwestern Wildcats,2023,I,24,Ella Hase,F,5′5″,Senior,,"Orland Park, Ill.",Carl Sandburg HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/ella-hase
+509,Northwestern Wildcats,2023,I,26,Brooke Miller,D,5′6″,Sophomore,,"Naperville, Ill.",Neuqua Valley,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/brooke-miller
+509,Northwestern Wildcats,2023,I,27,Sydney Panek,M,5′6″,Senior,,"Mahtomedi, Minn.",Mahtomedi HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/sydney-panek
+509,Northwestern Wildcats,2023,I,28,Charis Toney,D,5′4″,Sophomore,,"Mountain View, Calif.",Mountain View HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/charis-toney
+509,Northwestern Wildcats,2023,I,29,Danika Austin,D,5′4″,Graduate,,"Jenison, Mich.",Jenison HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/danika-austin
+509,Northwestern Wildcats,2023,I,30,CJ Roy,GK,5′10″,Freshman,,"Washington, D.C.",Maret School,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/cj-roy
+509,Northwestern Wildcats,2023,I,32,Elyse DeSchryver,F,5′5″,Senior,,"Ada, Mich.",Forest Hills Northern HS,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/elyse-deschryver
+509,Northwestern Wildcats,2023,I,34,Meg Boade,M,5′8″,Senior,,"Lone Tree, Colo.",Valor Christian,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/meg-boade
+509,Northwestern Wildcats,2023,I,35,Sarah O'Donnell,M,5′6″,Freshman,,"Ashburn, Va.",Riverside,,https://nusports.com/sports/womens-soccer/roster/season/2023/player/sarah-odonnell
 513,Notre Dame Fighting Irish,2023,I,0,Jackie Hollomon,GK,5-10,Freshman,,"Seattle, WA",Bishop Blanchet,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/jackie-hollomon
+513,Notre Dame Fighting Irish,2023,I,1,Atlee Olofson,GK,5-8,Freshman,,"Austin, TX",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/atlee-olofson
+513,Notre Dame Fighting Irish,2023,I,2,Clare Logan,D,5-9,Freshman,,"Vancouver, British Columbia, Canada",Burnaby Central Secondary,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/clare-logan
+513,Notre Dame Fighting Irish,2023,I,3,Maddie Mercado,F/D,5-8,Graduate,,"San Diego, CA",Cathedral Catholic,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/madison-mercado
+513,Notre Dame Fighting Irish,2023,I,4,Leah Klenke,M,5-10,Sophomore,,"Houston, TX",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/leah-klenke
+513,Notre Dame Fighting Irish,2023,I,5,Ellie Ospeck,F/D,5-4,Senior,,"Danville, CA",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/ellie-ospeck
+513,Notre Dame Fighting Irish,2023,I,6,Paige Buchner,F/D,5-6,Freshman,,"Rancho Santa Fe, CA",Cathedral Catholic,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/paige-buchner
+513,Notre Dame Fighting Irish,2023,I,7,Kiki Van Zanten,M,5-6,Graduate,,"Buffalo Grove, IL",Stevenson,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/kalyssa-van-zanten
+513,Notre Dame Fighting Irish,2023,I,8,KJ Ronan,D,5-8,Junior,,"Carlsbad, CA",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/kaylie-ronan
+513,Notre Dame Fighting Irish,2023,I,9,Charlie Codd,F/D,5-6,Freshman,,"Waco, TX",Solar SC,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/charlie-codd
+513,Notre Dame Fighting Irish,2023,I,10,Erin Hohnstein,M,5-7,Graduate,,"Broomfield, CO",Legacy,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/erin-hohnstein
+513,Notre Dame Fighting Irish,2023,I,11,Sophia Fisher,M,5-8,Junior,,"Scottsdale, AZ",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/sophia-fisher
+513,Notre Dame Fighting Irish,2023,I,12,Kiki Turner,M,5-5,Sophomore,,"Scottsdale, AZ",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/kiki-turner
+513,Notre Dame Fighting Irish,2023,I,13,Laney Matriano,M,5-7,Sophomore,,"Willoughby, OH",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/laney-matriano
+513,Notre Dame Fighting Irish,2023,I,15,Morgan Roy,M,5-8,Freshman,,"Commerce, MI",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/morgan-roy
+513,Notre Dame Fighting Irish,2023,I,16,Meg Mrowicki,F/D,5-10,Freshman,,"Arlington Heights, IL",John Hersey High,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/meg-mrowicki
+513,Notre Dame Fighting Irish,2023,I,17,Audrey Weiss,M,5-3,Graduate,,"Greenwood Village, CO",Arapahoe HS,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/audrey-weiss
+513,Notre Dame Fighting Irish,2023,I,18,Berkley Mensik,M,5-5,Sophomore,,"Algonquin, IL",,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/berkley-mensik
+513,Notre Dame Fighting Irish,2023,I,19,Eva Gaetino,D,5-11,Senior,,"Dexter, MI",Dexter,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/eva-gaetino
+513,Notre Dame Fighting Irish,2023,I,21,Chayse Ying,M,5-4,Freshman,,"Los Angeles, CA",Flintridge Prep,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/chayse-ying
+513,Notre Dame Fighting Irish,2023,I,22,Tatiana Tagne,D,5-3,Freshman,,"Markham, Ontario, Canada",Bill Crothers Secondary School,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/tatiana-tagne
+513,Notre Dame Fighting Irish,2023,I,23,Bella Leonard,M,5-9,Freshman,,"Phoenix, AZ",Xavier College Prep,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/bella-leonard
+513,Notre Dame Fighting Irish,2023,I,24,Paige Peltier,F/D,5-11,Senior,,"Hastings, MN",Cretin-Derham Hall,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/paige-peltier
+513,Notre Dame Fighting Irish,2023,I,25,Waniya Hudson,D,5-6,Graduate,,"Greece, NY",Greece Athena,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/waniya-hudson
+513,Notre Dame Fighting Irish,2023,I,27,Caroline Gray,D,5-9,Senior,,"Johns Creek, GA",St. Pius X,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/caroline-gray
+513,Notre Dame Fighting Irish,2023,I,28,Eva Wirtz,D,5-10,Senior,,"Atlanta, GA",Marist,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/eva-wirtz
+513,Notre Dame Fighting Irish,2023,I,31,Ashley Naylor,GK,5-11,Senior,,"Manhattan Beach, CA",Mira Costa,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/ashley-naylor
+513,Notre Dame Fighting Irish,2023,I,33,Kaylin Slattery,GK,5-6,Senior,,"Cornelius, NC",Cannon School,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/kaylin-slattery
+513,Notre Dame Fighting Irish,2023,I,34,Kristina Lynch,M,5-7,Graduate,,"Granger, IN",Penn / Florida St,,https://fightingirish.com/sports/wsoc/roster/season/2023-24/player/kristina-lynch
 514,Oakland Golden Grizzlies,2023,I,0,Julia Zangerl,GK,,Freshman,,"Tirol, Austria",Sportandels Akademie,FC Wacker Innsbruck,https://goldengrizzlies.com/sports/womens-soccer/roster/julia-zangerl/10164
 514,Oakland Golden Grizzlies,2023,I,00,Hayley Lindow,GK,,Junior,,"Dearborn, Mich.",Dearborn,Michigan Hawks,https://goldengrizzlies.com/sports/womens-soccer/roster/hayley-lindow/10021
 514,Oakland Golden Grizzlies,2023,I,1,Lauren Perry,GK,,Freshman,,"Rochester Hills, Mich.",Rochester Adams,Nationals,https://goldengrizzlies.com/sports/womens-soccer/roster/lauren-perry/10026
@@ -6401,32 +6446,32 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 199,East Texas A&M Lions,2023,I,26,Kaydence Ramirez,M,"5'8""",Redshirt Freshman,,"Waxahachie, Texas",Waxahachie HS,Alabama,https://lionathletics.com/sports/womens-soccer/roster/kaydence-ramirez/6028
 199,East Texas A&M Lions,2023,I,27,Sloane Denning,D,"5'9""",Freshman,,"Flower Mound, Texas",Marcus HS,,https://lionathletics.com/sports/womens-soccer/roster/sloane-denning/6062
 199,East Texas A&M Lions,2023,I,28,Savannah Powell,F,"5'8""",Junior,,"Arlington, Texas",Martin HS,UTSA,https://lionathletics.com/sports/womens-soccer/roster/savannah-powell/6118
-600,Saint Francis The Red Flash,2023,I,0,Makenzie Van Arsdale,GK,"5'6""",Freshman,,"Washington Crossing, Pa.",Villa Joseph Marie,Nursing,https://sfuathletics.com/sports/womens-soccer/roster/makenzie-van-arsdale/10712
-600,Saint Francis The Red Flash,2023,I,00,Emma Sawich,GK,"5'8""",Junior,,"McMurray, Pa.",Peters Township,Health Science PT,https://sfuathletics.com/sports/womens-soccer/roster/emma-sawich/10705
-600,Saint Francis The Red Flash,2023,I,1,Julianna Marshall,GK,"5'7""",Senior,,"North Versailles, Pa.",Serra Catholic,Physicians Assistant Sciences,https://sfuathletics.com/sports/womens-soccer/roster/julianna-marshall/10699
-600,Saint Francis The Red Flash,2023,I,3,Riley Cerqua,D,"5'5""",Freshman,,"Pittsburgh, Pa.",North Allegheny,Physicians Assistant Sciences,https://sfuathletics.com/sports/womens-soccer/roster/riley-cerqua/10713
-600,Saint Francis The Red Flash,2023,I,4,Bella Pesce,D,"5'3""",Junior,,"Hamilton, N.J.",Notre Dame,Criminal Justice/Psychology,https://sfuathletics.com/sports/womens-soccer/roster/bella-pesce/10703
-600,Saint Francis The Red Flash,2023,I,6,Lauren Pyle,F,"5'7""",Junior,,"Lititz, Pa.",Warwick,Early Childhood Education,https://sfuathletics.com/sports/womens-soccer/roster/lauren-pyle/10704
-600,Saint Francis The Red Flash,2023,I,7,Tomke Dziesiaty,D,"5'6""",Junior,,"Tornesch, Germany",Klaus-Groth-Schule Tornesch,Exercise Physiology,https://sfuathletics.com/sports/womens-soccer/roster/tomke-dziesiaty/10693
-600,Saint Francis The Red Flash,2023,I,8,Caterina Schiavo,D,"5'7""",Freshman,,"Sicklerville, N.J.",Winslow Township,Biology,https://sfuathletics.com/sports/womens-soccer/roster/caterina-schiavo/10715
-600,Saint Francis The Red Flash,2023,I,9,Cameron Collins,M,"5'4""",Freshman,,"Pittsburgh, Pa.",Plum,Health Science PA,https://sfuathletics.com/sports/womens-soccer/roster/cameron-collins/10709
-600,Saint Francis The Red Flash,2023,I,10,Aixa Helbringer-Escobar,M,"5'3""",Sophomore,,"Santiago, Chile",,Engineering,https://sfuathletics.com/sports/womens-soccer/roster/aixa-helbringer-escobar/10696
-600,Saint Francis The Red Flash,2023,I,11,Colletta Ozbey,M,"5'7""",Senior,,"Pittsburgh, Pa.",Chartiers Valley,Physicians Assistant Sciences,https://sfuathletics.com/sports/womens-soccer/roster/colletta-ozbey/10701
-600,Saint Francis The Red Flash,2023,I,13,Layla Flores,F,"5'7""",Freshman,,"Clifton, N.J.",Clifton,Criminal Justice,https://sfuathletics.com/sports/womens-soccer/roster/layla-flores/10710
-600,Saint Francis The Red Flash,2023,I,14,Claire Miko,M,"5'3""",Senior,,"Medina, Ohio",Medina,Nursing,https://sfuathletics.com/sports/womens-soccer/roster/claire-miko/10741
-600,Saint Francis The Red Flash,2023,I,15,Daniëlle Goedhart,F,"5'6""",Junior,,"Elten, Netherlands",Ludger College,Exercise Physiology,https://sfuathletics.com/sports/womens-soccer/roster/dani-lle-goedhart/10695
-600,Saint Francis The Red Flash,2023,I,17,Paige Theobald,M,"5'5""",Senior,,"Tinton Falls, N.J.",Red Bank Catholic,Economics,https://sfuathletics.com/sports/womens-soccer/roster/paige-theobald/10708
-600,Saint Francis The Red Flash,2023,I,20,Savannah Schoonmaker,D,"5'10""",Senior,,"State College, Pa.",State College Area,Finance,https://sfuathletics.com/sports/womens-soccer/roster/savannah-schoonmaker/10707
-600,Saint Francis The Red Flash,2023,I,21,Lauren Persichetty,F,"5'4""",Junior,,"Staten Island, N.Y.",Susan E. Wagner,Computer Science,https://sfuathletics.com/sports/womens-soccer/roster/lauren-persichetty/10702
-600,Saint Francis The Red Flash,2023,I,22,Raine Korpics,F,"5'3""",Sophomore,,"Walnutport, Pa.",Northampton Area,Physicians Assistant Sciences,https://sfuathletics.com/sports/womens-soccer/roster/raine-korpics/10698
-600,Saint Francis The Red Flash,2023,I,23,Noa Dorah,F,"5'9""",Senior,,"Takoma Park, Md.",Montgomery Blair,Exercise Physiology,https://sfuathletics.com/sports/womens-soccer/roster/noa-dorah/10692
-600,Saint Francis The Red Flash,2023,I,25,Sophia Filipowski,D,"5'4""",Freshman,,"Hockessin, Del.",Ursuline Academy,Health Science PT,https://sfuathletics.com/sports/womens-soccer/roster/sophia-filipowski/10711
-600,Saint Francis The Red Flash,2023,I,26,Mercedez Paino,F,"5'2""",Freshman,,"Langhorne, Pa.",Neshaminy,Nursing,https://sfuathletics.com/sports/womens-soccer/roster/mercedez-paino/10714
-600,Saint Francis The Red Flash,2023,I,27,Rita Kendziora,F,"4'11""",Junior,,"Duncansville, Pa.",Hollidaysburg Area,Special Education/Early Education,https://sfuathletics.com/sports/womens-soccer/roster/rita-kendziora/10697
-600,Saint Francis The Red Flash,2023,I,28,Rory Schaeffer,D,"5'6""",Senior,,"Buffalo, N.Y.",Buffalo Academy of the Sacred Heart,Health Science PT,https://sfuathletics.com/sports/womens-soccer/roster/rory-schaeffer/10706
-600,Saint Francis The Red Flash,2023,I,29,Casey Breier,F,"5'6""",Sophomore,,"McMurray, Pa.",Peters Township,Marketing/Aviation,https://sfuathletics.com/sports/womens-soccer/roster/casey-breier/10691
-600,Saint Francis The Red Flash,2023,I,31,Averey Black,M,"5'4""",Sophomore,,"Martinsburg, Pa.",Central,Social Work/Psychology,https://sfuathletics.com/sports/womens-soccer/roster/averey-black/10689
-600,Saint Francis The Red Flash,2023,I,99,Sarah McConnon,GK,"5'6""",Senior,,"Springfield, Pa.",Lower Merion Club,Health Science OT/Healthcare Studies,https://sfuathletics.com/sports/womens-soccer/roster/sarah-mcconnon/10700
+600,Saint Francis The Red Flash,2023,I,0,Makenzie Van Arsdale,GK,"5'6""",Freshman,Nursing,"Washington Crossing, Pa.",Villa Joseph Marie,,https://sfuathletics.com/sports/womens-soccer/roster/makenzie-van-arsdale/10712
+600,Saint Francis The Red Flash,2023,I,00,Emma Sawich,GK,"5'8""",Junior,Health Science PT,"McMurray, Pa.",Peters Township,,https://sfuathletics.com/sports/womens-soccer/roster/emma-sawich/10705
+600,Saint Francis The Red Flash,2023,I,1,Julianna Marshall,GK,"5'7""",Senior,Physicians Assistant Sciences,"North Versailles, Pa.",Serra Catholic,,https://sfuathletics.com/sports/womens-soccer/roster/julianna-marshall/10699
+600,Saint Francis The Red Flash,2023,I,3,Riley Cerqua,D,"5'5""",Freshman,Physicians Assistant Sciences,"Pittsburgh, Pa.",North Allegheny,,https://sfuathletics.com/sports/womens-soccer/roster/riley-cerqua/10713
+600,Saint Francis The Red Flash,2023,I,4,Bella Pesce,D,"5'3""",Junior,Criminal Justice/Psychology,"Hamilton, N.J.",Notre Dame,,https://sfuathletics.com/sports/womens-soccer/roster/bella-pesce/10703
+600,Saint Francis The Red Flash,2023,I,6,Lauren Pyle,F,"5'7""",Junior,Early Childhood Education,"Lititz, Pa.",Warwick,,https://sfuathletics.com/sports/womens-soccer/roster/lauren-pyle/10704
+600,Saint Francis The Red Flash,2023,I,7,Tomke Dziesiaty,D,"5'6""",Junior,Exercise Physiology,"Tornesch, Germany",Klaus-Groth-Schule Tornesch,,https://sfuathletics.com/sports/womens-soccer/roster/tomke-dziesiaty/10693
+600,Saint Francis The Red Flash,2023,I,8,Caterina Schiavo,D,"5'7""",Freshman,Biology,"Sicklerville, N.J.",Winslow Township,,https://sfuathletics.com/sports/womens-soccer/roster/caterina-schiavo/10715
+600,Saint Francis The Red Flash,2023,I,9,Cameron Collins,M,"5'4""",Freshman,Health Science PA,"Pittsburgh, Pa.",Plum,,https://sfuathletics.com/sports/womens-soccer/roster/cameron-collins/10709
+600,Saint Francis The Red Flash,2023,I,10,Aixa Helbringer-Escobar,M,"5'3""",Sophomore,Engineering,"Santiago, Chile",,Colo-Colo,https://sfuathletics.com/sports/womens-soccer/roster/aixa-helbringer-escobar/10696
+600,Saint Francis The Red Flash,2023,I,11,Colletta Ozbey,M,"5'7""",Senior,Physicians Assistant Sciences,"Pittsburgh, Pa.",Chartiers Valley,,https://sfuathletics.com/sports/womens-soccer/roster/colletta-ozbey/10701
+600,Saint Francis The Red Flash,2023,I,13,Layla Flores,F,"5'7""",Freshman,Criminal Justice,"Clifton, N.J.",Clifton,,https://sfuathletics.com/sports/womens-soccer/roster/layla-flores/10710
+600,Saint Francis The Red Flash,2023,I,14,Claire Miko,M,"5'3""",Senior,Nursing,"Medina, Ohio",Medina,,https://sfuathletics.com/sports/womens-soccer/roster/claire-miko/10741
+600,Saint Francis The Red Flash,2023,I,15,Daniëlle Goedhart,F,"5'6""",Junior,Exercise Physiology,"Elten, Netherlands",Ludger College,,https://sfuathletics.com/sports/womens-soccer/roster/dani-lle-goedhart/10695
+600,Saint Francis The Red Flash,2023,I,17,Paige Theobald,M,"5'5""",Senior,Economics,"Tinton Falls, N.J.",Red Bank Catholic,,https://sfuathletics.com/sports/womens-soccer/roster/paige-theobald/10708
+600,Saint Francis The Red Flash,2023,I,20,Savannah Schoonmaker,D,"5'10""",Senior,Finance,"State College, Pa.",State College Area,,https://sfuathletics.com/sports/womens-soccer/roster/savannah-schoonmaker/10707
+600,Saint Francis The Red Flash,2023,I,21,Lauren Persichetty,F,"5'4""",Junior,Computer Science,"Staten Island, N.Y.",Susan E. Wagner,,https://sfuathletics.com/sports/womens-soccer/roster/lauren-persichetty/10702
+600,Saint Francis The Red Flash,2023,I,22,Raine Korpics,F,"5'3""",Sophomore,Physicians Assistant Sciences,"Walnutport, Pa.",Northampton Area,,https://sfuathletics.com/sports/womens-soccer/roster/raine-korpics/10698
+600,Saint Francis The Red Flash,2023,I,23,Noa Dorah,F,"5'9""",Senior,Exercise Physiology,"Takoma Park, Md.",Montgomery Blair,,https://sfuathletics.com/sports/womens-soccer/roster/noa-dorah/10692
+600,Saint Francis The Red Flash,2023,I,25,Sophia Filipowski,D,"5'4""",Freshman,Health Science PT,"Hockessin, Del.",Ursuline Academy,,https://sfuathletics.com/sports/womens-soccer/roster/sophia-filipowski/10711
+600,Saint Francis The Red Flash,2023,I,26,Mercedez Paino,F,"5'2""",Freshman,Nursing,"Langhorne, Pa.",Neshaminy,,https://sfuathletics.com/sports/womens-soccer/roster/mercedez-paino/10714
+600,Saint Francis The Red Flash,2023,I,27,Rita Kendziora,F,"4'11""",Junior,Special Education / Early Education,"Duncansville, Pa.",Hollidaysburg Area,,https://sfuathletics.com/sports/womens-soccer/roster/rita-kendziora/10697
+600,Saint Francis The Red Flash,2023,I,28,Rory Schaeffer,D,"5'6""",Senior,Health Science PT,"Buffalo, N.Y.",Buffalo Academy of the Sacred Heart,,https://sfuathletics.com/sports/womens-soccer/roster/rory-schaeffer/10706
+600,Saint Francis The Red Flash,2023,I,29,Casey Breier,F,"5'6""",Sophomore,Marketing/Aviation,"McMurray, Pa.",Peters Township,,https://sfuathletics.com/sports/womens-soccer/roster/casey-breier/10691
+600,Saint Francis The Red Flash,2023,I,31,Averey Black,M,"5'4""",Sophomore,Social Work/Psychology,"Martinsburg, Pa.",Central,,https://sfuathletics.com/sports/womens-soccer/roster/averey-black/10689
+600,Saint Francis The Red Flash,2023,I,99,Sarah McConnon,GK,"5'6""",Senior,Health Science OT/Healthcare Studies,"Springfield, Pa.",Lower Merion Club,,https://sfuathletics.com/sports/womens-soccer/roster/sarah-mcconnon/10700
 563,Radford Highlanders,2023,I,0,Lexi Radvanyi,GK,5' 8'',Freshman,,"Leesburg, Va.",Riverside HS,,https://radfordathletics.com/sports/womens-soccer/roster/lexi-radvanyi/9588
 563,Radford Highlanders,2023,I,1,Jordan Phillips,GK,5' 6'',Junior,,"Lorton, Va.",South County HS,,https://radfordathletics.com/sports/womens-soccer/roster/jordan-phillips/8929
 563,Radford Highlanders,2023,I,2,Ava Kertgate,F,5' 3'',Freshman,,"Stafford, Va.",Colonial Forge HS,,https://radfordathletics.com/sports/womens-soccer/roster/ava-kertgate/9580
@@ -7943,32 +7988,35 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 694,Tennessee Volunteers,2023,I,33,Sydney Hennessey,D,5' 5'',Redshirt Junior,,"Suwanee, Ga.",Lambert,,https://utsports.com/sports/womens-soccer/roster/sydney-hennessey/18893
 694,Tennessee Volunteers,2023,I,37,Kate Runyon,F,5' 10'',Freshman,,"Westminster, Colo.",Jefferson Academy,,https://utsports.com/sports/womens-soccer/roster/kate-runyon/21571
 694,Tennessee Volunteers,2023,I,48,Abby Reisz,GK,5' 9'',Redshirt Freshman,,"Upper Arlington, Ohio",Upper Arlington,,https://utsports.com/sports/womens-soccer/roster/abby-reisz/18900
-697,Texas A&M Aggies,2023,I,1,Makenna August,GK,5-10,Freshman,,"Temecula, Calif.",,,https://12thman.com/sports/soccer/roster/player/makenna-august
-697,Texas A&M Aggies,2023,I,2,Emma Hoang,F,5-4,Sophomore,,"Flower Mound, Texas",,,https://12thman.com/sports/soccer/roster/player/emma-hoang
-697,Texas A&M Aggies,2023,I,3,Morgan Landry,F,5-6,Freshman,,"Frisco, Texas",,,https://12thman.com/sports/soccer/roster/player/morgan-landry
-697,Texas A&M Aggies,2023,I,4,Juliet Haras,D,5-11,Freshman,,"Glendora, Calif.",,,https://12thman.com/sports/soccer/roster/player/juliet-haras
-697,Texas A&M Aggies,2023,I,5,Blake Hughes,D,5-6,Freshman,,"Denver, Colo.",,,https://12thman.com/sports/soccer/roster/player/blake-hughes
-697,Texas A&M Aggies,2023,I,6,Ava Sexton,D,6-0,Freshman,,"Southlake, Texas",,,https://12thman.com/sports/soccer/roster/player/ava-sexton
-697,Texas A&M Aggies,2023,I,7,Brynja Rán Knudsen,M,5-7,Freshman,,"Reykjavik, Iceland",,,https://12thman.com/sports/soccer/roster/player/brynja-knudsen
-697,Texas A&M Aggies,2023,I,8,Kat Campbell,M,5-10,Junior,,"Frisco, Texas",,,https://12thman.com/sports/soccer/roster/player/kat-campbell
-697,Texas A&M Aggies,2023,I,9,Finley Lacher,F,5-7,Freshman,,"Fullerton, Calif.",,,https://12thman.com/sports/soccer/roster/player/finley-lacher
-697,Texas A&M Aggies,2023,I,10,Bella Carapazza,M,5-5,Senior,,"Tarpon Springs, Fla.",,Lipscomb,https://12thman.com/sports/soccer/roster/player/bella-carapazza
-697,Texas A&M Aggies,2023,I,11,Riley Crooks,D,5-9,Sophomore,,"Huntington Beach, Calif.",,,https://12thman.com/sports/soccer/roster/player/riley-crooks
-697,Texas A&M Aggies,2023,I,12,Sydney Fuller,GK,5-11,Junior,,"Keller, Texas",,,https://12thman.com/sports/soccer/roster/player/sydney-fuller
-697,Texas A&M Aggies,2023,I,13,Norah Bell,D,5-8,Sophomore,,"Kamloops, B.C.",,Arizona State,https://12thman.com/sports/soccer/roster/player/norah-bell
-697,Texas A&M Aggies,2023,I,14,Hattie Patterson,D,5-8,Senior,,"Dallas, Texas",,Ole Miss,https://12thman.com/sports/soccer/roster/player/hattie-patterson
-697,Texas A&M Aggies,2023,I,15,Adelaide Paredes,GK,5-8,Junior,,"Newark, N.J.",,Mount St. Mary's/St. Bonaventure,https://12thman.com/sports/soccer/roster/player/adelaide-paredes
-697,Texas A&M Aggies,2023,I,16,Trinity Buchanan,M,5-6,Senior,,"Henderson, Nev.",,UNLV,https://12thman.com/sports/soccer/roster/player/trinity-buchanan
-697,Texas A&M Aggies,2023,I,17,Mia Scranton,D,5-7,Senior,,"Temecula, Calif.",,Cal Baptist,https://12thman.com/sports/soccer/roster/player/mia-scranton
-697,Texas A&M Aggies,2023,I,18,Lucy Landherr,D,6-0,Sophomore,,"Chino Hills, Calif.",,,https://12thman.com/sports/soccer/roster/player/lucy-landherr
-697,Texas A&M Aggies,2023,I,19,Sami Ruiz,M,5-2,Freshman,,"Corona, Calif.",,,https://12thman.com/sports/soccer/roster/player/sami-ruiz
-697,Texas A&M Aggies,2023,I,20,Leah Diaz,F,5-2,Senior,,"Richardson, Texas",,Tulsa,https://12thman.com/sports/soccer/roster/player/leah-diaz
-697,Texas A&M Aggies,2023,I,21,Holly Storer,F,5-6,Sophomore,,"Keller, Texas",,,https://12thman.com/sports/soccer/roster/player/holly-storer
-697,Texas A&M Aggies,2023,I,22,Kieana Smith,F,5-6,Freshman,,"Murrieta, Calif.",,,https://12thman.com/sports/soccer/roster/player/kieana-smith
-697,Texas A&M Aggies,2023,I,23,Ciara Jade Mitchell,F,5-8,Sophomore,,"Vancouver, B.C.",,San Diego State,https://12thman.com/sports/soccer/roster/player/ciara-jade-mitchell
-697,Texas A&M Aggies,2023,I,24,Taylor Jernigan,F,5-7,Senior,,"San Antonio, Texas",,,https://12thman.com/sports/soccer/roster/player/taylor-jernigan
-697,Texas A&M Aggies,2023,I,55,Ireland Churchill,F,5-6,Freshman,,"Eastvale, Calif.",,,https://12thman.com/sports/soccer/roster/player/ireland-churchill
-697,Texas A&M Aggies,2023,I,88,Venla Lindfors,M,5-6,Freshman,,"Espoo, Finland",,,https://12thman.com/sports/soccer/roster/player/venla-lindfors
+697,Texas A&M Aggies,2023,I,0,Kenna Caldwell,GK,6-0,Graduate,,"Lone Tree, Colo.",Rock Canyon High School,,https://12thman.com/sports/soccer/roster/season/2023/player/kenna-caldwell
+697,Texas A&M Aggies,2023,I,1,Jordyn Gunnarson,GK,6-0,Senior,,"Prosper, Texas",Prosper High School,,https://12thman.com/sports/soccer/roster/season/2023/player/jordyn-gunnarson
+697,Texas A&M Aggies,2023,I,2,Kate Colvin,M,5-8,Senior,,"Magnolia, Texas",Magnolia High School,,https://12thman.com/sports/soccer/roster/season/2023/player/kate-colvin
+697,Texas A&M Aggies,2023,I,3,Bella James,D,5-7,Freshman,,"Frisco, Texas",Wakeland High School,,https://12thman.com/sports/soccer/roster/season/2023/player/bella-james
+697,Texas A&M Aggies,2023,I,4,Adysen Armenta,M,5-6,Freshman,,"Spring, Texas",Klein Collins High School,,https://12thman.com/sports/soccer/roster/season/2023/player/adysen-armenta
+697,Texas A&M Aggies,2023,I,5,MaKhiya McDonald,F,5-5,Junior,,"Lancaster, Texas",Coaches Derek Missimo and Adrian Solca,,https://12thman.com/sports/soccer/roster/season/2023/player/makhiya-mcdonald
+697,Texas A&M Aggies,2023,I,6,Andersen Williams,F,5-7,Senior,,"Calgary, Alberta",,,https://12thman.com/sports/soccer/roster/season/2023/player/andersen-williams
+697,Texas A&M Aggies,2023,I,7,Sydney Becerra,M,5-7,Sophomore,,"Flower Mound, Texas",Flower Mound High School,,https://12thman.com/sports/soccer/roster/season/2023/player/sydney-becerra
+697,Texas A&M Aggies,2023,I,8,Maile Hayes,F,5-7,Junior,,"The Woodlands, Texas",Klein Oak High School,,https://12thman.com/sports/soccer/roster/season/2023/player/maile-hayes
+697,Texas A&M Aggies,2023,I,9,Taylor Pounds,M,5-8,Senior,,"The Woodlands, Texas",Klein Oak High School,,https://12thman.com/sports/soccer/roster/season/2023/player/taylor-pounds
+697,Texas A&M Aggies,2023,I,10,Grace Ivey,M,5-6,Freshman,,"Jacksonville, Fla.",Bartram Trail High School,,https://12thman.com/sports/soccer/roster/season/2023/player/grace-ivey
+697,Texas A&M Aggies,2023,I,11,Sammy Smith,F,5-6,Graduate,,"Hanson, Mass.",Boston College,,https://12thman.com/sports/soccer/roster/season/2023/player/sammy-smith
+697,Texas A&M Aggies,2023,I,12,Reese Rupe,M,5-7,Freshman,,"Spring, Texas",Grand Oaks High School,,https://12thman.com/sports/soccer/roster/season/2023/player/reese-rupe
+697,Texas A&M Aggies,2023,I,13,Mia Pante,M,5-7,Junior,,"Vancouver, B.C.",,,https://12thman.com/sports/soccer/roster/season/2023/player/mia-pante
+697,Texas A&M Aggies,2023,I,14,Carissa Boeckmann,M,5-5,Junior,,"San Antonio, Texas",Antonian College,,https://12thman.com/sports/soccer/roster/season/2023/player/carissa-boeckmann
+697,Texas A&M Aggies,2023,I,15,Laney Carroll,F,5-6,Junior,,"Redlands, Calif.",Redlands East Valley High School,,https://12thman.com/sports/soccer/roster/season/2023/player/laney-carroll
+697,Texas A&M Aggies,2023,I,16,Carolyn Calzada,D,5-9,Sophomore,,"Sugar Hill, Ga.",,,https://12thman.com/sports/soccer/roster/season/2023/player/carolyn-calzada
+697,Texas A&M Aggies,2023,I,17,Lauren Geczik,F,5-9,Junior,,"Houston, Texas",,,https://12thman.com/sports/soccer/roster/season/2023/player/lauren-geczik
+697,Texas A&M Aggies,2023,I,18,Macy Matula,D,5-9,Junior,,"Houston, Texas",CSC Academic All-District 7,,https://12thman.com/sports/soccer/roster/season/2023/player/macy-matula
+697,Texas A&M Aggies,2023,I,19,Eloise Descheneaux,F,5-6,Sophomore,,"Bradenton, Fla.",Metro United Development Academy,,https://12thman.com/sports/soccer/roster/season/2023/player/eloise-descheneaux
+697,Texas A&M Aggies,2023,I,20,Olivia Fetzer,D,5-4,Junior,,"Buena Park, Calif.",JSerra Catholic High School,,https://12thman.com/sports/soccer/roster/season/2023/player/olivia-fetzer
+697,Texas A&M Aggies,2023,I,21,Jazmine Wilkinson,F,5-8,Senior,,"Nanaimo, B.C.",,Arizona State,https://12thman.com/sports/soccer/roster/season/2023/player/jazmine-wilkinson
+697,Texas A&M Aggies,2023,I,22,Margo Matula,D,5-9,Freshman,,"Houston, Texas",Texas A&M on two goals and two assists,,https://12thman.com/sports/soccer/roster/season/2023/player/margo-matula
+697,Texas A&M Aggies,2023,I,23,Georgia Leb,M,5-7,Sophomore,,"Colleyville, Texas",,,https://12thman.com/sports/soccer/roster/season/2023/player/georgia-leb
+697,Texas A&M Aggies,2023,I,24,Taylor Jernigan,F,5-7,Freshman,,"San Antonio, Texas",Ronald Reagan High School,,https://12thman.com/sports/soccer/roster/season/2023/player/taylor-jernigan
+697,Texas A&M Aggies,2023,I,25,Grace McClellan,GK,5-7,Graduate,,"Southside, Ala.",LSU during fall portion elongated COVID campaign,LSU / Keiser,https://12thman.com/sports/soccer/roster/season/2023/player/grace-mcclellan
+697,Texas A&M Aggies,2023,I,32,Ella Goodwin,M,5-10,Freshman,,"College Station, Texas",A&M Consolidated High School,,https://12thman.com/sports/soccer/roster/season/2023/player/ella-goodwin
+697,Texas A&M Aggies,2023,I,33,Caroline Kniffen,F,5-8,Redshirt Freshman,,"Lewisville, Texas",,,https://12thman.com/sports/soccer/roster/season/2023/player/caroline-kniffen
+697,Texas A&M Aggies,2023,I,34,Quinn Cornog,D,5-10,Junior,,"Dallas, Texas",Highland Park High School,Vanderbilt,https://12thman.com/sports/soccer/roster/season/2023/player/quinn-cornog
 703,Texas Longhorns,2023,I,00,Kendall Sproat,GK,5' 11'',Sophomore,,"Frisco, Texas",Independence,,https://texaslonghorns.com/sports/womens-soccer/roster/kendall-sproat/14502
 703,Texas Longhorns,2023,I,1,Mia Justus,GK,5' 9'',Junior,,"Lakewood, Ohio",IMG Academy,Florida State,https://texaslonghorns.com/sports/womens-soccer/roster/mia-justus/13747
 703,Texas Longhorns,2023,I,2,Éabha O'Mahony,D,5' 7'',Junior,,"Cork, Ireland",Ballincollig Community School,Boston College,https://texaslonghorns.com/sports/womens-soccer/roster/abha-omahony/12710
@@ -8913,35 +8961,37 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 536,UTRGV Vaqueros,2023,I,32,Ashton McCorry,GK,"6'1""",Graduate,,"Wichita, KS",,Garden City Community College,https://goutrgv.com/sports/womens-soccer/roster/ashton-mccorry/9042
 536,UTRGV Vaqueros,2023,I,33,Emilia Compian,GK,"5'6""",Freshman,,"Mesquite, TX",,Solar SC ECNL,https://goutrgv.com/sports/womens-soccer/roster/emilia-compian/9043
 536,UTRGV Vaqueros,2023,I,88,Ana Recarte-Pacheco,M,"5'2""",Senior,,"Woodbury, MN",,Texas A&M-Corpus Christi,https://goutrgv.com/sports/womens-soccer/roster/ana-recarte-pacheco/9025
-706,UTSA Roadrunners,2023,I,0,Kylie Kissee,GK,5-9,Redshirt Freshman,,Seguin Texas,Robert G. Cole High School,North Texas,https://goutsa.com/sports/soccer/roster/player/kylie-kissee
-706,UTSA Roadrunners,2023,I,00,Jasmine Kessler,GK,5-9,Senior,,"Spring, Texas",Klein Collins High School,,https://goutsa.com/sports/soccer/roster/player/jasmine-kessler
-706,UTSA Roadrunners,2023,I,1,Jaelyn Bracamonte,GK,5-9,Redshirt Freshman,,"Houston, Texas",Clear Lake High School,,https://goutsa.com/sports/soccer/roster/player/jaelyn-bracamonte
-706,UTSA Roadrunners,2023,I,2,Kameron Kloza,D,5-9,Graduate Student,,"San Antonio, Texas",LEE High School,Texas Tech,https://goutsa.com/sports/soccer/roster/player/kameron-kloza
-706,UTSA Roadrunners,2023,I,3,Bri Carrigan,M,5-5,Redshirt Sophomore,,"Tomball, Texas",Tomball Memorial High School,,https://goutsa.com/sports/soccer/roster/player/bri-carrigan
-706,UTSA Roadrunners,2023,I,4,Leah Varela,M,5-2,Redshirt Sophomore,,"Rio Rancho, N.M.",IMG Academy,Mississippi State,https://goutsa.com/sports/soccer/roster/player/leah-varela
-706,UTSA Roadrunners,2023,I,5,Taliyah Spain,D,5-6,Senior,,"Dripping Springs, Texas",Dripping Springs High School,Arkansas,https://goutsa.com/sports/soccer/roster/player/taliyah-spain
-706,UTSA Roadrunners,2023,I,6,Jazira Gonzalez,D,5-4,Junior,,"Aguadilla, Puerto Rico",Western Reserve Academy (OH),Eastern Florida State,https://goutsa.com/sports/soccer/roster/player/jazira-gonzalez
-706,UTSA Roadrunners,2023,I,7,Ava Jackson,F,5-8,Redshirt Sophomore,,"Burnaby, British Columbia",Burnaby Central Secondary School,Arkansas,https://goutsa.com/sports/soccer/roster/player/ava-jackson
-706,UTSA Roadrunners,2023,I,8,Sam Garofalo,D,5-4,Freshman,,"Aurora, Colo.",Cherokee Trail High School,,https://goutsa.com/sports/soccer/roster/player/sam-garofalo
-706,UTSA Roadrunners,2023,I,9,Dulci Binns,F,5-8,Redshirt Freshman,,"Leicestershire, England",Brookvale Groby Learning Campus,Georgia,https://goutsa.com/sports/soccer/roster/player/dulci-binns
-706,UTSA Roadrunners,2023,I,10,Amelia Clark,M,5-5,Freshman,,"Austin, Texas",Lake Travis High School,,https://goutsa.com/sports/soccer/roster/player/amelia-clark
-706,UTSA Roadrunners,2023,I,11,Addi O'Kelley,M,5-8,Senior,,"Austin, Texas",Stephen F. Austin High School,Cincinnati,https://goutsa.com/sports/soccer/roster/player/addi-okelly
-706,UTSA Roadrunners,2023,I,12,Claire Garritson,F,5-8,Freshman,,"Keller, Texas",Keller High School,,https://goutsa.com/sports/soccer/roster/player/claire-garritson
-706,UTSA Roadrunners,2023,I,13,Valeria Sanchez,M,5-9,Freshman,,"Houston, Texas",Iowa Colony High School,,https://goutsa.com/sports/soccer/roster/player/val-sanchez
-706,UTSA Roadrunners,2023,I,14,Emma Kate Schroll,M,5-9,Graduate Student,,"Dacula, Ga.",Mill Creek High School,Louisville,https://goutsa.com/sports/soccer/roster/player/emma-kate-schroll
-706,UTSA Roadrunners,2023,I,15,Isabel Peters,D,5-10,Junior,,"Cedar Park, Texas",Cedar Park High School,,https://goutsa.com/sports/soccer/roster/player/isabel-peters
-706,UTSA Roadrunners,2023,I,16,Kacey Grahmann,D,5-7,Sophomore,,"Leander, Texas",Rouse High School,,https://goutsa.com/sports/soccer/roster/player/kacey-grahmann
-706,UTSA Roadrunners,2023,I,17,Sadie Paul,F,5-8,Redshirt Sophomore,,"Fort Worth, Texas",IMG Academy,TCU,https://goutsa.com/sports/soccer/roster/player/sadie-paul
-706,UTSA Roadrunners,2023,I,18,Lilli Denhardt,D,5-6,Freshman,,"Meridian, Idaho",Owyhee High School,,https://goutsa.com/sports/soccer/roster/player/lilli-denhardt
-706,UTSA Roadrunners,2023,I,19,Sofia Peters,D,6-1,Sophomore,,"Cedar Park, Texas",Cedar Park High School,,https://goutsa.com/sports/soccer/roster/player/sofia-peters
-706,UTSA Roadrunners,2023,I,20,Sabrina Taber,M,5-3,Redshirt Junior,,"San Antonio, Texas",Smithson Valley High School,Houston,https://goutsa.com/sports/soccer/roster/player/sabrina-taber
-706,UTSA Roadrunners,2023,I,21,Caroline Pelkofski,M,5-7,Sophomore,,"Cape Coral, Fla.",Bishop Verot High School,South Florida,https://goutsa.com/sports/soccer/roster/player/caroline-pelkofski
-706,UTSA Roadrunners,2023,I,22,Olivia Christodoulides,M,5-6,Redshirt Sophomore,,"Austin, Texas",James Bowie High School,,https://goutsa.com/sports/soccer/roster/player/olivia-christodoulides
-706,UTSA Roadrunners,2023,I,23,Brooklyn Bailey,F,5-7,Sophomore,,"Spring, Texas",Klein Collins High School,,https://goutsa.com/sports/soccer/roster/player/brooklyn-bailey
-706,UTSA Roadrunners,2023,I,24,Aaliyaiah Durden,D,5-6,Redshirt Junior,,"Spring, Texas",Klein Oak High School,Seminole State,https://goutsa.com/sports/soccer/roster/player/aaliyaiah-durden
-706,UTSA Roadrunners,2023,I,25,Olivia D’Ambrosia,M,5-3,Freshman,,"Parker, Colo.",Fountain Valley High School,,https://goutsa.com/sports/soccer/roster/player/olivia-dambrosia
-706,UTSA Roadrunners,2023,I,27,Adelina Torres-Rava,M,5-7,Freshman,,"Orlando, Fla.",Timber Creek High School,,https://goutsa.com/sports/soccer/roster/player/adelina-torres-rava
-706,UTSA Roadrunners,2023,I,98,Shea Ryan,F,5-9,Junior,,"Roseville, Calif.",Granite Bay High School,Texas A&M,https://goutsa.com/sports/soccer/roster/player/she-ryan
+706,UTSA Roadrunners,2023,I,0,Mia Krusinski,GK,5-10,Redshirt Junior,,"Dallas, Texas",Ursuline Academy,FGCU,https://goutsa.com/sports/soccer/roster/season/2023/player/mia-krusinski
+706,UTSA Roadrunners,2023,I,00,Jasmine Kessler,GK,5-8,Freshman,,"Spring, Texas",Klein Collins High School,,https://goutsa.com/sports/soccer/roster/season/2023/player/jasmine-kessler
+706,UTSA Roadrunners,2023,I,1,Isobel Herrod,GK,5-7,Junior,,"Spring, Texas",Klein Oak HS,Oregon State,https://goutsa.com/sports/soccer/roster/season/2023/player/isobel-herrod
+706,UTSA Roadrunners,2023,I,2,Thandie Reinkensmeier,F,5-9,Junior,,"Bad Oeynhausen, Germany",Europaschule Bad Oeynhausen,Bielefeld University,https://goutsa.com/sports/soccer/roster/season/2023/player/thandie-reinkensmeier
+706,UTSA Roadrunners,2023,I,3,Sarina Russ,M,5-7,Graduate,,"Lafayette, Colo.",Fairview HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/sarina-russ
+706,UTSA Roadrunners,2023,I,4,Sophie Morrin,M,5-5,Freshman,,"Cheshire, England",St. Nicholas Catholic HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/sophie-morrin
+706,UTSA Roadrunners,2023,I,5,Jordan Walker,F,5-8,Junior,,"Burleson, Texas",Burleson HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/jordan-walker
+706,UTSA Roadrunners,2023,I,6,Maci Geltmeier,F,5-6,Graduate,,"Cleburne, Texas",Cleburne HS,Louisiana Tech,https://goutsa.com/sports/soccer/roster/season/2023/player/maci-geltmeier
+706,UTSA Roadrunners,2023,I,7,Mikhaela Cortez,M,5-11,Senior,,"Oak Harbor, Wash.",Oak Harbor HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/mikhaela-cortez
+706,UTSA Roadrunners,2023,I,8,Haley Lopez,D,5-7,Junior,,"Dallas, Texas",Rowlett High School,Seminole State College,https://goutsa.com/sports/soccer/roster/season/2023/player/haley-lopez
+706,UTSA Roadrunners,2023,I,9,Marlee Fray,F,5-6,Redshirt Senior,,"Coconut Creek, Fla.",American Heritage High School,UCF,https://goutsa.com/sports/soccer/roster/season/2023/player/marlee-fray
+706,UTSA Roadrunners,2023,I,10,Tyler Coker,F,5-8,Freshman,,"New Braunfels, Texas",New Braunfels HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/tyler-coker
+706,UTSA Roadrunners,2023,I,11,Maddie Reynolds,M,5-6,Freshman,,"Flower Mound, Texas",Marcus HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/maddie-reynolds
+706,UTSA Roadrunners,2023,I,12,Jordyn Hyland,M,5-4,Junior,,"Golden, Colo.",Golden HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/jordyn-hyland
+706,UTSA Roadrunners,2023,I,13,Deja Sandoval,D,5-8,Graduate,,"Albuquerque, N.M.",La Cueva HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/deja-sandoval
+706,UTSA Roadrunners,2023,I,14,Makela Solbak,M,5-8,Freshman,,"San Diego, Calif.",Mira Mesa HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/makela-solbak
+706,UTSA Roadrunners,2023,I,15,Alissa Stewart,F,5-11,Graduate,,"Burlington, Ontario, Canada",Dr. Frank J. Hayden Secondary School,Mississippi State,https://goutsa.com/sports/soccer/roster/season/2023/player/alissa-stewart
+706,UTSA Roadrunners,2023,I,16,Sasjah Dade,D,5-8,Senior,,"Ontario, Calif.",Eleanor Roosevelt HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/sasjah-dade
+706,UTSA Roadrunners,2023,I,17,Zoë Lam,D,5-3,Junior,,"Cheyenne, Wyo.",Cheyenne Central HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/zoe-lam
+706,UTSA Roadrunners,2023,I,18,Hannah Warnken,M,5-6,Freshman,,"Missouri City, Texas",Ridge Point HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/hannah-warnken
+706,UTSA Roadrunners,2023,I,19,Sabrina Hillyer,D,5-4,Graduate,,"Katy, Texas",St. John's XXIII College Prep,Arizona,https://goutsa.com/sports/soccer/roster/season/2023/player/sabrina-hillyer
+706,UTSA Roadrunners,2023,I,20,Avery Chaney,M,5-7,Senior,,"San Antonio, Texas",Brandeis HS,Texas Tech,https://goutsa.com/sports/soccer/roster/season/2023/player/avery-chaney
+706,UTSA Roadrunners,2023,I,21,Brittany Holden,F,5-8,Freshman,,"San Diego, Calif.",Granite Hills HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/brittany-holden
+706,UTSA Roadrunners,2023,I,22,Mackenzie Kaufhold,D,5-2,Senior,,"Rockwall, Texas",Rockwall Heath HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/mackenzie-kaufhold
+706,UTSA Roadrunners,2023,I,23,Alex Granville,D,5-7,Graduate,,"Maitland, Fla.",Winter Park HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/alex-granville
+706,UTSA Roadrunners,2023,I,24,Kendall Gouner,D,5-8,Redshirt Freshman,,"Monument, Colo.",Palmer Ridge HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/kendall-gouner
+706,UTSA Roadrunners,2023,I,26,Michelle Polo,M,5-4,Freshman,,"Magnolia, Texas",Magnolia High School,,https://goutsa.com/sports/soccer/roster/season/2023/player/michelle-polo
+706,UTSA Roadrunners,2023,I,27,Hollan Winton,D,5-10,Freshman,,"Lakeway, Texas",Lake Travis HS,,https://goutsa.com/sports/soccer/roster/season/2023/player/hollan-winton
+706,UTSA Roadrunners,2023,I,28,Reagan Amberson,D,5-11,Freshman,,"New Hope, Pa.",The Pennington School,,https://goutsa.com/sports/soccer/roster/season/2023/player/reagan-amberson
+706,UTSA Roadrunners,2023,I,29,Olivia Alvarez,M,5-5,Junior,,"Arlington, Texas",Arlington HS,Texas A&M-Corpus Christi,https://goutsa.com/sports/soccer/roster/season/2023/player/olivia-alvarez
+706,UTSA Roadrunners,2023,I,33,Peyton Godbey,D,5-9,Junior,,"Wilmington, N.C.",North Brunswick HS,East Carolina,https://goutsa.com/sports/soccer/roster/season/2023/player/peyton-godbey
 731,Utah St. Aggies,2023,I,00,McKenzie Hunninghake,GK,"5' 9""",Sophomore,,"Leander, Texas",Rouse HS,,https://utahstateaggies.com/sports/womens-soccer/roster/mckenzie-hunninghake/9855
 731,Utah St. Aggies,2023,I,0,Diera Walton,GK,"5' 8""",Graduate,,"Draper, Utah",Jordan HS,,https://utahstateaggies.com/sports/womens-soccer/roster/diera-walton/9866
 731,Utah St. Aggies,2023,I,1,Shay Kercher-Pratt,GK,"5' 7""",Freshman,,"Broomfield, Colo.",Legacy HS,,https://utahstateaggies.com/sports/womens-soccer/roster/shay-kercher-pratt/9878
@@ -9130,59 +9180,61 @@ ncaa_id,team,season,division,jersey,name,position,height,class,major,hometown,hi
 741,VMI,2023,I,32,Alexa Avery,F,"5'8""",Junior,,"Canton, Ga.",Creekview,GSA,https://vmikeydets.com/sports/womens-soccer/roster/alexa-avery/7614
 741,VMI,2023,I,33,Courtney Smith,D,"5'3""",Junior,,"Clemson, S.C.",DW Daniel,CESA,https://vmikeydets.com/sports/womens-soccer/roster/courtney-smith/7633
 741,VMI,2023,I,97,Jillian Hall,GK,"5'10""",Senior,,"Beacon Falls, Conn.",Jonathan Law,,https://vmikeydets.com/sports/womens-soccer/roster/jillian-hall/7624
-735,Valparaiso Beacons,2023,I,00,Adria Schultz,GK,"5'6""",Freshman,,"Toronto, Ont.",Michael Power - St. Joseph,,https://valpoathletics.com/sports/womens-soccer/roster/adria-schultz/15695
-735,Valparaiso Beacons,2023,I,1,Salange Bell,GK,"5'7""",Junior,,"Montclair, N.J.",Montclair Kimberly Academy,Montclair State,https://valpoathletics.com/sports/womens-soccer/roster/salange-bell/15696
-735,Valparaiso Beacons,2023,I,2,Audi Hess,D,"5'8""",Freshman,,"Prior Lake, Minn.",Academy of Holy Angels,,https://valpoathletics.com/sports/womens-soccer/roster/audi-hess/15697
-735,Valparaiso Beacons,2023,I,3,Ivy Barba,F,"5'7""",Freshman,,"Woodbury, Minn.",Woodbury,,https://valpoathletics.com/sports/womens-soccer/roster/ivy-barba/15698
-735,Valparaiso Beacons,2023,I,4,Ashley Harvatin,M,"5'0""",Sophomore,,"Lake St. Louis, Mo.",Timberland,,https://valpoathletics.com/sports/womens-soccer/roster/ashley-harvatin/15683
-735,Valparaiso Beacons,2023,I,5,Eve Miller,D,"5'9""",Redshirt Junior,,"Slippery Rock, Pa.",Slippery Rock Area,,https://valpoathletics.com/sports/womens-soccer/roster/eve-miller/15684
-735,Valparaiso Beacons,2023,I,6,Maddy Petruzzi,M,"5'7""",Sophomore,,"Latrobe, Pa.",Greater Latrobe,,https://valpoathletics.com/sports/womens-soccer/roster/maddy-petruzzi/15686
-735,Valparaiso Beacons,2023,I,7,Daisy Boardman,D,"5'6""",Senior,,"Warrington, Cheshire, England",Bridgwater,,https://valpoathletics.com/sports/womens-soccer/roster/daisy-boardman/15678
-735,Valparaiso Beacons,2023,I,8,Maya Tyburowski,D,"5'9""",Junior,,"Palatine, Ill.",Fremd,,https://valpoathletics.com/sports/womens-soccer/roster/maya-tyburowski/15693
-735,Valparaiso Beacons,2023,I,9,Sofia Raco,F,"5'6""",Freshman,,"Mississauga, Ont.",Holy Name of Mary College School,,https://valpoathletics.com/sports/womens-soccer/roster/sofia-raco/15699
-735,Valparaiso Beacons,2023,I,10,Kiara Desiderio,F,"5'4""",Sophomore,,"St. John, Ind.",Hanover Central,,https://valpoathletics.com/sports/womens-soccer/roster/kiara-desiderio/15681
-735,Valparaiso Beacons,2023,I,11,Tatum Coleman,F,"5'5""",Senior,,"Fishers, Ind.",Hamilton Southeastern,,https://valpoathletics.com/sports/womens-soccer/roster/tatum-coleman/15679
-735,Valparaiso Beacons,2023,I,12,Martha Goddard,F,"5'11""",Sophomore,,"Clapham, London, England",Alleyns School,,https://valpoathletics.com/sports/womens-soccer/roster/martha-goddard/15682
-735,Valparaiso Beacons,2023,I,13,Sophia Bonacci,F,"5'3""",Freshman,,"The Woodlands, Texas",IMG Academy,,https://valpoathletics.com/sports/womens-soccer/roster/sophia-bonacci/15700
-735,Valparaiso Beacons,2023,I,14,Carly Stewart,M,"5'6""",Redshirt Junior,,"Granite Bay, Calif.",Granite Bay,,https://valpoathletics.com/sports/womens-soccer/roster/carly-stewart/15690
-735,Valparaiso Beacons,2023,I,15,Meja Blomkvist,F,"5'5""",Freshman,,"Uppsala, Sweden",Celsiusskolan,,https://valpoathletics.com/sports/womens-soccer/roster/meja-blomkvist/15701
-735,Valparaiso Beacons,2023,I,16,Kinly Rodell,D,"5'7""",Freshman,,"Olathe, Kan.",Olathe North,,https://valpoathletics.com/sports/womens-soccer/roster/kinly-rodell/15702
-735,Valparaiso Beacons,2023,I,17,Payton Rofe,D,"5'6""",Redshirt Freshman,,"Heath, Texas",Los Alamitos (Calif.),VCU,https://valpoathletics.com/sports/womens-soccer/roster/payton-rofe/15703
-735,Valparaiso Beacons,2023,I,18,Brylie Walos,D,"5'5""",Sophomore,,"Hartland, Wis.",Arrowhead,,https://valpoathletics.com/sports/womens-soccer/roster/brylie-walos/15694
-735,Valparaiso Beacons,2023,I,20,Ashley Trippeer,D,"5'5""",Junior,,"Mokena, Ill.",Lincoln-Way Central,,https://valpoathletics.com/sports/womens-soccer/roster/ashley-trippeer/15692
-735,Valparaiso Beacons,2023,I,21,Alex Arnold,M,"5'7""",Redshirt Junior,,"Joliet, Ill.",Plainfield South,Western Michigan,https://valpoathletics.com/sports/womens-soccer/roster/alex-arnold/15677
-735,Valparaiso Beacons,2023,I,22,Kaleigh Shafer,M,"5'2""",Junior,,"Shelby Township, Mich.",Eisenhower,,https://valpoathletics.com/sports/womens-soccer/roster/kaleigh-shafer/15689
-735,Valparaiso Beacons,2023,I,23,Emma Paraskos,D,"5'4""",Redshirt Junior,,"Gurnee, Ill.",Warren Township,,https://valpoathletics.com/sports/womens-soccer/roster/emma-paraskos/15685
-735,Valparaiso Beacons,2023,I,24,Lily Printz,M,"5'6""",Redshirt Sophomore,,"Fishers, Ind.",Mt. Vernon,,https://valpoathletics.com/sports/womens-soccer/roster/lily-printz/15687
-735,Valparaiso Beacons,2023,I,25,Alyssa Thomas,M,"5'4""",Junior,,"Waunakee, Wis.",Waunakee,Wright State,https://valpoathletics.com/sports/womens-soccer/roster/alyssa-thomas/15691
-735,Valparaiso Beacons,2023,I,32,Hannah Seiler,D,"5'10""",Sophomore,,"Orlando, Fla.",East River,,https://valpoathletics.com/sports/womens-soccer/roster/hannah-seiler/15688
-735,Valparaiso Beacons,2023,I,33,Julianna De Simone,F,"5'1""",Senior,,"Elmhurst, Ill.",York Community,,https://valpoathletics.com/sports/womens-soccer/roster/julianna-de-simone/15680
-736,Vanderbilt Commodores,2023,I,0,Kellyane Dumas,GK,,Freshman,,"Montreal, Quebec, Canada",,,https://vucommodores.com/sports/wsoc/roster/player/kellyane-dumas
-736,Vanderbilt Commodores,2023,I,00,Kennadie Marchand,GK,,Junior,,"Buford, Ga.",,,https://vucommodores.com/sports/wsoc/roster/player/kennadie-merchand
-736,Vanderbilt Commodores,2023,I,1,Alexa Gianoplus,GK,,Graduate,,"Great Falls, Va.",,,https://vucommodores.com/sports/wsoc/roster/player/alexa-gianoplus
-736,Vanderbilt Commodores,2023,I,2,Ally Bollig-Agu,M,,Graduate,,"Aiken, S.C.",,,https://vucommodores.com/sports/wsoc/roster/player/ally-bollig
-736,Vanderbilt Commodores,2023,I,3,Grace Freeman,D,,Graduate,,"Oxford, Miss.",,,https://vucommodores.com/sports/wsoc/roster/player/grace-freeman
-736,Vanderbilt Commodores,2023,I,4,Megan Hinnenkamp,F,,Senior,,"Kearney, Mo.",,,https://vucommodores.com/sports/wsoc/roster/player/megan-hinnenkamp
-736,Vanderbilt Commodores,2023,I,5,Alexis Smith,D,,Sophomore,,"Columbus, Ohio",,,https://vucommodores.com/sports/wsoc/roster/player/alexis-smith-2
-736,Vanderbilt Commodores,2023,I,6,Adysen Armenta,D,,Senior,,"Spring, Texas",,,https://vucommodores.com/sports/wsoc/roster/player/adysen-armenta
-736,Vanderbilt Commodores,2023,I,7,Mia Hebert,F,,Freshman,,"Kansas City, Mo.",,,https://vucommodores.com/sports/wsoc/roster/player/mia-hebert
-736,Vanderbilt Commodores,2023,I,8,Reagan Pentz,M,,Sophomore,,"Broadview Heights, Ohio",,,https://vucommodores.com/sports/wsoc/roster/player/reagan-pentz
-736,Vanderbilt Commodores,2023,I,9,Vicky Pugh,F,,Sophomore,,"Los Angeles, Calif.",,,https://vucommodores.com/sports/wsoc/roster/player/vicky-pugh
-736,Vanderbilt Commodores,2023,I,10,Melania Fullerton,M,,Senior,,"Dallas, Texas",,,https://vucommodores.com/sports/wsoc/roster/player/melania-fullerton
-736,Vanderbilt Commodores,2023,I,11,Hailey Perkins,M,,Freshman,,"Seattle, Wash.",,,https://vucommodores.com/sports/wsoc/roster/player/hailey-perkins
-736,Vanderbilt Commodores,2023,I,12,Allison Kleiner,D,,Freshman,,"Henderson, Nev.",,,https://vucommodores.com/sports/wsoc/roster/player/allison-kleiner
-736,Vanderbilt Commodores,2023,I,13,Ella Eggleston,F,,Senior,,"Austin, Texas",,,https://vucommodores.com/sports/wsoc/roster/player/ella-eggleston
-736,Vanderbilt Commodores,2023,I,14,Lydia Ungashick,M,,Junior,,"Overland Park, Kan.",,,https://vucommodores.com/sports/wsoc/roster/player/lydia-ungashick
-736,Vanderbilt Commodores,2023,I,15,Sydney Watts,F,,Senior,,"Lenexa, Kan.",,,https://vucommodores.com/sports/wsoc/roster/player/sydney-watts
-736,Vanderbilt Commodores,2023,I,17,Lena Tusche,M,,Freshman,,"Montville, N.J.",,,https://vucommodores.com/sports/wsoc/roster/player/lena-tusche
-736,Vanderbilt Commodores,2023,I,18,Margo Matula,D,,Senior,,"Houston, Texas",,,https://vucommodores.com/sports/wsoc/roster/player/margo-matula
-736,Vanderbilt Commodores,2023,I,20,Nina Laba,D,,Freshman,,"Northville, Mich.",,,https://vucommodores.com/sports/wsoc/roster/player/nina-laba
-736,Vanderbilt Commodores,2023,I,21,Mary Beth McLaughlin,D,,Junior,,"Cumming, Ga",,,https://vucommodores.com/sports/wsoc/roster/player/mary-beth-mclaughlin
-736,Vanderbilt Commodores,2023,I,23,Ana Ramirez,M,,Freshman,,"Clayton, Mo.",,,https://vucommodores.com/sports/wsoc/roster/player/ana-ramirez
-736,Vanderbilt Commodores,2023,I,24,Courtney Jones,M,,Senior,,"Orlando, Fla.",,,https://vucommodores.com/sports/wsoc/roster/player/courtney-jones
-736,Vanderbilt Commodores,2023,I,25,Lawson Hopkins,M,,Freshman,,"Raleigh, N.C.",,,https://vucommodores.com/sports/wsoc/roster/player/lawson-hopkins
-736,Vanderbilt Commodores,2023,I,27,Olivia Stafford,F,,Sophomore,,"Arlington, Va.",,,https://vucommodores.com/sports/wsoc/roster/player/olivia-stafford
-736,Vanderbilt Commodores,2023,I,32,Layla Armas,GK,,Junior,,"San Ramon, Calif.",,,https://vucommodores.com/sports/wsoc/roster/player/layla-armas
+735,Valparaiso Beacons,2023,I,0,Helen Stegner,GK,"5'10""",Freshman,,"Denver, Colo.",Jefferson Academy,,https://valpoathletics.com/sports/womens-soccer/roster/helen-stegner/9603
+735,Valparaiso Beacons,2023,I,00,Nikki Coryell,GK,"5'5""",Senior,,"Aurora, Ill.",Metea Valley,,https://valpoathletics.com/sports/womens-soccer/roster/nikki-coryell/9586
+735,Valparaiso Beacons,2023,I,1,Kate Sheridan,GK,"5'7""",Redshirt Freshman,,"Grand Rapids, Mich.",East Grand Rapids,,https://valpoathletics.com/sports/womens-soccer/roster/kate-sheridan/9600
+735,Valparaiso Beacons,2023,I,2,Hannah Gabriel,M,"5'4""",Freshman,,"Northville, Mich.",Northville,,https://valpoathletics.com/sports/womens-soccer/roster/hannah-gabriel/9609
+735,Valparaiso Beacons,2023,I,3,Sam Gountounas,D,"5'4""",Junior,,"Tinley Park, Ill.",Andrew,,https://valpoathletics.com/sports/womens-soccer/roster/sam-gountounas/9591
+735,Valparaiso Beacons,2023,I,4,Peyton Evans,M,"5'4""",Junior,,"Parker, Colo.",Legend,,https://valpoathletics.com/sports/womens-soccer/roster/peyton-evans/9594
+735,Valparaiso Beacons,2023,I,5,Eve Miller,D,"5'9""",Freshman,,"Slippery Rock, Pa.",Slippery Rock Area,,https://valpoathletics.com/sports/womens-soccer/roster/eve-miller/9606
+735,Valparaiso Beacons,2023,I,6,Emma Morrison,D,"5'9""",Junior,,"Canton, Mich.",Plymouth-Canton,,https://valpoathletics.com/sports/womens-soccer/roster/emma-morrison/9596
+735,Valparaiso Beacons,2023,I,7,Daisy Boardman,D,"5'6""",Freshman,,"Warrington, Cheshire, England",Bridgwater,,https://valpoathletics.com/sports/womens-soccer/roster/daisy-boardman/9605
+735,Valparaiso Beacons,2023,I,8,Cassidy Eckstein,M,"5'4""",Senior,,"Carmel, Ind.",Carmel,,https://valpoathletics.com/sports/womens-soccer/roster/cassidy-eckstein/9588
+735,Valparaiso Beacons,2023,I,9,Kelsie James,F,"5'10""",Senior,,"Carmel, Ind.",Carmel,,https://valpoathletics.com/sports/womens-soccer/roster/kelsie-james/9587
+735,Valparaiso Beacons,2023,I,10,Addy Joiner,F,"5'5""",Junior,,"Chesterton, Ind.",Chesterton,,https://valpoathletics.com/sports/womens-soccer/roster/addy-joiner/9595
+735,Valparaiso Beacons,2023,I,11,Tatum Coleman,F,"5'5""",Freshman,,"Fishers, Ind.",Hamilton Southeastern,,https://valpoathletics.com/sports/womens-soccer/roster/tatum-coleman/9608
+735,Valparaiso Beacons,2023,I,12,Anna Cup,D,"5'9""",Freshman,,"Bartlett, Ill.",South Elgin,,https://valpoathletics.com/sports/womens-soccer/roster/anna-cup/9604
+735,Valparaiso Beacons,2023,I,13,Kennedy Hill,D,"5'8""",Sophomore,,"Austin, Texas",St. Michael's Catholic Academy,,https://valpoathletics.com/sports/womens-soccer/roster/kennedy-hill/9599
+735,Valparaiso Beacons,2023,I,14,Carly Stewart,M,"5'6""",Freshman,,"Granite Bay, Calif.",Granite Bay,,https://valpoathletics.com/sports/womens-soccer/roster/carly-stewart/9607
+735,Valparaiso Beacons,2023,I,16,Nicole Norfolk,D,"5'6""",Graduate,,"Menomonee Falls, Wis.",Divine Savior Holy Angels,,https://valpoathletics.com/sports/womens-soccer/roster/nicole-norfolk/9582
+735,Valparaiso Beacons,2023,I,17,Molly O'Rear,M,"5'4""",Sophomore,,"Naperville, Ill.",Naperville Central,,https://valpoathletics.com/sports/womens-soccer/roster/molly-o-rear/9598
+735,Valparaiso Beacons,2023,I,18,Abbey Hillman,D,"5'4""",Graduate,,"Naperville, Ill.",Naperville Central (Loyola),,https://valpoathletics.com/sports/womens-soccer/roster/abbey-hillman/9583
+735,Valparaiso Beacons,2023,I,19,Dana Fish,F,"5'6""",Junior,,"Sheboygan, Wis.",Sheboygan North,,https://valpoathletics.com/sports/womens-soccer/roster/dana-fish/9593
+735,Valparaiso Beacons,2023,I,20,Aubrey Ramey,D,"5'7""",Senior,,"Jacksonville, Fla.",The Bolles School (DePaul),,https://valpoathletics.com/sports/womens-soccer/roster/aubrey-ramey/9589
+735,Valparaiso Beacons,2023,I,21,Lauren Cook,F,"5'4""",Junior,,"Littleton, Colo.",D'Evelyn,,https://valpoathletics.com/sports/womens-soccer/roster/lauren-cook/9590
+735,Valparaiso Beacons,2023,I,23,Allie Anderson,M,"5'7""",Graduate,,"Wheaton, Ill.",Wheaton Warrenville South (Xavier),,https://valpoathletics.com/sports/womens-soccer/roster/allie-anderson/9581
+735,Valparaiso Beacons,2023,I,25,Chase Ray,M,"5'8""",Senior,,"Bellevue, Ohio",Bellevue,,https://valpoathletics.com/sports/womens-soccer/roster/chase-ray/9585
+735,Valparaiso Beacons,2023,I,26,Cara Crompton,M,"5'4""",Junior,,"Centerville, Ohio",Centerville,,https://valpoathletics.com/sports/womens-soccer/roster/cara-crompton/9597
+735,Valparaiso Beacons,2023,I,30,Lindsey DuSatko,F,"5'8""",Senior,,"Plainfield, Ill.",North,,https://valpoathletics.com/sports/womens-soccer/roster/lindsey-dusatko/9584
+735,Valparaiso Beacons,2023,I,31,Abby White,D,"5'4""",Junior,,"Commerce Township, Mich.",Walled Lake Central,,https://valpoathletics.com/sports/womens-soccer/roster/abby-white/9592
+735,Valparaiso Beacons,2023,I,32,Emma Paraskos,D,"5'4""",Freshman,,"Gurnee, Ill.",Warren Township,,https://valpoathletics.com/sports/womens-soccer/roster/emma-paraskos/9602
+735,Valparaiso Beacons,2023,I,33,Julianna De Simone,F,"5'1""",Freshman,,"Elmhurst, Ill.",York Community,,https://valpoathletics.com/sports/womens-soccer/roster/julianna-de-simone/9601
+736,Vanderbilt Commodores,2023,I,0,Sara Wojdelko,GK,,Junior,,"Northville, Mich.",Northville,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/sara-wojdelko
+736,Vanderbilt Commodores,2023,I,00,Kate Devine,GK,,Graduate,,"Brentwood, Tenn.",Brentwood,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/kate-devine
+736,Vanderbilt Commodores,2023,I,1,Alexa Gianoplus,GK,,Sophomore,,"Great Falls, Va.",Langley,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/alexa-gianoplus
+736,Vanderbilt Commodores,2023,I,2,Ally Bollig-Agu,M,,Sophomore,,"Aiken, S.C.",South Aiken,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/ally-bollig
+736,Vanderbilt Commodores,2023,I,3,Maya Antoine,D,,Fifth-Year Senior,,"Vaughan, Ontario",Vaughan,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/maya-antoine
+736,Vanderbilt Commodores,2023,I,4,Ella Zimmerman,D,,Sophomore,,"Cumming, Ga.",Lambert,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/ella-zimmerman
+736,Vanderbilt Commodores,2023,I,5,Caroline Betts,F,,Sophomore,,"Nashville, Tenn.",Christ Presbyterian Academy,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/caroline-betts
+736,Vanderbilt Commodores,2023,I,6,Addie Porter,F,,Junior,,"Asheville, N.C.",A.C. Reynolds,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/addie-porter
+736,Vanderbilt Commodores,2023,I,8,Melania Fullerton,M,,Freshman,,"Dallas, Texas",Allen High School,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/melania-fullerton
+736,Vanderbilt Commodores,2023,I,9,Giavana Liberto,M,,Freshman,,"Marriottsville, Md",Marriotts Ridge High School,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/giavana-liberto
+736,Vanderbilt Commodores,2023,I,10,Jada Konte,F,,Junior,,"Woodbridge, Va.",Colgan,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/jada-konte
+736,Vanderbilt Commodores,2023,I,11,Amber Nguyen,M,,Senior,,"Snellville, Ga.",Shiloh,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/amber-nguyen
+736,Vanderbilt Commodores,2023,I,12,Hannah McLaughlin,D,,Sophomore,,"Cumming, Ga.",Denmark,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/hannah-mclaughlin
+736,Vanderbilt Commodores,2023,I,13,Ella Eggleston,F,,Freshman,,"Austin, Texas",St. Stephen's Episcopal School,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/ella-eggleston
+736,Vanderbilt Commodores,2023,I,14,Mia Castillo,M,,Junior,,"Moraga, Calif.",Campolindo,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/mia-castillo
+736,Vanderbilt Commodores,2023,I,15,Ava Hetzel,D,,Senior,,"Cardiff by the Sea, Calif.",San Dieguito Academy,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/ava-hetzel
+736,Vanderbilt Commodores,2023,I,16,Francesca Yanchuk,F,,Junior,,"North Attleboro, Mass.",Bishop Freehan,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/francesca-yanchuk
+736,Vanderbilt Commodores,2023,I,17,Rachel Deresky,F,,Junior,,"Dunkirk, Md.",Northern,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/rachel-deresky
+736,Vanderbilt Commodores,2023,I,18,Sydney Watts,F,,Freshman,,"Lenexa, Kan.",St. Thomas Aquinas,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/sydney-watts
+736,Vanderbilt Commodores,2023,I,19,Nyela Calnek,F,,Freshman,,"Lake Worth, Fla.",American Heritage,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/nyela-calneek
+736,Vanderbilt Commodores,2023,I,21,Sophia Gorski,F,,Senior,,"Hinckley, Ohio",Walsh Jesuit,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/sophia-gorski
+736,Vanderbilt Commodores,2023,I,23,Maddie Baker,D,,Sophomore,,"Mission Viejo, Calif.",Santa Margarita Catholic,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/maddie-baker
+736,Vanderbilt Commodores,2023,I,24,Courtney Jones,M,,Freshman,,"Orlando, Fla.",XL Academy,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/courtney-jones
+736,Vanderbilt Commodores,2023,I,26,Tina Bruni,F,,Senior,,"Palos Verdes Estates, Calif.",Chadwick,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/christina-bruni
+736,Vanderbilt Commodores,2023,I,27,Alex Wagner,D,,Graduate,,"Atlanta, Ga.",The Westminster Schools,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/alex-wagner
+736,Vanderbilt Commodores,2023,I,33,Abi Brighton,M,,Graduate,,"Hilton Head Island, S.C.",Heritage,,https://vucommodores.com/sports/wsoc/roster/season/2023-24/player/abi-brighton
 738,Vermont Catamounts,2023,I,0,Dani Pollard,GK,"5'4""",Graduate,,"Plainview, NY",Plainview Old Bethpage JFK,FC Fury,https://uvmathletics.com/sports/womens-soccer/roster/dani-pollard/10213
 738,Vermont Catamounts,2023,I,00,Sydney Slusser,GK,"5'11""",Freshman,,"West Chester, Pa.",West Chester East,Penn Fusion SA,https://uvmathletics.com/sports/womens-soccer/roster/sydney-slusser/10222
 738,Vermont Catamounts,2023,I,1,Erin Murphy,GK,"5'7""",Graduate,,"South Wantagh, NY",Wantagh,Albertson Fury,https://uvmathletics.com/sports/womens-soccer/roster/erin-murphy/10209

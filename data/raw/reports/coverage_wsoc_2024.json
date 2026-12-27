@@ -1,19 +1,19 @@
 {
   "season": "2024",
-  "generated_at": "2026-12-27T17:32:39.744194+00:00",
+  "generated_at": "2026-12-27T21:33:17.808777+00:00",
   "publication_status": "incomplete",
   "expected_teams": 338,
   "successful_teams": 337,
-  "player_count": 10073,
+  "player_count": 10131,
   "divisions": {
     "I": {
       "expected": 337,
       "successful": 336,
-      "empty": 1,
-      "failed": 0,
+      "empty": 0,
+      "failed": 1,
       "unsupported": 0,
       "waived": 0,
-      "players": 10046
+      "players": 10104
     },
     "III": {
       "expected": 1,
@@ -27,10 +27,14 @@
   },
   "uncovered_teams": [
     {
-      "team": "UAB Blazers",
-      "ncaa_id": 9,
+      "team": "Alcorn Lady Braves",
+      "ncaa_id": 17,
       "division": "I",
-      "url": "https://uabsports.com/sports/womens-soccer"
+      "url": "https://alcornsports.com/sports/womens-soccer",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2024 season",
+      "source_url": "https://alcornsports.com/sports/womens-soccer/roster",
+      "platform": ""
     }
   ],
   "coverage_exceptions": [],

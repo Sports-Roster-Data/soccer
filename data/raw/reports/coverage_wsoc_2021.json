@@ -1,19 +1,19 @@
 {
   "season": "2021",
-  "generated_at": "2026-12-27T17:32:38.921419+00:00",
+  "generated_at": "2026-12-27T22:38:58.502831+00:00",
   "publication_status": "incomplete",
   "expected_teams": 338,
-  "successful_teams": 337,
-  "player_count": 9789,
+  "successful_teams": 336,
+  "player_count": 9841,
   "divisions": {
     "I": {
       "expected": 337,
-      "successful": 336,
-      "empty": 1,
-      "failed": 0,
+      "successful": 335,
+      "empty": 0,
+      "failed": 2,
       "unsupported": 0,
       "waived": 0,
-      "players": 9759
+      "players": 9811
     },
     "III": {
       "expected": 1,
@@ -27,10 +27,24 @@
   },
   "uncovered_teams": [
     {
-      "team": "Iona Gaels",
-      "ncaa_id": 310,
+      "team": "Mercer Bears",
+      "ncaa_id": 406,
       "division": "I",
-      "url": "https://ionagaels.com/sports/womens-soccer"
+      "url": "https://mercerbears.com/sports/womens-soccer",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2021 season",
+      "source_url": "https://mercerbears.com/sports/womens-tennis/roster/season/2027",
+      "platform": ""
+    },
+    {
+      "team": "Tarleton St. Texans",
+      "ncaa_id": 1395,
+      "division": "I",
+      "url": "https://tarletonsports.com/sports/wsoc",
+      "status": "season_mismatch",
+      "error": "page does not identify the 2021 season",
+      "source_url": "https://tarletonsports.com/sports/wsoc/roster",
+      "platform": ""
     }
   ],
   "coverage_exceptions": [],

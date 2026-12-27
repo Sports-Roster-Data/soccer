@@ -1,10 +1,10 @@
 {
   "season": "2023",
-  "generated_at": "2026-12-27T17:32:39.464967+00:00",
+  "generated_at": "2026-12-27T22:26:21.641208+00:00",
   "publication_status": "complete",
   "expected_teams": 338,
   "successful_teams": 338,
-  "player_count": 9847,
+  "player_count": 9899,
   "divisions": {
     "I": {
       "expected": 337,
@@ -13,7 +13,7 @@
       "failed": 0,
       "unsupported": 0,
       "waived": 0,
-      "players": 9821
+      "players": 9873
     },
     "III": {
       "expected": 1,
