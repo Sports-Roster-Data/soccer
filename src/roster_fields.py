@@ -337,13 +337,28 @@ class FieldExtractors:
             setattr(store, 'previous_school', '')
         return True
 
+    # Colleges whose names contain the "Academy" and "School" that otherwise
+    # mark a high school. Matched against a whole school name.
+    _COLLEGE_NAMED_LIKE_SCHOOL = re.compile(
+        r"(?:the\s+)?(?:"
+        r"(?:(?:U\.?\s?S\.?|United States)\s+)?"
+        r"(?:Air Force|Naval|Navy|Coast Guard|Merchant Marine)\s+Academy"
+        r"|(?:U\.?\s?S\.?|United States)\s+Military\s+Academy"
+        r"|(?:Mass(?:achusetts|\.)?|Maine|Cal(?:ifornia|\.)?)\s+Maritime(?:\s+Academy)?"
+        r"|Academy of Art"
+        r"|.*\bSchool of (?:Mines|Design|Business|Management)\b.*"
+        r"|.*\bBusiness School"
+        r"|.*\bUniversity"
+        r")", re.IGNORECASE)
+
     @staticmethod
     def reclassify_high_school_from_previous(store) -> bool:
         """Move an explicitly high-school-like previous_school value.
 
         Ambiguous bare school names and generic colleges are deliberately left
-        alone. Combined values retain the transfer institution in
-        previous_school, e.g. ``Twin Valley HS / Liberty``.
+        alone, as are colleges such as ``Air Force Academy``. Combined values
+        retain the transfer institution in previous_school, in either order:
+        ``Twin Valley HS / Liberty``, ``Boise State / Vallvue HS``.
         """
         is_dict = isinstance(store, dict)
 
@@ -368,6 +383,24 @@ class FieldExtractors:
         if not re.search(marker, value, re.IGNORECASE):
             return False
 
+        def is_college(name: str) -> bool:
+            return bool(FieldExtractors._COLLEGE_NAMED_LIKE_SCHOOL.fullmatch(name.strip()))
+
+        def is_high_school(name: str) -> bool:
+            return bool(re.search(marker, name, re.IGNORECASE)) and not is_college(name)
+
+        # College first. A comma means a hometown; "Jr/Sr High School" is one name.
+        college, _, last = value.rpartition('/')
+        if (college and is_high_school(last) and ',' not in college
+                and not re.search(r'\bJr\.?\s*$', college, re.IGNORECASE)
+                and not any(is_high_school(part) for part in college.split('/'))):
+            put('high_school', FieldExtractors.clean_text(last))
+            put('previous_school', FieldExtractors.clean_text(college))
+            return True
+
+        if is_college(value.split('/')[0]):
+            return False
+
         slash = re.match(rf'^(.+?{marker})\s*/\s*(.+)$', value, re.IGNORECASE)
         if slash:
             put('high_school', FieldExtractors.clean_text(slash.group(1)))
@@ -375,7 +408,7 @@ class FieldExtractors:
             return True
 
         transfer_suffix = re.match(
-            rf'^(.+?{marker})\s+\(((?:UC\s+.+)|(?:.*University.*))\)$',
+            rf'^(.+?{marker})\s+\((UC\s+.+|.*\b(?:University|College)\b.*|.*\b(?:State|CC|JC))\)$',
             value, re.IGNORECASE,
         )
         if transfer_suffix:

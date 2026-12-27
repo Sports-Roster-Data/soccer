@@ -8,7 +8,7 @@ import backfill_profile_details as backfill
 import soccer_scraper as ss
 from conftest import FIXTURES
 from helpers import player_row, team_row, write_cache, write_manifest
-from roster_fields import Player, parse_player_profile
+from roster_fields import FieldExtractors, Player, parse_player_profile
 
 BIO = (FIXTURES / 'bio' / 'sidearm_dl.html').read_text()
 
@@ -60,6 +60,31 @@ def test_existing_values_are_kept():
 ])
 def test_school_label_variants(label, value, expected):
     row = parsed(f'<dl><dt>{label}</dt><dd>{value}</dd></dl>')
+    assert (row['high_school'], row['previous_school']) == expected
+
+
+@pytest.mark.parametrize('previous, expected', [
+    # Colleges stay put
+    *[(name, ('', name)) for name in (
+        'U.S. Air Force Academy', 'Air Force Academy', 'United States Military Academy',
+        'Massachusetts Maritime Academy', 'Colorado School of Mines', 'Rhode Island School of Design',
+        'Academy of Art University', 'Toulouse School of Management', 'Copenhagen Business School',
+        'Air Force Academy / Denver', 'Academy of Art University/ City College of SF')],
+    # High schools move, however college-like the name
+    *[(name, (name, '')) for name in (
+        'IMG Academy', 'Punahou School', 'Webb School of Knoxville', 'Missouri Military Academy',
+        'Academy of Holy Angels', 'University School of Milwaukee', 'Air Force Academy High School',
+        'Palm Harbor University High School', 'Northwestern Jr/Sr High School')],
+    # Combined values are split in either order
+    ('Twin Valley HS / Liberty', ('Twin Valley HS', 'Liberty')),
+    ('Boise State / Vallvue HS', ('Vallvue HS', 'Boise State')),
+    ('Colorado School of Mines / Vallvue HS', ('Vallvue HS', 'Colorado School of Mines')),
+    ('Illinois State/Cincinnati/Lower Merion HS', ('Lower Merion HS', 'Illinois State/Cincinnati')),
+    ('Wylie HS (Hill College)', ('Wylie HS', 'Hill College')),
+])
+def test_high_schools_listed_as_previous_schools(previous, expected):
+    row = player_row(previous_school=previous)
+    FieldExtractors.reclassify_high_school_from_previous(row)
     assert (row['high_school'], row['previous_school']) == expected
 
 
