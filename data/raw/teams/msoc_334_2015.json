@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "sport": "msoc",
+  "season": "2015",
+  "division": "I",
+  "fetched_at": "",
+  "requested_url": "",
+  "source_url": "",
+  "roster_url": "",
+  "fetcher": "",
+  "season_verification": "unknown",
+  "platform": "",
+  "imported_from": "rosters_2015_I.csv",
+  "team": "Kentucky",
+  "ncaa_id": 334,
+  "url": "https://ukathletics.com/sports/msoc",
+  "status": "empty",
+  "detail": "earlier scraper found no players or could not fetch the page",
+  "player_count": 0,
+  "players": []
+}

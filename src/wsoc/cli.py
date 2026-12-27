@@ -1,6 +1,6 @@
 """wsoc command-line interface.
 
-Subcommands: scrape (rosters; wraps the rosters package, sport 'women'),
+Subcommands: scrape (rosters; runs src/soccer_scraper.py),
 games (livestats JSON downloads; see wsoc.games), logs (game log CSVs from
 the games-wsoc archive; see wsoc.logs), stats (derived season stats from
 the game-log CSVs; see wsoc.stats), list-teams (no network). Modeled
@@ -18,6 +18,8 @@ import time
 from collections import Counter
 from pathlib import Path
 
+import soccer_scraper
+from roster_publication import PublicationError
 from wsoc import __version__
 from wsoc import enrich as wsoc_enrich
 from wsoc import events as wsoc_events
@@ -50,15 +52,6 @@ def _fmt_path(p) -> str:
         return str(path)
 
 
-def _load_rosters():
-    """Import the shared rosters package (this repo's src/rosters)."""
-    src = REPO_ROOT / "src"
-    if str(src) not in sys.path:
-        sys.path.insert(0, str(src))
-    import rosters
-    return rosters
-
-
 def _print_summary(title: str, lines, elapsed: float):
     mins, secs = divmod(int(elapsed), 60)
     out = ["-" * SUMMARY_WIDTH, title, *lines,
@@ -87,29 +80,13 @@ def _load_teams(teams_file=None, division=None, team_ids=None):
 
 
 def cmd_scrape(args) -> int:
-    """Rosters: wraps the rosters package (single-URL mode and bulk mode).
+    """Rosters: runs the women's roster scraper (src/soccer_scraper.py).
 
     Season labels are canonicalized to the full academic year (fall sport,
-    end year = start + 1): '-season 2025' scrapes and writes 2025-26. The
-    rosters package keeps its start-year convention ('2025') and its
-    season+division file layout (rosters_wsoc_<season>[_<DIV>].csv).
+    end year = start + 1): '-season 2025' scrapes 2025-26. The roster files
+    keep the start-year convention ('2025').
     """
-    rosters = _load_rosters()
     start = time.monotonic()
-
-    # Single team with URL override: fetch + parse, print JSON to stdout.
-    if args.url:
-        label = wsoc_games.canonical_season_label(args.season)
-        season = wsoc_games.season_start_year(label)
-        team = {'url': args.url, 'ncaa_id': 0, 'team': 'Single Team'}
-        players = rosters.scraper.scrape_team(team, season, 'women')
-        for player in players:
-            print(json.dumps(player.to_dict(), indent=2))
-        _print_summary(f"Scrape complete: {label} single team",
-                       [f"  players scraped     {len(players)}"],
-                       elapsed=time.monotonic() - start)
-        return 0 if players else 1
-
     label = wsoc_games.canonical_season_label(args.season)
     try:
         wsoc_games.validate_season(label)
@@ -119,39 +96,54 @@ def cmd_scrape(args) -> int:
     season = wsoc_games.season_start_year(label)
     logger.info(f"Using canonical season label: {label}")
 
-    import rosters as rosters_pkg  # noqa: F401  (import check: package resolvable)
-    from rosters.run import run
-    from rosters.config import load_teams as rosters_load_teams
+    # Single team with URL override: fetch + parse, print JSON to stdout.
+    if args.url:
+        team = {'url': args.url.rstrip('/'), 'ncaa_id': 0, 'team': 'Single Team', 'division': ''}
+        scraper = soccer_scraper.StandardScraper()
+        try:
+            result = scraper.scrape_rosters([team], season, 'wsoc')[0]
+            scraper.enrich_profiles(result.players)
+        finally:
+            scraper.close()
+        for player in result.players:
+            print(json.dumps(player.to_dict(), indent=2))
+        lines = [f"  players scraped     {len(result.players)}"]
+        if result.status != 'ok':
+            lines.append(f"  problem             {result.status}: {result.detail}")
+        _print_summary(f"Scrape complete: {label} single team", lines,
+                       elapsed=time.monotonic() - start)
+        return 0 if result.players else 1
 
-    teams_file = str(args.teams_file) if args.teams_file else str(TEAMS_FILE)
-    players = run(sport='women', season=season, division=args.division,
-                  team_ids=args.teams, max_teams=args.max_teams,
-                  teams_file=teams_file,
-                  output_dir=str(REPO_ROOT / "data" / "raw"))
-
-    teams_attempted = len(args.teams) if args.teams else len(
-        rosters_load_teams(teams_file, division=args.division))
-
-    # rosters.run writes the undivided season file for targeted --team runs
-    # (they merge into it) and a division-suffixed file otherwise.
-    if args.teams or not args.division:
-        row_file = REPO_ROOT / "data" / "raw" / "csv" / f"rosters_wsoc_{season}.csv"
-    else:
-        row_file = (REPO_ROOT / "data" / "raw" / "csv"
-                    / f"rosters_wsoc_{season}_{args.division}.csv")
-    rows = 0
-    if row_file.exists():
-        with open(row_file, newline='') as fh:
-            rows = max(sum(1 for _ in fh) - 1, 0)
-
-    lines = [f"Scrape complete: {label}"
-             + (f" (Division {args.division})" if args.division else ""),
-             f"  teams attempted     {teams_attempted}",
-             f"  players scraped     {len(players):,}",
-             f"  rows in csv         {rows:,}",
-             f"  csv                 {_fmt_path(row_file)}"]
-    _print_summary(lines[0], lines[1:], elapsed=time.monotonic() - start)
-    return 0 if players else 1
+    argv = ['--season', season]
+    if args.division:
+        argv += ['--division', args.division]
+    if args.teams:
+        argv += ['--team', *map(str, args.teams)]
+    if args.max_teams:
+        argv += ['--limit', str(args.max_teams)]
+    if args.teams_file:
+        argv += ['--teams-csv', str(args.teams_file)]
+    if args.refresh:
+        argv.append('--refresh')
+    try:
+        manager = soccer_scraper.run(
+            'wsoc', soccer_scraper.build_parser('wsoc').parse_args(argv))
+    except PublicationError as e:
+        sys.stderr.write(f"{e}\n")
+        return 1
+    if manager is None:
+        return 1
+    ok = manager.successful_teams
+    title = (f"Scrape complete: {label}"
+             + (f" (Division {args.division})" if args.division else ""))
+    _print_summary(title, [
+        f"  teams successful    {len(ok)}",
+        f"  teams with none     {len(manager.zero_player_teams)}",
+        f"  teams failed        {len(manager.failed_teams)}",
+        f"  players             {sum(t['player_count'] for t in ok):,}",
+        f"  team caches         {_fmt_path(manager.output_dir / 'teams')}",
+    ], elapsed=time.monotonic() - start)
+    return 0 if ok else 1
 
 
 def cmd_games(args) -> int:
@@ -332,15 +324,15 @@ def cmd_logs(args) -> int:
 
 
 def _find_roster_file(season_label, division, explicit=None):
-    """The roster CSV for a stats run: explicit flag, then the
-    division-suffixed scrape file, then the undivided season file."""
+    """The roster CSV for a stats run: explicit flag, then the whole-season
+    file, then the one-division file published while a season is unfinished."""
     if explicit:
         path = Path(explicit)
         return path if path.exists() else None
     season = wsoc_games.season_start_year(season_label)
     raw = REPO_ROOT / "data" / "raw" / "csv"
-    candidates = [raw / f"rosters_wsoc_{season}_{division}.csv",
-                  raw / f"rosters_wsoc_{season}.csv"]
+    candidates = [raw / f"rosters_wsoc_{season}.csv",
+                  raw / f"rosters_wsoc_{season}_{division}.csv"]
     return next((c for c in candidates if c.exists()), None)
 
 
@@ -511,21 +503,22 @@ def build_parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest='command', required=True)
 
     p_scrape = sub.add_parser('scrape', parents=[common],
-                              help='Scrape rosters to data/raw/rosters_wsoc_<season>[_<DIV>].csv')
+                              help='Scrape rosters into data/raw (caches and season files)')
     p_scrape.add_argument('-season', '-s', required=True,
                           help='Season: year-only ("2025") or the full '
                                'academic-year label ("2025-26")')
     p_scrape.add_argument('-teams', nargs='+', type=int,
-                          help='Specific team IDs to scrape (space-separated); '
-                               'merges into the season file')
+                          help='Specific team IDs to scrape (space-separated)')
     p_scrape.add_argument('-division', '-d', choices=['I', 'II', 'III'],
-                          help='Only teams in this division (separate output file)')
+                          help='Only teams in this division')
     p_scrape.add_argument('-url', help='Base URL for single-team scraping '
                                        '(roster JSON goes to stdout)')
     p_scrape.add_argument('--max-teams', type=int, help='Limit team count (testing)')
+    p_scrape.add_argument('--refresh', action='store_true',
+                          help='Re-scrape teams that already have a cache')
     p_scrape.add_argument('--teams-file', default=None,
-                          help='Path to the teams CSV '
-                               '(default: data/input/teams_wsoc.csv)')
+                          help='Path to the teams CSV (default: the season manifest in '
+                               'data/manifests, else data/input/teams_wsoc.csv)')
     p_scrape.set_defaults(func=cmd_scrape)
 
     p_games = sub.add_parser('games',

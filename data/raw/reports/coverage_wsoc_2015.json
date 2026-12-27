@@ -1,0 +1,56 @@
+{
+  "season": "2015",
+  "generated_at": "2026-12-27T17:32:38.660752+00:00",
+  "publication_status": "incomplete",
+  "expected_teams": 338,
+  "successful_teams": 334,
+  "player_count": 8704,
+  "divisions": {
+    "I": {
+      "expected": 337,
+      "successful": 333,
+      "empty": 4,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 8682
+    },
+    "III": {
+      "expected": 1,
+      "successful": 1,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 22
+    }
+  },
+  "uncovered_teams": [
+    {
+      "team": "Idaho Vandals",
+      "ncaa_id": 295,
+      "division": "I",
+      "url": "https://govandals.com/sports/womens-soccer"
+    },
+    {
+      "team": "Iowa Hawkeyes",
+      "ncaa_id": 312,
+      "division": "I",
+      "url": "https://hawkeyesports.com/sports/wsoc"
+    },
+    {
+      "team": "Richmond Spiders",
+      "ncaa_id": 575,
+      "division": "I",
+      "url": "https://richmondspiders.com/sports/womens-soccer"
+    },
+    {
+      "team": "UCF Knights",
+      "ncaa_id": 128,
+      "division": "I",
+      "url": "https://ucfknights.com/sports/womens-soccer"
+    }
+  ],
+  "coverage_exceptions": [],
+  "validation_problems": []
+}

@@ -4,14 +4,11 @@
 .RData
 .Ruserdata
 
-# Generated data files
+# Generated data files (data/raw/ and data/manifests/ are committed)
 data/output/
 data/games-wsoc/
-
-# Large intermediate files
-*.json
-!data/input/*.json
-!tests/fixtures/*.json
+data/staging/
+data/sources/
 
 # Python cache
 __pycache__/

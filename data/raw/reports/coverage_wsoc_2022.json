@@ -1,0 +1,31 @@
+{
+  "season": "2022",
+  "generated_at": "2026-12-27T17:32:39.193536+00:00",
+  "publication_status": "complete",
+  "expected_teams": 338,
+  "successful_teams": 338,
+  "player_count": 9743,
+  "divisions": {
+    "I": {
+      "expected": 337,
+      "successful": 337,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 9718
+    },
+    "III": {
+      "expected": 1,
+      "successful": 1,
+      "empty": 0,
+      "failed": 0,
+      "unsupported": 0,
+      "waived": 0,
+      "players": 25
+    }
+  },
+  "uncovered_teams": [],
+  "coverage_exceptions": [],
+  "validation_problems": []
+}

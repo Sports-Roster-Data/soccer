@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2021",
+  "division": "I",
+  "fetched_at": "",
+  "requested_url": "",
+  "source_url": "",
+  "roster_url": "",
+  "fetcher": "",
+  "season_verification": "unknown",
+  "platform": "",
+  "imported_from": "rosters_wsoc_2021.csv",
+  "team": "Iona Gaels",
+  "ncaa_id": 310,
+  "url": "https://ionagaels.com/sports/womens-soccer",
+  "status": "empty",
+  "detail": "earlier scraper found no players or could not fetch the page",
+  "player_count": 0,
+  "players": []
+}

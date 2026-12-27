@@ -3,7 +3,7 @@
 code path so the saved HTML is exactly what the parsers will see.
 
 Usage:
-    python tests/capture_fixture.py <parser_name> <label> <url> [--js]
+    python tests/capture_fixture.py <parser_name> <label> <url> [--requests]
 
 Example:
     python tests/capture_fixture.py table albany \\
@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'src'))
 
-from rosters.fetch import fetch_url, fetch_html_with_javascript  # noqa: E402
+from soccer_scraper import build_fetcher  # noqa: E402
 
 FIXTURES = Path(__file__).resolve().parent / 'fixtures'
 
@@ -25,21 +25,20 @@ def main():
     ap.add_argument('parser_name')
     ap.add_argument('label')
     ap.add_argument('url')
-    ap.add_argument('--js', action='store_true', help='render with shot-scraper')
+    ap.add_argument('--requests', action='store_true',
+                    help='plain HTTP instead of the rendered page')
     args = ap.parse_args()
 
-    if args.js:
-        soup = fetch_html_with_javascript(args.url)
-        if soup is None:
-            print('failed to render', args.url)
-            return 1
-        content = str(soup)
-    else:
-        resp = fetch_url(args.url)
-        if resp.status_code != 200:
-            print(f'fetch {resp.status_code} for {args.url}')
-            return 1
-        content = resp.content.decode('utf-8', errors='replace')
+    fetcher = build_fetcher('requests' if args.requests else 'browser')
+    try:
+        status, content, _final_url = fetcher.fetch(args.url)
+    finally:
+        fetcher.close()
+    if status != 200 or not content:
+        print(f'fetch {status} for {args.url}')
+        return 1
+    if isinstance(content, bytes):
+        content = content.decode('utf-8', errors='replace')
 
     out_dir = FIXTURES / args.parser_name
     out_dir.mkdir(parents=True, exist_ok=True)

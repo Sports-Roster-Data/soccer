@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2022",
+  "division": "I",
+  "fetched_at": "",
+  "requested_url": "",
+  "source_url": "",
+  "roster_url": "",
+  "fetcher": "",
+  "season_verification": "unknown",
+  "platform": "",
+  "imported_from": "rosters_wsoc_2022.csv",
+  "team": "Notre Dame Fighting Irish",
+  "ncaa_id": 513,
+  "url": "https://fightingirish.com/sports/wsoc",
+  "status": "ok",
+  "detail": "",
+  "player_count": 1,
+  "players": [
+    {
+      "ncaa_id": 513,
+      "team": "Notre Dame Fighting Irish",
+      "season": "2022",
+      "division": "I",
+      "jersey": "1",
+      "name": "Mackenzie Wood",
+      "position": "GK",
+      "height": "5-9",
+      "class": "Graduate",
+      "major": "",
+      "hometown": "Granger, IN",
+      "high_school": "Penn / Northwestern",
+      "previous_school": "",
+      "url": "https://fightingirish.com/sports/wsoc/roster/season/2022-23/player/mackenzie-wood"
+    }
+  ]
+}
