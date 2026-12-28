@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "team": "Elizabeth City St. Vikings",
+    "ncaa_id": 210,
+    "division": "II",
+    "url": "https://ecsuvikings.com/sports/womens-soccer"
+  },
+  {
+    "team": "LeMoyne-Owen Magicians",
+    "ncaa_id": 350,
+    "division": "II",
+    "url": "https://athletics.loc.edu/sports/womens-soccer"
+  },
+  {
+    "team": "Savannah St. Tigers",
+    "ncaa_id": 632,
+    "division": "II",
+    "url": "https://ssuathletics.com/sports/womens-soccer"
+  }
+]

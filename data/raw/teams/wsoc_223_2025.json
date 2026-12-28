@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-28T18:55:09.715325+00:00",
+  "requested_url": "https://fsubroncos.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://fsubroncos.com/sports/womens-soccer/roster/season/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Fayetteville St. Broncos",
+  "ncaa_id": 223,
+  "url": "https://fsubroncos.com/sports/womens-soccer",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

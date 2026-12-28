@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T20:35:56.034047+00:00",
+  "requested_url": "https://altoona.psu.edu/sports/womens-soccer/roster/2025",
+  "source_url": "https://altoona.psu.edu/sports/womens-soccer/roster/2025-26",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Penn St.-Altoona Lions",
+  "ncaa_id": 25719,
+  "url": "https://altoona.psu.edu/sports/womens-soccer",
+  "status": "http_error",
+  "detail": "HTTP 403",
+  "player_count": 0,
+  "players": []
+}

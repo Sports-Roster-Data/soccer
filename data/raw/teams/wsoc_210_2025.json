@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-28T18:50:42.138975+00:00",
+  "requested_url": "https://ecsuvikings.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://ecsuvikings.com/sports/softball/roster/karrigan-belangia/2456",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "matched",
+  "platform": "sidearm",
+  "team": "Elizabeth City St. Vikings",
+  "ncaa_id": 210,
+  "url": "https://ecsuvikings.com/sports/womens-soccer",
+  "status": "empty",
+  "detail": "no players parsed",
+  "player_count": 0,
+  "players": []
+}

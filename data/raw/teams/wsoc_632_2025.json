@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-28T19:56:03.637020+00:00",
+  "requested_url": "https://ssuathletics.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://ssuathletics.com/sports/womens-soccer/roster/season/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "url_only",
+  "platform": "sidearm",
+  "team": "Savannah St. Tigers",
+  "ncaa_id": 632,
+  "url": "https://ssuathletics.com/sports/womens-soccer",
+  "status": "empty",
+  "detail": "no players parsed",
+  "player_count": 0,
+  "players": []
+}

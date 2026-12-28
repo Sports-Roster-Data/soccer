@@ -1,1 +1,872 @@
-[]
+[
+  {
+    "team": "Alas. Anchorage Seawolves",
+    "ncaa_id": 11,
+    "division": "II",
+    "url": "https://goseawolves.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://goseawolves.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Alas. Fairbanks Nanooks",
+    "ncaa_id": 12,
+    "division": "II",
+    "url": "https://alaskananooks.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://alaskananooks.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Ark.-Monticello Boll Weevils",
+    "ncaa_id": 8411,
+    "division": "II",
+    "url": "https://uamsports.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://www.uamsports.com/sports/football/roster/quintarius-willis/2254",
+    "platform": ""
+  },
+  {
+    "team": "Ark.-Fort Smith Lions",
+    "ncaa_id": 30105,
+    "division": "II",
+    "url": "https://uafortsmithlions.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://uafortsmithlions.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Arkansas Tech Wonder Boys",
+    "ncaa_id": 947,
+    "division": "II",
+    "url": "https://arkansastechsports.com/sports/womens-soccer",
+    "status": "http_error",
+    "error": "HTTP 404",
+    "source_url": "https://arkansastechsports.com/404-1.aspx?url=%2froster.aspx%3fpath%3dgeneral%26",
+    "platform": ""
+  },
+  {
+    "team": "Bowie St. Bulldogs",
+    "ncaa_id": 70,
+    "division": "II",
+    "url": "https://bsubulldogs.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://bsubulldogs.com/sports/mens-cross-country/roster/cullen-moseley/2848",
+    "platform": ""
+  },
+  {
+    "team": "Bridgeport Purple Knights",
+    "ncaa_id": 74,
+    "division": "II",
+    "url": "https://ubknights.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://ubknights.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Bridgewater St. Bears",
+    "ncaa_id": 76,
+    "division": "III",
+    "url": "https://bsubears.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://bsubears.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Cameron Aggies",
+    "ncaa_id": 996,
+    "division": "II",
+    "url": "https://cameronaggies.com/sports/womens-soccer",
+    "status": "http_error",
+    "error": "HTTP 404",
+    "source_url": "https://cameronaggies.com/404-1.aspx?url=%2froster.aspx%3fpath%3dgeneral%26",
+    "platform": ""
+  },
+  {
+    "team": "Carson-Newman Eagles",
+    "ncaa_id": 1000,
+    "division": "II",
+    "url": "https://cneagles.com/sports/w-soccer",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://cneagles.com/sports/w-soccer/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Carnegie Mellon Tartans",
+    "ncaa_id": 119,
+    "division": "III",
+    "url": "https://athletics.cmu.edu/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://athletics.cmu.edu/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Cedarville Yellow Jackets",
+    "ncaa_id": 30124,
+    "division": "II",
+    "url": "https://yellowjackets.cedarville.edu/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://yellowjackets.cedarville.edu/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Centenary (LA) Gents",
+    "ncaa_id": 125,
+    "division": "III",
+    "url": "https://gocentenary.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://gocentenary.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Chadron St. Eagles",
+    "ncaa_id": 1012,
+    "division": "II",
+    "url": "https://chadroneagles.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://chadroneagles.com/sports/track-and-field/roster/matt-klein/2716",
+    "platform": ""
+  },
+  {
+    "team": "Central St. (OH) Marauders",
+    "ncaa_id": 30049,
+    "division": "II",
+    "url": "https://maraudersports.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://maraudersports.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Claflin Panthers",
+    "ncaa_id": 30058,
+    "division": "II",
+    "url": "https://athletics.claflin.edu/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://athletics.claflin.edu/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Clark Atlanta Panthers",
+    "ncaa_id": 144,
+    "division": "II",
+    "url": "https://clarkatlantasports.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://clarkatlantasports.com/sports/football/roster/corey-king-jr-/2426",
+    "platform": ""
+  },
+  {
+    "team": "Coker Cobras",
+    "ncaa_id": 1023,
+    "division": "II",
+    "url": "https://cokercobras.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://cokercobras.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Fayetteville St. Broncos",
+    "ncaa_id": 223,
+    "division": "II",
+    "url": "https://fsubroncos.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://fsubroncos.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Frostburg St. Bobcats",
+    "ncaa_id": 243,
+    "division": "II",
+    "url": "https://frostburgsports.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://frostburgsports.com/sports/mens-swimming-and-diving/roster/jay-mayden/1026",
+    "platform": ""
+  },
+  {
+    "team": "Gallaudet Bison",
+    "ncaa_id": 245,
+    "division": "III",
+    "url": "https://gallaudetbison.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://gallaudetbison.com/sports/mens-swimming-and-diving/roster/bernardo-toledo/2035",
+    "platform": ""
+  },
+  {
+    "team": "Augusta Jaguars",
+    "ncaa_id": 39,
+    "division": "II",
+    "url": "https://augustajags.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://augustajags.com/sports/womens-volleyball/roster/kylie-martin/2422",
+    "platform": ""
+  },
+  {
+    "team": "Hillsdale Chargers",
+    "ncaa_id": 280,
+    "division": "II",
+    "url": "https://hillsdalechargers.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://hillsdalechargers.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Henderson St. Reddies",
+    "ncaa_id": 1123,
+    "division": "II",
+    "url": "https://hsusports.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://hsusports.com/sports/baseball/roster/hayden-lessenberry/2505",
+    "platform": ""
+  },
+  {
+    "team": "Hollins",
+    "ncaa_id": 284,
+    "division": "III",
+    "url": "https://hollins.edu/sports/soccer",
+    "status": "http_error",
+    "error": "HTTP 404",
+    "source_url": "https://www.hollins.edu/sports/soccer/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Johnson C. Smith Golden Bulls",
+    "ncaa_id": 323,
+    "division": "II",
+    "url": "https://goldenbullsports.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://goldenbullsports.com/sports/womens-basketball/roster/chelsea-faulhaber/2250",
+    "platform": ""
+  },
+  {
+    "team": "Lake Superior St. Lakers",
+    "ncaa_id": 345,
+    "division": "II",
+    "url": "https://lssulakers.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://lssulakers.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Lane Dragons",
+    "ncaa_id": 347,
+    "division": "II",
+    "url": "https://golcdragons.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://golcdragons.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Lasell Lasers",
+    "ncaa_id": 8486,
+    "division": "III",
+    "url": "https://laserpride.lasell.edu/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://laserpride.lasell.edu/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Lancaster Bible Chargers",
+    "ncaa_id": 30085,
+    "division": "III",
+    "url": "https://lbcchargers.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://lbcchargers.com/sports/field-hockey/roster/blessing-bowman/2169",
+    "platform": ""
+  },
+  {
+    "team": "MCLA Trailblazers",
+    "ncaa_id": 486,
+    "division": "III",
+    "url": "https://athletics.mcla.edu/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://athletics.mcla.edu/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Miles Golden Bears",
+    "ncaa_id": 422,
+    "division": "II",
+    "url": "https://milesgoldenbears.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://milesgoldenbears.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Mitchell Mariners",
+    "ncaa_id": 30042,
+    "division": "III",
+    "url": "https://mitchellathletics.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://mitchellathletics.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Mount Holyoke",
+    "ncaa_id": 449,
+    "division": "III",
+    "url": "https://athletics.mtholyoke.edu/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://athletics.mtholyoke.edu/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Muskingum Fighting Muskies",
+    "ncaa_id": 455,
+    "division": "III",
+    "url": "https://fightingmuskies.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://fightingmuskies.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Sonoma St. Seawolves",
+    "ncaa_id": 645,
+    "division": "II",
+    "url": "https://sonomaseawolves.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://sonomaseawolves.com/sports/womens-soccer/roster",
+    "platform": ""
+  },
+  {
+    "team": "Southeastern Okla. Savage Storm",
+    "ncaa_id": 1371,
+    "division": "II",
+    "url": "https://gosoutheastern.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://gosoutheastern.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Southern Ark. Muleriders",
+    "ncaa_id": 1376,
+    "division": "II",
+    "url": "https://muleriderathletics.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://muleriderathletics.com/sports/baseball/roster/tyler-allen/2231",
+    "platform": ""
+  },
+  {
+    "team": "Tampa Spartans",
+    "ncaa_id": 689,
+    "division": "II",
+    "url": "https://tampaspartans.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://tampaspartans.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Tex. A&M-Kingsville Javelinas",
+    "ncaa_id": 696,
+    "division": "II",
+    "url": "https://javelinaathletics.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://javelinaathletics.com/sports/football/roster/kyle-kinyo/2789",
+    "platform": ""
+  },
+  {
+    "team": "Tuskegee Golden Tigers",
+    "ncaa_id": 720,
+    "division": "II",
+    "url": "https://goldentigersports.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://goldentigersports.com/sports/womens-soccer/roster/season/2025",
+    "platform": ""
+  },
+  {
+    "team": "Tusculum Pioneers",
+    "ncaa_id": 12830,
+    "division": "II",
+    "url": "https://tusculumpioneers.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://tusculumpioneers.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "UVa-Wise Highland Cavaliers",
+    "ncaa_id": 30181,
+    "division": "II",
+    "url": "https://uvawisecavs.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://uvawisecavs.com/sports/womens-lacrosse/roster/amber-brown/2735",
+    "platform": ""
+  },
+  {
+    "team": "Virginia Union Panthers",
+    "ncaa_id": 744,
+    "division": "II",
+    "url": "https://vuusports.com/sports/womens-soccer",
+    "status": "http_error",
+    "error": "HTTP 404",
+    "source_url": "https://vuusports.com/404-1.aspx?url=%2froster.aspx%3fpath%3dgeneral%26",
+    "platform": ""
+  },
+  {
+    "team": "Wayne St. (MI) Warriors",
+    "ncaa_id": 757,
+    "division": "II",
+    "url": "https://wsuathletics.com/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://wsuathletics.com/sports/football/roster/prosper-iwu/2190",
+    "platform": ""
+  },
+  {
+    "team": "Wentworth Leopards",
+    "ncaa_id": 762,
+    "division": "III",
+    "url": "https://wentworthathletics.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://wentworthathletics.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Westfield St. Owls",
+    "ncaa_id": 777,
+    "division": "III",
+    "url": "https://westfieldstateowls.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://westfieldstateowls.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Wheaton (IL) Thunder",
+    "ncaa_id": 778,
+    "division": "III",
+    "url": "https://athletics.wheaton.edu/sports/womens-soccer",
+    "status": "season_mismatch",
+    "error": "page does not identify the 2025 season",
+    "source_url": "https://athletics.wheaton.edu/sports/football/roster/jordan-chapman/2618",
+    "platform": ""
+  },
+  {
+    "team": "Agnes Scott College",
+    "ncaa_id": 11324,
+    "division": "III",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Albertus Magnus Falcons",
+    "ncaa_id": 2798,
+    "division": "III",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Allen Yellow Jackets",
+    "ncaa_id": 30240,
+    "division": "II",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Concordia-Moorhead Cobbers",
+    "ncaa_id": 161,
+    "division": "III",
+    "url": "https://gocobbers.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://gocobbers.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Curry Colonels",
+    "ncaa_id": 170,
+    "division": "III",
+    "url": "https://curryathletics.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://curryathletics.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Dominican (NY) Chargers",
+    "ncaa_id": 8956,
+    "division": "II",
+    "url": "https://chargerathletics.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://chargerathletics.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Dist. Columbia Firebirds",
+    "ncaa_id": 186,
+    "division": "II",
+    "url": "https://udcfirebirds.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://udcfirebirds.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Edward Waters Tigers",
+    "ncaa_id": 30244,
+    "division": "II",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Elms Blazers",
+    "ncaa_id": 532,
+    "division": "III",
+    "url": "https://athletics.elms.edu/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://athletics.elms.edu/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Emory & Henry Wasps",
+    "ncaa_id": 216,
+    "division": "III",
+    "url": "https://gowasps.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://gowasps.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Eureka Red Devils",
+    "ncaa_id": 218,
+    "division": "III",
+    "url": "https://eurekareddevils.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://eurekareddevils.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Ferris St. Bulldogs",
+    "ncaa_id": 224,
+    "division": "II",
+    "url": "https://ferrisstatebulldogs.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://ferrisstatebulldogs.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Fitchburg St. Falcons",
+    "ncaa_id": 227,
+    "division": "III",
+    "url": "https://fitchburgfalcons.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://fitchburgfalcons.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Framingham St. Rams",
+    "ncaa_id": 238,
+    "division": "III",
+    "url": "https://fsurams.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://fsurams.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Glenville St. Pioneers",
+    "ncaa_id": 1098,
+    "division": "II",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Goucher Gophers",
+    "ncaa_id": 1467,
+    "division": "III",
+    "url": "https://athletics.goucher.edu/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://athletics.goucher.edu/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Huntingdon Hawks",
+    "ncaa_id": 1130,
+    "division": "III",
+    "url": "https://huntingdonhawks.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://huntingdonhawks.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Juniata Eagles",
+    "ncaa_id": 325,
+    "division": "III",
+    "url": "https://juniatasports.net/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://juniatasports.net/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "La Roche Redhawks",
+    "ncaa_id": 1163,
+    "division": "III",
+    "url": "https://larochesports.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://larochesports.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Lesley Lynx",
+    "ncaa_id": 24317,
+    "division": "III",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Mars Hill Lions",
+    "ncaa_id": 1199,
+    "division": "II",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Northwood Timberwolves",
+    "ncaa_id": 510,
+    "division": "II",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Ohio Northern Polar Bears",
+    "ncaa_id": 517,
+    "division": "III",
+    "url": "https://onusports.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://onusports.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Olivet Comets",
+    "ncaa_id": 525,
+    "division": "III",
+    "url": "https://olivetcomets.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://olivetcomets.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Penn St.-Behrend Behrend Lions",
+    "ncaa_id": 538,
+    "division": "III",
+    "url": "https://psblions.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://psblions.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Penn St.-Altoona Lions",
+    "ncaa_id": 25719,
+    "division": "III",
+    "url": "https://altoona.psu.edu/sports/womens-soccer",
+    "status": "http_error",
+    "error": "HTTP 403",
+    "source_url": "https://altoona.psu.edu/sports/womens-soccer/roster/2025-26",
+    "platform": ""
+  },
+  {
+    "team": "Penn St. Harrisburg Lions",
+    "ncaa_id": 30081,
+    "division": "III",
+    "url": "https://athletics.hbg.psu.edu/sports/womens-soccer",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://psuharrisburg.prestosports.com/site-in-maintenance",
+    "platform": ""
+  },
+  {
+    "team": "Regis (MA) Pride",
+    "ncaa_id": 569,
+    "division": "III",
+    "url": "https://goregispride.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://goregispride.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Sage Colleges Gators",
+    "ncaa_id": 11036,
+    "division": "III",
+    "url": "https://sagegators.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://sagegators.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Salem St. Vikings",
+    "ncaa_id": 621,
+    "division": "III",
+    "url": "https://salemstatevikings.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://salemstatevikings.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Schreiner Mountaineers",
+    "ncaa_id": 1355,
+    "division": "III",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Simpson Storm",
+    "ncaa_id": 641,
+    "division": "III",
+    "url": "https://simpsonathletics.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://simpsonathletics.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Benedict",
+    "ncaa_id": 55,
+    "division": "III",
+    "url": "",
+    "status": "no_url",
+    "error": "the team manifest has no URL",
+    "source_url": "",
+    "platform": ""
+  },
+  {
+    "team": "Saint Joseph (CT)",
+    "ncaa_id": 8687,
+    "division": "III",
+    "url": "https://usjbluejays.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://usjbluejays.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "St. Thomas Aquinas Spartans",
+    "ncaa_id": 1348,
+    "division": "II",
+    "url": "https://stacathletics.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://stacathletics.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Suffolk Rams",
+    "ncaa_id": 684,
+    "division": "III",
+    "url": "https://gosuffolkrams.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://gosuffolkrams.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Va. Wesleyan Marlins",
+    "ncaa_id": 745,
+    "division": "III",
+    "url": "https://vwcathletics.com/sports/womens-soccer",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://vwcjump.prestosports.com/site-in-maintenance",
+    "platform": ""
+  },
+  {
+    "team": "Wittenberg Tigers",
+    "ncaa_id": 806,
+    "division": "III",
+    "url": "https://wittenbergtigers.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://wittenbergtigers.com/sports/wsoc/roster/2025",
+    "platform": ""
+  },
+  {
+    "team": "Worcester St. Lancers",
+    "ncaa_id": 809,
+    "division": "III",
+    "url": "https://wsulancers.com/sports/wsoc",
+    "status": "http_error",
+    "error": "HTTP 202",
+    "source_url": "https://wsulancers.com/sports/wsoc/roster/2025",
+    "platform": ""
+  }
+]

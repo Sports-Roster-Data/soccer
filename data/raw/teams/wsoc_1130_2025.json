@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T20:34:08.069805+00:00",
+  "requested_url": "https://huntingdonhawks.com/sports/wsoc/roster/2025",
+  "source_url": "https://huntingdonhawks.com/sports/wsoc/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Huntingdon Hawks",
+  "ncaa_id": 1130,
+  "url": "https://huntingdonhawks.com/sports/wsoc",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

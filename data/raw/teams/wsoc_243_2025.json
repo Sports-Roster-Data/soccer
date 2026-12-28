@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-28T18:58:21.493246+00:00",
+  "requested_url": "https://frostburgsports.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://frostburgsports.com/sports/mens-swimming-and-diving/roster/jay-mayden/1026",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Frostburg St. Bobcats",
+  "ncaa_id": 243,
+  "url": "https://frostburgsports.com/sports/womens-soccer",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

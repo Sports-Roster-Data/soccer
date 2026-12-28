@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T19:05:29.221733+00:00",
+  "requested_url": "https://hollins.edu/sports/soccer/roster/2025",
+  "source_url": "https://www.hollins.edu/sports/soccer/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Hollins",
+  "ncaa_id": 284,
+  "url": "https://hollins.edu/sports/soccer",
+  "status": "http_error",
+  "detail": "HTTP 404",
+  "player_count": 0,
+  "players": []
+}

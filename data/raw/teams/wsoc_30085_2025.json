@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T19:14:31.693621+00:00",
+  "requested_url": "https://lbcchargers.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://lbcchargers.com/sports/field-hockey/roster/blessing-bowman/2169",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Lancaster Bible Chargers",
+  "ncaa_id": 30085,
+  "url": "https://lbcchargers.com/sports/womens-soccer",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

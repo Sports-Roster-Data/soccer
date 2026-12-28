@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-28T19:59:05.307747+00:00",
+  "requested_url": "https://gosoutheastern.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://gosoutheastern.com/sports/womens-soccer/roster/season/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Southeastern Okla. Savage Storm",
+  "ncaa_id": 1371,
+  "url": "https://gosoutheastern.com/sports/womens-soccer",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T20:34:53.454342+00:00",
+  "requested_url": "https://larochesports.com/sports/wsoc/roster/2025",
+  "source_url": "https://larochesports.com/sports/wsoc/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "La Roche Redhawks",
+  "ncaa_id": 1163,
+  "url": "https://larochesports.com/sports/wsoc",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

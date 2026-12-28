@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-28T19:14:31.685448+00:00",
+  "requested_url": "https://golcdragons.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://golcdragons.com/sports/womens-soccer/roster/season/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Lane Dragons",
+  "ncaa_id": 347,
+  "url": "https://golcdragons.com/sports/womens-soccer",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T20:34:07.959080+00:00",
+  "requested_url": "https://athletics.goucher.edu/sports/wsoc/roster/2025",
+  "source_url": "https://athletics.goucher.edu/sports/wsoc/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Goucher Gophers",
+  "ncaa_id": 1467,
+  "url": "https://athletics.goucher.edu/sports/wsoc",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

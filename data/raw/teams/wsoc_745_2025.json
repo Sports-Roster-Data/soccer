@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T20:37:28.471761+00:00",
+  "requested_url": "https://vwcathletics.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://vwcjump.prestosports.com/site-in-maintenance",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Va. Wesleyan Marlins",
+  "ncaa_id": 745,
+  "url": "https://vwcathletics.com/sports/womens-soccer",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

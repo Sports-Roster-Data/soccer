@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T19:14:26.684914+00:00",
+  "requested_url": "https://laserpride.lasell.edu/sports/wsoc/roster/2025",
+  "source_url": "https://laserpride.lasell.edu/sports/wsoc/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Lasell Lasers",
+  "ncaa_id": 8486,
+  "url": "https://laserpride.lasell.edu/sports/wsoc",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

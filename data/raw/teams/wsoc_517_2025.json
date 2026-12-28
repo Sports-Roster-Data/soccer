@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T20:35:52.727464+00:00",
+  "requested_url": "https://onusports.com/sports/wsoc/roster/2025",
+  "source_url": "https://onusports.com/sports/wsoc/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Ohio Northern Polar Bears",
+  "ncaa_id": 517,
+  "url": "https://onusports.com/sports/wsoc",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

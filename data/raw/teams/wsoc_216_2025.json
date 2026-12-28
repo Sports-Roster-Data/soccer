@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "III",
+  "fetched_at": "2026-12-28T20:32:25.480016+00:00",
+  "requested_url": "https://gowasps.com/sports/wsoc/roster/2025",
+  "source_url": "https://gowasps.com/sports/wsoc/roster/2025",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Emory & Henry Wasps",
+  "ncaa_id": 216,
+  "url": "https://gowasps.com/sports/wsoc",
+  "status": "http_error",
+  "detail": "HTTP 202",
+  "player_count": 0,
+  "players": []
+}

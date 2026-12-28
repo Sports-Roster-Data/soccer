@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-28T18:30:00.246555+00:00",
+  "requested_url": "https://bsubulldogs.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://bsubulldogs.com/sports/mens-cross-country/roster/cullen-moseley/2848",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "mismatch",
+  "platform": "",
+  "team": "Bowie St. Bulldogs",
+  "ncaa_id": 70,
+  "url": "https://bsubulldogs.com/sports/womens-soccer",
+  "status": "season_mismatch",
+  "detail": "page does not identify the 2025 season",
+  "player_count": 0,
+  "players": []
+}

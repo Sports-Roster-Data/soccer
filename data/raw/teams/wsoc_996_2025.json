@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sport": "wsoc",
+  "season": "2025",
+  "division": "II",
+  "fetched_at": "2026-12-28T18:35:13.701624+00:00",
+  "requested_url": "https://cameronaggies.com/sports/womens-soccer/roster/2025",
+  "source_url": "https://cameronaggies.com/404-1.aspx?url=%2froster.aspx%3fpath%3dgeneral%26",
+  "roster_url": "",
+  "fetcher": "BrowserFetcher",
+  "season_verification": "unknown",
+  "platform": "",
+  "team": "Cameron Aggies",
+  "ncaa_id": 996,
+  "url": "https://cameronaggies.com/sports/womens-soccer",
+  "status": "http_error",
+  "detail": "HTTP 404",
+  "player_count": 0,
+  "players": []
+}
